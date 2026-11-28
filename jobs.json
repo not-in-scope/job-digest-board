@@ -1667,6 +1667,7 @@
   "last_seen": "2026-11-28",
   "liked": true,
   "location": "San Francisco, CA or Remote (USA) / Remote",
+  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-13T22:27:24.151000+00:00",
   "role10": 3,
   "role_pts": 16,
@@ -1698,7 +1699,6 @@
   "tier": "good",
   "title": "Principal/Staff Product Manager, Risk Advisory",
   "url": "https://jobs.ashbyhq.com/fieldguide/25902b53-e03c-40cc-8be3-72513a4eb97f",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6e8f481a6797&co=Fieldguide&ti=Principal%2FStaff%20Product%20Manager%2C%20Risk%20Advisory",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6e8f481a6797&co=Fieldguide&ti=Principal%2FStaff%20Product%20Manager%2C%20Risk%20Advisory",
   "company_about": "Fieldguide makes AI-native software for audit and risk advisory firms, used by most top-100 CPA firms.",
@@ -2449,6 +2449,75 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
  },
  {
+  "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
+  "blurb": "Owns strategy and roadmap for bank-partner offers and loyalty: targeting, ranking, redemption economics.",
+  "bucket": "Seattle",
+  "comp": "$220K \u2013 $280K",
+  "company": "hopper",
+  "company_display": "Hopper",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-28T04:08:28.155134+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
+    "hi"
+   ],
+   [
+    "Compliance only as partner constraint",
+    "hi"
+   ],
+   [
+    "Remote Seattle ok; $220-280K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "5dae1338c7fb",
+  "last_seen": "2026-11-28",
+  "location": "New York - Remote / Austin - Remote / California - Remote / Seattle - Remote / Remote",
+  "posted": "2026-11-28T00:04:14.673000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 55,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
+  "sector": "compliance",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-28T14:46:27Z",
+   "company": "Hopper is a travel app company building offers and loyalty products with large bank partners.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns strategy and roadmap for bank-partner offers and loyalty: targeting, ranking, redemption economics.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Compliance only as partner constraint",
+    "Remote Seattle ok; $220-280K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+  "url": "https://jobs.ashbyhq.com/hopper/9098d914-9b2c-45a0-a56c-975819194041",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-11-28T05:14:39.319Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5dae1338c7fb&co=Hopper&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5dae1338c7fb&co=Hopper&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships",
+  "company_about": "Hopper is a travel app company building offers and loyalty products with large bank partners.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hopper&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are always looking for people who will bring something new to the table!",
   "blurb": "Owns Trust Hub, Twilio's KYC platform and registration gateway, balancing onboarding UX with KYC standards.",
   "bucket": "Remote (US)",
@@ -2789,135 +2858,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d13bd3fbbf6a&co=Sidecarhealth&ti=Lead%20Product%20Manager%2C%20Marketplace%20AdTech",
   "company_about": "Health insurer with transparent pricing for members; building a provider marketplace platform.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sidecarhealth&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Vanta, our mission is to help businesses earn and prove trust.",
-  "blurb": "Owns the Commitments product: AI agent that extracts and tracks contractual security commitments for GRC teams.",
-  "bucket": "Remote (US)",
-  "comp": "$207K \u2013 $244K",
-  "company": "vanta",
-  "company_display": "Vanta",
-  "company_line": "Compliance automation; his Amazon ops-risk-compliance PM maps directly (Lenny 100)",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-29T19:08:45.437713+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Compliance-data core, AI/LLM",
-    "hi"
-   ],
-   [
-    "Remote US, $207-244K",
-    "hi"
-   ],
-   [
-    "Senior scope, near-0-to-1",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "1afb32a6a310",
-  "last_seen": "2026-11-28",
-  "location": "Remote U.S. / Remote",
-  "posted": "2026-10-29T17:48:23.295000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 55,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 target company +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-29T22:46:47Z",
-   "company": "Vanta sells compliance automation (GRC) software that continuously monitors and proves security posture.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Commitments product: AI agent that extracts and tracks contractual security commitments for GRC teams.",
-   "source": "posting",
-   "why": [
-    "Compliance-data core, AI/LLM",
-    "Remote US, $207-244K",
-    "Senior scope, near-0-to-1"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Senior Product Manager, Commitments",
-  "url": "https://jobs.ashbyhq.com/vanta/0eb769bf-5444-491b-8721-2fc579ca4932",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1afb32a6a310&co=Vanta&ti=Senior%20Product%20Manager%2C%20Commitments",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1afb32a6a310&co=Vanta&ti=Senior%20Product%20Manager%2C%20Commitments",
-  "company_about": "Vanta sells compliance automation (GRC) software that continuously monitors and proves security posture.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Vanta&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns product roadmap and metrics for Voltus's MISO and IESO market products, from launch to margin.",
-  "bucket": "Remote (US)",
-  "comp": "$140\u2013150K",
-  "company": "voltus",
-  "company_display": "Voltus",
-  "company_line": "Demand-response/VPP marketplace; remote-first; grid market data",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-29T19:08:45.437713+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Grid decarbonization mission",
-    "hi"
-   ],
-   [
-    "Remote US, energy markets",
-    "hi"
-   ],
-   [
-    "Un-leveled PM, $140-150K low",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "501eb78c52ce",
-  "last_seen": "2026-11-28",
-  "location": "Remote",
-  "posted": "2026-10-29T16:48:01.113000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 55,
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 target company +12",
-  "sector": "energy",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-10-29T22:46:47Z",
-   "company": "Voltus is a DER platform and virtual power plant operator connecting distributed energy to electricity markets.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product roadmap and metrics for Voltus's MISO and IESO market products, from launch to margin.",
-   "source": "posting",
-   "why": [
-    "Grid decarbonization mission",
-    "Remote US, energy markets",
-    "Un-leveled PM, $140-150K low"
-   ]
-  },
-  "target": "a",
-  "tier": "good",
-  "title": "Product Manager - Market Product (MISO + IESO)",
-  "url": "https://jobs.lever.co/voltus/834dcc9a-ebe2-41c4-96da-d2b55cf36451",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=501eb78c52ce&co=Voltus&ti=Product%20Manager%20-%20Market%20Product%20%28MISO%20%2B%20IESO%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=501eb78c52ce&co=Voltus&ti=Product%20Manager%20-%20Market%20Product%20%28MISO%20%2B%20IESO%29",
-  "company_about": "Voltus is a DER platform and virtual power plant operator connecting distributed energy to electricity markets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Voltus&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -3323,71 +3263,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5c11b6806fdf&co=Cloaked&ti=Senior%20Product%20Manager%2C%20Payments%20and%20Cards",
   "company_about": "Cloaked is a consumer privacy startup (masked emails, cards, data removal), ~1M members, $375M Series B.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Vanta, our mission is to help businesses earn and prove trust.",
-  "blurb": "Owns activation and onboarding conversion for Vanta's agentic self-serve front door across the platform.",
-  "bucket": "Remote (US)",
-  "comp": "$243K \u2013 $286K",
-  "company": "vanta",
-  "company_display": "Vanta",
-  "company_line": "Compliance automation; his Amazon ops-risk-compliance PM maps directly (Lenny 100)",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-29T19:08:45.437713+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Staff level, $243-286K, Remote US",
-    "hi"
-   ],
-   [
-    "Compliance domain, AI agent",
-    "hi"
-   ],
-   [
-    "Growth/conversion, not data platform",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "8cc8805dcae4",
-  "last_seen": "2026-11-23",
-  "location": "Remote U.S. / Remote",
-  "posted": "2026-10-29T16:36:11.224000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 52,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 target company +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-29T22:46:47Z",
-   "company": "Vanta sells compliance automation (GRC) software that continuously monitors and proves security posture.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns activation and onboarding conversion for Vanta's agentic self-serve front door across the platform.",
-   "source": "posting",
-   "why": [
-    "Staff level, $243-286K, Remote US",
-    "Compliance domain, AI agent",
-    "Growth/conversion, not data platform"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Staff Product Manager, Activation",
-  "url": "https://jobs.ashbyhq.com/vanta/c3a34fb5-02e4-430e-83d2-b096363901aa",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8cc8805dcae4&co=Vanta&ti=Staff%20Product%20Manager%2C%20Activation",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8cc8805dcae4&co=Vanta&ti=Staff%20Product%20Manager%2C%20Activation",
-  "company_about": "Vanta sells compliance automation (GRC) software that continuously monitors and proves security posture.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Vanta&network=%5B%22S%22%5D"
  },
  {
   "about": "Ibotta is seeking a Senior Product Manager, Market Insights to join our team and contribute to our mission to Make Every Purchase Rewarding.",
@@ -3797,71 +3672,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Delinea&network=%5B%22S%22%5D"
  },
  {
-  "about": "Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members.",
-  "blurb": "Leads roadmap for a D2C/ICHRA health marketplace across growth, UX, AI and partnerships.",
-  "bucket": "SF / Bay",
-  "comp": "$164\u2013215K",
-  "company": "oscar",
-  "company_display": "Oscar",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-29T19:08:45.437713+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "SF remote, $164-215K",
-    "hi"
-   ],
-   [
-    "Health access mission, modest",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5bf0156381bb",
-  "last_seen": "2026-11-28",
-  "location": "San Francisco, California, United States",
-  "posted": "2026-10-29T11:55:42-04:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 49,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "sector": "health",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-29T22:46:47Z",
-   "company": "Oscar is a tech-driven health insurer; Lucie Health Marketplace is its new consumer storefront for plans.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Leads roadmap for a D2C/ICHRA health marketplace across growth, UX, AI and partnerships.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "SF remote, $164-215K",
-    "Health access mission, modest"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Marketplace",
-  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8334311",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5bf0156381bb&co=Oscar&ti=Senior%20Product%20Manager%2C%20Marketplace",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5bf0156381bb&co=Oscar&ti=Senior%20Product%20Manager%2C%20Marketplace",
-  "company_about": "Oscar is a tech-driven health insurer; Lucie Health Marketplace is its new consumer storefront for plans.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Oscar&network=%5B%22S%22%5D"
- },
- {
   "about": "We\u2019re a leader in analytics with over 29,000 customers and $277M invested from prominent investors: like Andreessen-Horowitz, Sequoia, YC, and, most recently, Bain Capital.",
   "blurb": "Owns AI infrastructure: MCP stack, context engine, evals framework, prompt infra, AI compliance.",
   "bucket": "SF / Bay",
@@ -4269,56 +4079,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=07de5130ca04&co=Nvidia&ti=Senior%20Product%20Manager%2C%20HPC%20and%20AI%20for%20Physics",
   "company_about": "Nvidia: GPU and AI computing maker (unclear on this team).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nvidia&network=%5B%22S%22%5D"
- },
- {
-  "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
-  "blurb": "About the Role As a Senior Product Manager, Offers & Loyalty Partnerships, you will own a high-visibility offers and loyalty product area that we build and run with large financial-institution partners, setting the product direction, running the roadmap and \u2026",
-  "bucket": "Seattle",
-  "comp": "$220K \u2013 $280K",
-  "company": "hopper",
-  "company_display": "Hopper",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-28T04:08:28.155134+00:00",
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "5dae1338c7fb",
-  "last_seen": "2026-11-28",
-  "location": "New York - Remote / Austin - Remote / California - Remote / Seattle - Remote / Remote",
-  "posted": "2026-11-28T00:04:14.673000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 47,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-  "url": "https://jobs.ashbyhq.com/hopper/9098d914-9b2c-45a0-a56c-975819194041",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5dae1338c7fb&co=Hopper&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5dae1338c7fb&co=Hopper&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships",
-  "company_about": "Join 120 million travelers in planning your next trip. Get the best price on hotels, homes, flights, and car rentals.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hopper&network=%5B%22S%22%5D"
  },
  {
   "about": "Wheel solutions include configurable virtual care programs, an intuitive consumer interface, and access to a nationwide network of board-certified clinicians.",
@@ -5827,6 +5587,7 @@
   "last_seen": "2026-11-28",
   "liked": true,
   "location": "Bellevue Office / San Francisco Office (Fremont St) / Remote",
+  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-13T22:14:16.387000+00:00",
   "role10": 1,
   "role_pts": 3,
@@ -5856,7 +5617,6 @@
   "tier": "other",
   "title": "Staff Product Manager - Storage",
   "url": "https://jobs.ashbyhq.com/Lambda/7ea9a4fa-7b86-4464-a921-24f50f6c9879",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=50eb93dab89d&co=Lambda&ti=Staff%20Product%20Manager%20-%20Storage",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=50eb93dab89d&co=Lambda&ti=Staff%20Product%20Manager%20-%20Storage",
   "company_about": "Lambda is an AI GPU cloud serving tens of thousands of customers, from researchers to hyperscalers.",
@@ -8772,6 +8532,7 @@
   "last_seen": "2026-11-28",
   "liked": true,
   "location": "(USA) NY NEW YORK 11582 HOME OFFICE / (USA) VIZIO SAN FRANCISCO CA San Francisco Home Office",
+  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-10-31T02:39:45.759729+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8799,7 +8560,6 @@
   "tier": "other",
   "title": "(USA) Senior Product Manager - AdTech",
   "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NY-NEW-YORK-11582-HOME-OFFICE/XMLNAME--USA--Senior-Product-Manager---AdTech_R-2683597",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d784a0fc268&co=Walmart&ti=%28USA%29%20Senior%20Product%20Manager%20-%20AdTech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d784a0fc268&co=Walmart&ti=%28USA%29%20Senior%20Product%20Manager%20-%20AdTech",
   "company_about": "Vizio Services (Walmart) runs advertising products on Vizio smart-TV data.",
@@ -12269,6 +12029,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
+  "title": "Principal Product Manager - Professional Trading Tools & Experience",
+  "company": "okx",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience",
+  "posted": "2026-11-28T18:31:12+00:00",
+  "source": "wwr",
+  "company_name": "OKX",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-28T21:13:06.621660+00:00",
+  "last_seen": "2026-11-28",
+  "company_display": "OKX",
+  "about": "",
+  "signals": [
+   "tools"
+  ],
+  "id": "a75c174ea84a",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "tools",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a75c174ea84a&co=OKX&ti=Principal%20Product%20Manager%20-%20Professional%20Trading%20Tools%20%26%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a75c174ea84a&co=OKX&ti=Principal%20Product%20Manager%20-%20Professional%20Trading%20Tools%20%26%20Experience",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OKX&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Principal PM setting direction for large government product initiatives, plus advisory work.",
   "bucket": "Remote (US)",
@@ -12690,7 +12495,7 @@
   "last_seen": "2026-11-28",
   "liked": true,
   "location": "Remote",
-  "posted": "2026-11-21T04:10:23.167584+00:00",
+  "posted": "2026-11-20T21:14:36.147769+00:00",
   "role10": 0,
   "role_pts": 0,
   "score": 18,
@@ -14978,69 +14783,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nava+PBC&network=%5B%22S%22%5D"
  },
  {
-  "about": "Greenlight is a family technology company on a mission to help families raise financially smart kids and navigate life together.",
-  "blurb": "Owns the paid-media-to-signup conversion funnel and runs a high-volume A/B experimentation program.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "greenlight",
-  "company_display": "Greenlight",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-30T02:06:28.636699+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Atlanta (remote friendly), US-remote?",
-    "hi"
-   ],
-   [
-    "A/B experimentation minor overlap",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a42b23fa394d",
-  "last_seen": "2026-11-24",
-  "location": "Atlanta (Remote Friendly)",
-  "posted": "2026-10-29T15:39:05.908000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-10-30T13:47:20Z",
-   "company": "Greenlight is a family fintech (debit card, GPS trackers) with 6.5M family members.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the paid-media-to-signup conversion funnel and runs a high-volume A/B experimentation program.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "Atlanta (remote friendly), US-remote?",
-    "A/B experimentation minor overlap"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Conversion Rate Optimization",
-  "url": "https://jobs.lever.co/greenlight/6ec1dc23-4715-4d9a-ac32-bd947366fb97",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a42b23fa394d&co=Greenlight&ti=Senior%20Product%20Manager%2C%20Conversion%20Rate%20Optimization",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a42b23fa394d&co=Greenlight&ti=Senior%20Product%20Manager%2C%20Conversion%20Rate%20Optimization",
-  "company_about": "Greenlight is a family fintech (debit card, GPS trackers) with 6.5M family members.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Greenlight&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Staff PM for agentic ads buying, per title only (unclear).",
   "bucket": "Remote (US)",
@@ -15235,6 +14977,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=88c0b6605253&co=Livecareer&ti=Senior%20Product%20Manager%20II%20%28Growth%20%26%20Traffic%29",
   "company_about": "BOLD (LiveCareer) runs multi-brand career and job-search sites with a job marketplace.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Livecareer&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager - Simple Trading, Growth & Retention",
+  "company": "okx",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-simple-trading-growth-retention",
+  "posted": "2026-11-28T18:31:12+00:00",
+  "source": "wwr",
+  "company_name": "OKX",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-28T21:13:06.621660+00:00",
+  "last_seen": "2026-11-28",
+  "company_display": "OKX",
+  "about": "",
+  "signals": [],
+  "id": "5935cd393db5",
+  "score": 0,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match -10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5935cd393db5&co=OKX&ti=Principal%20Product%20Manager%20-%20Simple%20Trading%2C%20Growth%20%26%20Retention",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5935cd393db5&co=OKX&ti=Principal%20Product%20Manager%20-%20Simple%20Trading%2C%20Growth%20%26%20Retention",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OKX&network=%5B%22S%22%5D"
  },
  {
   "about": "",
