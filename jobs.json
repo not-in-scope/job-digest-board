@@ -1492,78 +1492,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Socure&network=%5B%22S%22%5D"
  },
  {
-  "about": "Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-  "blurb": "Owns 0-to-1 and 1-to-N internal AI products (agents, copilots, workflow automation) and AI quality evals.",
-  "bucket": "SF / Bay",
-  "comp": "$210\u2013289K",
-  "company": "okta",
-  "company_display": "Okta",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-30T19:23:31.613251+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "0-to-1 AI/LLM scope, evals",
-    "hi"
-   ],
-   [
-    "$210-289K base, Bay Area",
-    "hi"
-   ],
-   [
-    "No energy/data-platform axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "1d98e0da374e",
-  "last_seen": "2026-11-29",
-  "liked": true,
-  "location": "San Francisco, California",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
-  "posted": "2026-10-30T15:04:37-04:00",
-  "role10": 5,
-  "role_pts": 26,
-  "score": 60,
-  "score_why": "unknown sector 10 \u00b7 role match 26 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "ai",
-   "compliance",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-07T03:20:20.304Z",
-  "summary": {
-   "at": "2026-10-30T22:46:27Z",
-   "company": "Okta builds identity and access security software; this team is its internal Enterprise AI group.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns 0-to-1 and 1-to-N internal AI products (agents, copilots, workflow automation) and AI quality evals.",
-   "source": "posting",
-   "why": [
-    "0-to-1 AI/LLM scope, evals",
-    "$210-289K base, Bay Area",
-    "No energy/data-platform axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Principal Product Manager, Enterprise AI",
-  "url": "https://www.okta.com/company/careers/opportunity/8332523?gh_jid=8332523",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1d98e0da374e&co=Okta&ti=Principal%20Product%20Manager%2C%20Enterprise%20AI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1d98e0da374e&co=Okta&ti=Principal%20Product%20Manager%2C%20Enterprise%20AI",
-  "company_about": "Okta builds identity and access security software; this team is its internal Enterprise AI group.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Okta&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns enterprise adoption: SSO, compliance readiness and Console UX that unblock upmarket deals.",
   "bucket": "Remote (US)",
@@ -2314,73 +2242,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b167b2bbd9ea&co=Evolvevacationrental&ti=Principal%20Product%20Manager%2C%20Protection%20Programs",
   "company_about": "Evolve is a vacation rental management company; this role covers its damage, travel and chargeback insurance programs.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Evolvevacationrental&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Builds data assets, models and agentic AI platform capabilities for AcuityAI.",
-  "bucket": "Remote (US)",
-  "comp": "$175\u2013215K",
-  "company": "acuitymd",
-  "company_display": "Acuitymd",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-30T23:14:19.702790+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data platform + AI/LLM scope",
-    "hi"
-   ],
-   [
-    "$175-215K, Boston or Remote",
-    "hi"
-   ],
-   [
-    "Healthcare data, commercial not mission",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a7baaf494f8e",
-  "last_seen": "2026-11-29",
-  "location": "Boston or Remote",
-  "posted": "2026-10-30T16:07:34-04:00",
-  "role10": 3,
-  "role_pts": 17,
-  "score": 57,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 17 \u00b7 your \ud83d\udc4d +8",
-  "sector": "health",
-  "signals": [
-   "platform",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-31T13:46:25Z",
-   "company": "AcuityMD is an AI platform for MedTech commercial teams built on healthcare data; backed by Benchmark, Redpoint.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Builds data assets, models and agentic AI platform capabilities for AcuityAI.",
-   "source": "posting",
-   "why": [
-    "Data platform + AI/LLM scope",
-    "$175-215K, Boston or Remote",
-    "Healthcare data, commercial not mission"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Platform Product Manager",
-  "url": "https://job-boards.greenhouse.io/acuitymd/jobs/6239875004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a7baaf494f8e&co=Acuitymd&ti=Senior%20Platform%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a7baaf494f8e&co=Acuitymd&ti=Senior%20Platform%20Product%20Manager",
-  "company_about": "AcuityMD is an AI platform for MedTech commercial teams built on healthcare data; backed by Benchmark, Redpoint.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Acuitymd&network=%5B%22S%22%5D"
  },
  {
   "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
@@ -5089,72 +4950,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Crunchyroll&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Sets strategy for healthcare AI and data products and mentors PMs; senior IC with investment-case work.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "mcghealth",
-  "company_display": "Mcghealth",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-30T19:23:31.613251+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Regulated healthcare data, health access",
-    "hi"
-   ],
-   [
-    "Remote US, $163-228K",
-    "hi"
-   ],
-   [
-    "Wants 10-15 yrs, healthcare domain",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "26fc6c615f54",
-  "last_seen": "2026-11-29",
-  "location": "Remote",
-  "posted": "2026-10-30T14:57:17-04:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 44,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12",
-  "sector": "health",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-30T22:46:27Z",
-   "company": "MCG (Hearst-owned) sells evidence-based clinical guidelines and AI/data products to payers and providers.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Sets strategy for healthcare AI and data products and mentors PMs; senior IC with investment-case work.",
-   "source": "posting",
-   "why": [
-    "Regulated healthcare data, health access",
-    "Remote US, $163-228K",
-    "Wants 10-15 yrs, healthcare domain"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager",
-  "url": "https://job-boards.greenhouse.io/mcghealth/jobs/8924750002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=26fc6c615f54&co=Mcghealth&ti=Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=26fc6c615f54&co=Mcghealth&ti=Principal%20Product%20Manager",
-  "company_about": "MCG (Hearst-owned) sells evidence-based clinical guidelines and AI/data products to payers and providers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Mcghealth&network=%5B%22S%22%5D"
- },
- {
   "about": "Chainguard is the trusted source for open source.",
   "blurb": "Owns the partnerships and integrations roadmap for how Chainguard fits customer toolchains.",
   "bucket": "Remote (US)",
@@ -5621,6 +5416,51 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=50eb93dab89d&co=Lambda&ti=Staff%20Product%20Manager%20-%20Storage",
   "company_about": "Lambda is an AI GPU cloud serving tens of thousands of customers, from researchers to hyperscalers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lambda&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager | Housing",
+  "company": "eliseai",
+  "location": "New York City / San Francisco",
+  "url": "https://jobs.ashbyhq.com/EliseAI/ee6ccccf-5e68-4179-b20a-dcd800e50bc8",
+  "posted": "2026-11-09T20:18:04.509000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$200\u2013280K",
+  "bucket": "SF / Bay",
+  "sector": "health",
+  "blurb": "About the Role Housing is one of the most operationally complex industries in the world. Every day, property teams manage high volumes of resident communication, leasing operations, maintenance, payments, compliance, and countless workflows that directly \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "Eliseai",
+  "about": "At EliseAI, we believe there is enormous opportunity to build technology that meaningfully improves both property operations and resident experiences.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "50e98d9d5dd6",
+  "score": 41,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=50e98d9d5dd6&co=Eliseai&ti=Senior%20Product%20Manager%20%7C%20Housing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=50e98d9d5dd6&co=Eliseai&ti=Senior%20Product%20Manager%20%7C%20Housing",
+  "company_about": "Together, we\u2019re building AI that\u2019s advanced and transformative for real estate and healthcare, better than believed possible.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Eliseai&network=%5B%22S%22%5D"
  },
  {
   "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
@@ -6880,6 +6720,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Orchestration",
+  "company": "fivetran",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration",
+  "posted": "2026-11-29T06:02:32+00:00",
+  "source": "wwr",
+  "company_name": "Fivetran",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "Fivetran",
+  "about": "",
+  "signals": [],
+  "id": "6985634fe7f4",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Data pipeline category leader",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
+  "company_about": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -10248,7 +10135,7 @@
  },
  {
   "about": "",
-  "blurb": "product",
+  "blurb": "Owns product vision for financial-crime prevention and compliance products sold to banks, fintechs and payment providers.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "trm-labs",
@@ -10259,15 +10146,19 @@
   "first_seen": "2026-11-29T03:10:44.245787+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 7/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Compliance/regulated data fit",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Lead 0-to-1 platform scope",
+    "hi"
+   ],
+   [
+    "Crypto domain; Remote US",
     "hi"
    ]
   ],
@@ -10283,14 +10174,26 @@
   "sector": "",
   "signals": [],
   "source": "remoteok",
-  "summary": null,
+  "summary": {
+   "at": "2026-11-29T14:46:40Z",
+   "company": "TRM Labs sells AI-powered blockchain intelligence to investigators and institutions for crime tracing and compliance.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product vision for financial-crime prevention and compliance products sold to banks, fintechs and payment providers.",
+   "source": "posting",
+   "why": [
+    "Compliance/regulated data fit",
+    "Lead 0-to-1 platform scope",
+    "Crypto domain; Remote US"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Lead Product Manager, Financial Institutions",
   "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=44a77e09f956&co=TRM%20Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=44a77e09f956&co=TRM%20Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
-  "company_about": "Uncover illicit activity and disrupt threats with TRM. Bring AI and all-source intelligence into every investigation.",
+  "company_about": "TRM Labs sells AI-powered blockchain intelligence to investigators and institutions for crime tracing and compliance.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TRM+Labs&network=%5B%22S%22%5D"
  },
  {
@@ -11781,6 +11684,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Platform Product Manager, Platform & Cloud Security",
+  "company": "rubrik-job-board",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-platform-product-manager-platform-cloud-security",
+  "posted": "2026-11-29T06:02:32+00:00",
+  "source": "wwr",
+  "company_name": "Rubrik Job Board",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "Rubrik Job Board",
+  "about": "",
+  "signals": [
+   "platform"
+  ],
+  "id": "ff737e834386",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "platform",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ff737e834386&co=Rubrik%20Job%20Board&ti=Staff%20Platform%20Product%20Manager%2C%20Platform%20%26%20Cloud%20Security",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ff737e834386&co=Rubrik%20Job%20Board&ti=Staff%20Platform%20Product%20Manager%2C%20Platform%20%26%20Cloud%20Security",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Job+Board&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Leads strategy and development of professional trading tools and the end-to-end trading experience.",
   "bucket": "Remote (US)",
@@ -12267,7 +12215,7 @@
   "last_seen": "2026-11-29",
   "liked": true,
   "location": "Remote",
-  "posted": "2026-11-21T03:12:14.031122+00:00",
+  "posted": "2026-11-20T21:27:33.366982+00:00",
   "role10": 0,
   "role_pts": 0,
   "score": 18,
@@ -13237,8 +13185,94 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gusto&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Databases",
+  "company": "rubrik-job-board",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-product-manager-databases",
+  "posted": "2026-11-29T18:32:49+00:00",
+  "source": "wwr",
+  "company_name": "Rubrik Job Board",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "Rubrik Job Board",
   "about": "",
-  "blurb": "product",
+  "signals": [],
+  "id": "348364534ce5",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=348364534ce5&co=Rubrik%20Job%20Board&ti=Staff%20Product%20Manager%2C%20Databases",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=348364534ce5&co=Rubrik%20Job%20Board&ti=Staff%20Product%20Manager%2C%20Databases",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Job+Board&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr Product Manager",
+  "company": "beyondtrust",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager",
+  "posted": "2026-11-29T06:01:15+00:00",
+  "source": "wwr",
+  "company_name": "BeyondTrust",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "BeyondTrust",
+  "about": "",
+  "signals": [],
+  "id": "d8ee38f1f1f2",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8ee38f1f1f2&co=BeyondTrust&ti=Sr%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8ee38f1f1f2&co=BeyondTrust&ti=Sr%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=BeyondTrust&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns Custody strategy and roadmap: wallet management and controls on how institutional assets are held and moved.",
   "bucket": "Remote (US)",
   "comp": "$216\u2013248K",
   "company": "paxos",
@@ -13249,12 +13283,20 @@
   "first_seen": "2026-11-29T03:10:44.245787+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 5/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Regulated institutional platform",
+    "hi"
+   ],
+   [
+    "Crypto custody, no energy/climate",
+    "hi"
+   ],
+   [
+    "$216-248K, Remote US",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -13269,14 +13311,26 @@
   "sector": "",
   "signals": [],
   "source": "remoteok",
-  "summary": null,
+  "summary": {
+   "at": "2026-11-29T14:46:40Z",
+   "company": "Paxos builds blockchain infrastructure to tokenize, custody, trade and settle assets for large financial institutions.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Custody strategy and roadmap: wallet management and controls on how institutional assets are held and moved.",
+   "source": "posting",
+   "why": [
+    "Regulated institutional platform",
+    "Crypto custody, no energy/climate",
+    "$216-248K, Remote US"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Custody",
   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3dcb9539c721&co=Paxos&ti=Senior%20Product%20Manager%2C%20Custody",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3dcb9539c721&co=Paxos&ti=Senior%20Product%20Manager%2C%20Custody",
-  "company_about": "",
+  "company_about": "Paxos builds blockchain infrastructure to tokenize, custody, trade and settle assets for large financial institutions.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Paxos&network=%5B%22S%22%5D"
  },
  {
@@ -14666,6 +14720,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8de447469485&co=Xsolla&ti=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards",
   "company_about": "Xsolla is a global commerce company providing payment and monetization tools for video game developers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Xsolla&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Growth",
+  "company": "maven-clinic",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth",
+  "posted": "2026-11-29T18:33:08+00:00",
+  "source": "wwr",
+  "company_name": "Maven Clinic",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "last_seen": "2026-11-29",
+  "company_display": "Maven Clinic",
+  "about": "",
+  "signals": [],
+  "id": "e3ecf22f350d",
+  "score": 0,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match -10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e3ecf22f350d&co=Maven%20Clinic&ti=Senior%20Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e3ecf22f350d&co=Maven%20Clinic&ti=Senior%20Product%20Manager%2C%20Growth",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
  },
  {
   "about": "",
