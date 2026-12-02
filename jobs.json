@@ -98,18 +98,21 @@
   "hidden": false,
   "id": "f481eb4d28ff",
   "last_seen": "2026-12-02",
+  "liked": true,
   "location": "Seattle, Washington, United States",
   "posted": "2026-11-30T13:41:47-05:00",
   "role10": 3,
   "role_pts": 14,
-  "score": 54,
-  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 14 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
+  "score": 64,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 14 \u00b7 your \ud83d\udc4d +16 \u00b7 target company +4",
   "sector": "iot",
   "signals": [
    "api",
    "AI/LLM"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-01T05:08:24.491Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "Anduril is a defense tech company; Lattice OS fuses data streams into a command-and-control system.",
@@ -127,9 +130,6 @@
   "tier": "network",
   "title": "Senior Software Product Manager, SDK/API",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311913007?gh_jid=5311913007",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:08:24.491Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
   "company_about": "Anduril is a defense tech company; Lattice OS fuses data streams into a command-and-control system.",
@@ -203,110 +203,204 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Healthcare",
-  "company": "openai",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
-  "posted": "2026-12-01T19:03:10.595000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$401K \u2013 $510K",
-  "bucket": "SF / Bay",
-  "sector": "ai",
-  "blurb": "About the role We are looking for a Product Manager for our ChatGPT for Clinicians product, a free experience that brings the best models and clinical evidence to verified healthcare providers. This is a hands-on individual contributor role.",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "OpenAI",
   "about": "We are a mission-driven organization focused on ensuring AI delivers better health outcomes at population-level scale.",
+  "blurb": "Owns ChatGPT for Clinicians as a hands-on IC, working with clinicians and OpenAI's health research team.",
+  "bucket": "SF / Bay",
+  "comp": "$401K \u2013 $510K",
+  "company": "openai",
+  "company_display": "OpenAI",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Healthcare AI, health access",
+    "hi"
+   ],
+   [
+    "SF on-site, $401-510K",
+    "hi"
+   ],
+   [
+    "Clinical depth likely expected",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "718449d2412a",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco",
+  "posted": "2026-12-01T19:03:10.595000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 51,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "sector": "ai",
   "signals": [
    "compliance"
   ],
-  "id": "718449d2412a",
-  "score": 51,
-  "role10": 2,
-  "tier": "network",
-  "target": "b",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "OpenAI is a public benefit corporation building ChatGPT and frontier models; this team builds healthcare products.",
+   "context": "OpenAI sells ChatGPT subscriptions and API access. It competes with Anthropic and Google. ChatGPT for Clinicians is a free product for verified healthcare providers.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns ChatGPT for Clinicians as a hands-on IC, working with clinicians and OpenAI's health research team.",
+   "source": "posting",
+   "why": [
+    "Healthcare AI, health access",
+    "SF on-site, $401-510K",
+    "Clinical depth likely expected"
    ]
-  ],
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Product Manager, Healthcare",
+  "url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=718449d2412a&co=OpenAI&ti=Product%20Manager%2C%20Healthcare",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=718449d2412a&co=OpenAI&ti=Product%20Manager%2C%20Healthcare",
-  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "company_about": "OpenAI sells ChatGPT subscriptions and API access. It competes with Anthropic and Google. ChatGPT for Clinicians is a free product for verified healthcare providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Agent Safety",
-  "company": "openai",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1",
-  "posted": "2026-12-01T19:02:37.321000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$401K \u2013 $445K",
-  "bucket": "SF / Bay",
-  "sector": "ai",
-  "blurb": "We lead OpenAI's commitment to developing and deploying safe Artificial General Intelligence (AGI), fostering a culture of trust, responsibility, and transparency. Our goal is to continuously learn from deployments, distribute AI\u2019s benefits widely, and ensure \u2026",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "OpenAI",
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
+  "blurb": "Owns product for agent safety: safeguards and evaluations that limit misuse of OpenAI's agents.",
+  "bucket": "SF / Bay",
+  "comp": "$401K \u2013 $445K",
+  "company": "openai",
+  "company_display": "OpenAI",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Safety/governance, not data",
+    "hi"
+   ],
+   [
+    "SF on-site, $401-445K",
+    "hi"
+   ],
+   [
+    "Fits AI interest, weak on background",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "c3f5925f7391",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco",
+  "posted": "2026-12-01T19:02:37.321000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 51,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "sector": "ai",
   "signals": [
    "compliance"
   ],
-  "id": "c3f5925f7391",
-  "score": 51,
-  "role10": 2,
-  "tier": "network",
-  "target": "b",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "OpenAI is a public benefit corporation building ChatGPT and frontier models; Safety Systems guards model deployment.",
+   "context": "OpenAI sells ChatGPT subscriptions and API access. It competes with Anthropic and Google. Safety Systems builds safeguards, evaluations and red-teaming for its models.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product for agent safety: safeguards and evaluations that limit misuse of OpenAI's agents.",
+   "source": "posting",
+   "why": [
+    "Safety/governance, not data",
+    "SF on-site, $401-445K",
+    "Fits AI interest, weak on background"
    ]
-  ],
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Product Manager, Agent Safety",
+  "url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c3f5925f7391&co=OpenAI&ti=Product%20Manager%2C%20Agent%20Safety",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c3f5925f7391&co=OpenAI&ti=Product%20Manager%2C%20Agent%20Safety",
-  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "company_about": "OpenAI sells ChatGPT subscriptions and API access. It competes with Anthropic and Google. Safety Systems builds safeguards, evaluations and red-teaming for its models.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
+  "blurb": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
+  "bucket": "Seattle",
+  "comp": "$167\u2013222K",
+  "company": "andurilindustries",
+  "company_display": "Anduril",
+  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-03T20:30:24.077020+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Defense, needs Secret clearance",
+    "hi"
+   ],
+   [
+    "IAM/security PM, no data axis",
+    "hi"
+   ],
+   [
+    "Seattle, $167-222K base",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "bf15196bb1d0",
+  "last_seen": "2026-12-02",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-11-03T12:00:00-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 50,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16 \u00b7 target company +4",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-03T22:46:48Z",
+   "company": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
+   "source": "posting",
+   "why": [
+    "Defense, needs Secret clearance",
+    "IAM/security PM, no data axis",
+    "Seattle, $167-222K base"
+   ]
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Senior Product Manager, Identity",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283129007?gh_jid=5283129007",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-02T12:57:57.478Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
+  "company_about": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -435,69 +529,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d71af5630e02&co=OpenAI&ti=Product%20Manager%2C%20ChatGPT%20Business%20Growth",
   "company_about": "OpenAI's ChatGPT Business team grows self-serve team adoption of ChatGPT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
- },
- {
-  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
-  "blurb": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
-  "bucket": "Seattle",
-  "comp": "$167\u2013222K",
-  "company": "andurilindustries",
-  "company_display": "Anduril",
-  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-03T20:30:24.077020+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Defense, needs Secret clearance",
-    "hi"
-   ],
-   [
-    "IAM/security PM, no data axis",
-    "hi"
-   ],
-   [
-    "Seattle, $167-222K base",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "bf15196bb1d0",
-  "last_seen": "2026-12-02",
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-11-03T12:00:00-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 40,
-  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-03T22:46:48Z",
-   "company": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
-   "source": "posting",
-   "why": [
-    "Defense, needs Secret clearance",
-    "IAM/security PM, no data axis",
-    "Seattle, $167-222K base"
-   ]
-  },
-  "target": "c",
-  "tier": "network",
-  "title": "Senior Product Manager, Identity",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283129007?gh_jid=5283129007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
-  "company_about": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
   "about": "Exa is building a search engine for the AI era.",
@@ -909,6 +940,143 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d2d0a1b74223&co=Natera&ti=Senior%20Product%20Manager%2C%20ClinicalAI%20Real-World%20Data%20%28RWD%29",
   "company_about": "Natera is a genetic testing company; its ClinicalAI team turns clinical documents into structured data.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Natera&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-24T01:09:03.622612+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Regulated brokerage infrastructure",
+    "hi"
+   ],
+   [
+    "Remote Americas, comp unstated",
+    "hi"
+   ],
+   [
+    "Fintech, no energy/carbon data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "b4ca95f9c0e1",
+  "last_seen": "2026-12-02",
+  "location": "Remote - Americas, Remote EU ",
+  "posted": "2026-11-23T17:44:07-05:00",
+  "role10": 3,
+  "role_pts": 15,
+  "score": 66,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +16",
+  "sector": "compliance",
+  "signals": [
+   "compliance",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-24T14:46:46Z",
+   "company": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
+   "source": "posting",
+   "why": [
+    "Regulated brokerage infrastructure",
+    "Remote Americas, comp unstated",
+    "Fintech, no energy/carbon data"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Lead Product Manager, Multimodal Clearing",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6268872004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
+  "company_about": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
+  "blurb": "Owns the GTPN API products for partners building financial experiences.",
+  "bucket": "SF / Bay",
+  "comp": "$160K \u2013 $230K",
+  "company": "airwallex",
+  "company_display": "Airwallex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-23T03:00:12.819339+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Regulated payments platform",
+    "hi"
+   ],
+   [
+    "SF/remote, $160-230K",
+    "hi"
+   ],
+   [
+    "API platform, no energy axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "d8e0bb352a24",
+  "last_seen": "2026-12-02",
+  "location": "US - San Francisco / Remote",
+  "posted": "2026-11-23T02:06:39.254000+00:00",
+  "role10": 4,
+  "role_pts": 22,
+  "score": 65,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 your \ud83d\udc4d +8",
+  "sector": "compliance",
+  "signals": [
+   "energy",
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-23T14:47:07Z",
+   "company": "Airwallex is a regulated global payments and financial platform with 85+ licenses and 2,700+ staff.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the GTPN API products for partners building financial experiences.",
+   "source": "posting",
+   "why": [
+    "Regulated payments platform",
+    "SF/remote, $160-230K",
+    "API platform, no energy axis"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Senior Product Manager, GTPN",
+  "url": "https://jobs.ashbyhq.com/airwallex/345ac70c-c7ce-452c-92e4-5c792b8c0faa",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-02T12:57:57.530Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8e0bb352a24&co=Airwallex&ti=Senior%20Product%20Manager%2C%20GTPN",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8e0bb352a24&co=Airwallex&ti=Senior%20Product%20Manager%2C%20GTPN",
+  "company_about": "Airwallex is a regulated global payments and financial platform with 85+ licenses and 2,700+ staff.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
   "about": "We're based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere.",
@@ -1388,6 +1556,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hellopatient&network=%5B%22S%22%5D"
  },
  {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "0-to-1 regulated infrastructure",
+    "hi"
+   ],
+   [
+    "needs clearing and crypto depth",
+    "hi"
+   ],
+   [
+    "Remote Americas, no comp",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f9fe3e0eca91",
+  "last_seen": "2026-12-02",
+  "location": "Remote - Americas",
+  "posted": "2026-11-30T14:04:42-05:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 63,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +16",
+  "sector": "compliance",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
+   "source": "posting",
+   "why": [
+    "0-to-1 regulated infrastructure",
+    "needs clearing and crypto depth",
+    "Remote Americas, no comp"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Lead Product Manager, Tokenized Clearing",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6242565004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
+  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
   "blurb": "Owns the 0-to-1 roadmap for Auth0 for AI Agents: agent identity, access, and MCP-style standards.",
   "bucket": "Seattle",
@@ -1456,6 +1690,208 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0828e3da8fde&co=Okta&ti=Senior%20Product%20Manager%2C%20AI%20Products%20%28Auth0%29",
   "company_about": "Auth0, Okta's customer identity platform for developers, now building identity and access for AI agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Okta&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Owns margin and risk products for Alpaca Prime, the new prime brokerage offering.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Regulated, risk-heavy domain",
+    "hi"
+   ],
+   [
+    "Remote Americas, not US-only",
+    "hi"
+   ],
+   [
+    "Finance, not energy/climate",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "be0abc1d2035",
+  "last_seen": "2026-12-02",
+  "location": "Remote - Americas",
+  "posted": "2026-12-01T09:41:12-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 60,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +16",
+  "sector": "compliance",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Alpaca is a brokerage-infrastructure API company and self-clearing broker-dealer, 400+ people, backed by $400M.",
+   "context": "Alpaca sells trading and custody APIs to broker-dealers, advisors and crypto exchanges, and earns on trading and account fees. It competes with Apex Fintech Solutions, DriveWealth and Interactive Brokers' institutional arm.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns margin and risk products for Alpaca Prime, the new prime brokerage offering.",
+   "source": "posting",
+   "why": [
+    "Regulated, risk-heavy domain",
+    "Remote Americas, not US-only",
+    "Finance, not energy/climate"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, Margin & Risk (Prime)",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275358004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
+  "company_about": "Alpaca sells trading and custody APIs to broker-dealers, advisors and crypto exchanges, and earns on trading and account fees. It competes with Apex Fintech Solutions, DriveWealth and Interactive Brokers' institutional arm.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Owns the client dashboard and mobile experience for Alpaca Prime, a new prime brokerage for hedge funds.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Fintech UI, thin data axis",
+    "hi"
+   ],
+   [
+    "Remote Americas, not US-only",
+    "hi"
+   ],
+   [
+    "No comp stated",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "0a96836c796a",
+  "last_seen": "2026-12-02",
+  "location": "Remote - Americas",
+  "posted": "2026-12-01T09:33:53-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 60,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +16",
+  "sector": "compliance",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Alpaca is a brokerage-infrastructure API company and self-clearing broker-dealer, 400+ people, backed by $400M.",
+   "context": "Alpaca sells trading and custody APIs to broker-dealers, advisors and crypto exchanges, and earns on trading and account fees. It competes with Apex Fintech Solutions, DriveWealth and Interactive Brokers' institutional arm.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the client dashboard and mobile experience for Alpaca Prime, a new prime brokerage for hedge funds.",
+   "source": "posting",
+   "why": [
+    "Fintech UI, thin data axis",
+    "Remote Americas, not US-only",
+    "No comp stated"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, Dashboard & Mobile (Prime)",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275357004",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-02T12:57:57.478Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
+  "company_about": "Alpaca sells trading and custody APIs to broker-dealers, advisors and crypto exchanges, and earns on trading and account fees. It competes with Apex Fintech Solutions, DriveWealth and Interactive Brokers' institutional arm.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "needs deep trading/FIX expertise",
+    "hi"
+   ],
+   [
+    "regulated but not data platform",
+    "hi"
+   ],
+   [
+    "Remote Americas, no comp",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "c82f320d5528",
+  "last_seen": "2026-12-02",
+  "location": "Remote - Americas",
+  "posted": "2026-11-30T14:25:22-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 60,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +16",
+  "sector": "compliance",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
+   "source": "posting",
+   "why": [
+    "needs deep trading/FIX expertise",
+    "regulated but not data platform",
+    "Remote Americas, no comp"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, Trading (Prime)",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6272981004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
+  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
   "about": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers.",
@@ -1660,6 +2096,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6e8f481a6797&co=Fieldguide&ti=Principal%2FStaff%20Product%20Manager%2C%20Risk%20Advisory",
   "company_about": "Fieldguide makes AI-native software for audit and risk advisory firms, used by most top-100 CPA firms.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
+  "bucket": "Remote (US)",
+  "comp": "$150\u2013187K",
+  "company": "gomotive",
+  "company_display": "Motive",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-14T02:38:11.503281+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Data platform + partner data products",
+    "hi"
+   ],
+   [
+    "Consent/access controls, data schedules",
+    "hi"
+   ],
+   [
+    "Remote US; $150-187K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "393705b2ca86",
+  "last_seen": "2026-12-02",
+  "location": "United States - Remote",
+  "posted": "2026-11-13T16:06:25-05:00",
+  "role10": 6,
+  "role_pts": 29,
+  "score": 59,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 29",
+  "sector": "iot",
+  "signals": [
+   "data",
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-14T14:46:12Z",
+   "company": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
+   "source": "posting",
+   "why": [
+    "Data platform + partner data products",
+    "Consent/access controls, data schedules",
+    "Remote US; $150-187K below target"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager - Data Partnerships",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8933687002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
+  "company_about": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
  },
  {
   "about": "Fireworks AI is an equal-opportunity employer.",
@@ -1933,73 +2436,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "alpaca",
-  "company_display": "Alpaca",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Regulated brokerage infrastructure",
-    "hi"
-   ],
-   [
-    "Remote Americas, comp unstated",
-    "hi"
-   ],
-   [
-    "Fintech, no energy/carbon data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b4ca95f9c0e1",
-  "last_seen": "2026-12-02",
-  "location": "Remote - Americas, Remote EU ",
-  "posted": "2026-11-23T17:44:07-05:00",
-  "role10": 3,
-  "role_pts": 15,
-  "score": 58,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
-   "source": "posting",
-   "why": [
-    "Regulated brokerage infrastructure",
-    "Remote Americas, comp unstated",
-    "Fintech, no energy/carbon data"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead Product Manager, Multimodal Clearing",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6268872004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
-  "company_about": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
- },
- {
   "about": "Fieldguide\u2019s team is inclusive, driven, humble and supportive.",
   "blurb": "Leads the Tax Agents product: AI agents automating tax practitioners' work.",
   "bucket": "SF / Bay",
@@ -2137,140 +2573,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Affinipay1&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "Owns the GTPN API products for partners building financial experiences.",
-  "bucket": "SF / Bay",
-  "comp": "$160K \u2013 $230K",
-  "company": "airwallex",
-  "company_display": "Airwallex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-23T03:00:12.819339+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Regulated payments platform",
-    "hi"
-   ],
-   [
-    "SF/remote, $160-230K",
-    "hi"
-   ],
-   [
-    "API platform, no energy axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "d8e0bb352a24",
-  "last_seen": "2026-12-02",
-  "location": "US - San Francisco / Remote",
-  "posted": "2026-11-23T02:06:39.254000+00:00",
-  "role10": 4,
-  "role_pts": 22,
-  "score": 57,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 22",
-  "sector": "compliance",
-  "signals": [
-   "energy",
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-23T14:47:07Z",
-   "company": "Airwallex is a regulated global payments and financial platform with 85+ licenses and 2,700+ staff.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the GTPN API products for partners building financial experiences.",
-   "source": "posting",
-   "why": [
-    "Regulated payments platform",
-    "SF/remote, $160-230K",
-    "API platform, no energy axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, GTPN",
-  "url": "https://jobs.ashbyhq.com/airwallex/345ac70c-c7ce-452c-92e4-5c792b8c0faa",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8e0bb352a24&co=Airwallex&ti=Senior%20Product%20Manager%2C%20GTPN",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8e0bb352a24&co=Airwallex&ti=Senior%20Product%20Manager%2C%20GTPN",
-  "company_about": "Airwallex is a regulated global payments and financial platform with 85+ licenses and 2,700+ staff.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
-  "bucket": "Remote (US)",
-  "comp": "$150\u2013187K",
-  "company": "gomotive",
-  "company_display": "Motive",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-14T02:38:11.503281+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data platform + partner data products",
-    "hi"
-   ],
-   [
-    "Consent/access controls, data schedules",
-    "hi"
-   ],
-   [
-    "Remote US; $150-187K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "393705b2ca86",
-  "last_seen": "2026-12-02",
-  "location": "United States - Remote",
-  "posted": "2026-11-13T16:06:25-05:00",
-  "role10": 6,
-  "role_pts": 29,
-  "score": 57,
-  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 29",
-  "sector": "iot",
-  "signals": [
-   "data",
-   "energy",
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-14T14:46:12Z",
-   "company": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
-   "source": "posting",
-   "why": [
-    "Data platform + partner data products",
-    "Consent/access controls, data schedules",
-    "Remote US; $150-187K below target"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager - Data Partnerships",
-  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8933687002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
-  "company_about": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns strategy, roadmap and economics for Protection Programs (damage, travel, chargeback insurance).",
   "bucket": "Remote (US)",
@@ -2402,72 +2704,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5bca96a9bf43&co=Baseten&ti=Product%20Manager%2C%20Training%20Platform",
   "company_about": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "alpaca",
-  "company_display": "Alpaca",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "0-to-1 regulated infrastructure",
-    "hi"
-   ],
-   [
-    "needs clearing and crypto depth",
-    "hi"
-   ],
-   [
-    "Remote Americas, no comp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f9fe3e0eca91",
-  "last_seen": "2026-12-02",
-  "location": "Remote - Americas",
-  "posted": "2026-11-30T14:04:42-05:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 55,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
-   "source": "posting",
-   "why": [
-    "0-to-1 regulated infrastructure",
-    "needs clearing and crypto depth",
-    "Remote Americas, no comp"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead Product Manager, Tokenized Clearing",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6242565004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
-  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
   "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
@@ -2842,6 +3078,7 @@
   "hidden": false,
   "id": "4cbb07559d63",
   "last_seen": "2026-12-01",
+  "liked": true,
   "location": "Evendale / Livonia / Remote",
   "posted": "2026-12-01T04:06:32.484665+00:00",
   "role10": 4,
@@ -2854,6 +3091,8 @@
    "data"
   ],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.184Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "GE Aerospace role; posting text unavailable, so the business is inferred from the title.",
@@ -2871,9 +3110,6 @@
   "tier": "good",
   "title": "Sr Staff Technical Product Manager \u2013 Data Product Marketplace, Defense & Systems Data Fabric",
   "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Sr-Staff-Technical-Product-Manager---Data-Product-Marketplace--Defense---Systems-Data-Fabric_R5040710-2",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.184Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4cbb07559d63&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager%20%E2%80%93%20Data%20Product%20Marketplace%2C%20Defense%20%26%20Systems%20Data%20Fabric",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4cbb07559d63&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager%20%E2%80%93%20Data%20Product%20Marketplace%2C%20Defense%20%26%20Systems%20Data%20Fabric",
   "company_about": "GE Aerospace role; posting text unavailable, so the business is inferred from the title.",
@@ -3216,169 +3452,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Margin & Risk (Prime)",
-  "company": "alpaca",
-  "location": "Remote - Americas",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275358004",
-  "posted": "2026-12-01T09:41:12-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "Our Alpaca Prime product team is looking for a Product Manager to own the margin and risk foundation of Alpaca Prime: the systems that allow our customers to deploy their strategies and allow the firm to manage the risk. In this role, you will define and ship \u2026",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Alpaca",
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "signals": [
-   "compliance"
-  ],
-  "id": "be0abc1d2035",
-  "score": 52,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
-  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
- },
- {
-  "title": "Product Manager, Dashboard & Mobile (Prime)",
-  "company": "alpaca",
-  "location": "Remote - Americas",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275357004",
-  "posted": "2026-12-01T09:33:53-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "Our Alpaca Prime product team is looking for a Product Manager to own the client-facing trading experience: the advanced trading dashboard on web and desktop, and the Alpaca Prime mobile app. In this role, you will define and ship the tools institutional \u2026",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Alpaca",
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "signals": [
-   "compliance"
-  ],
-  "id": "0a96836c796a",
-  "score": 52,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
-  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "alpaca",
-  "company_display": "Alpaca",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "needs deep trading/FIX expertise",
-    "hi"
-   ],
-   [
-    "regulated but not data platform",
-    "hi"
-   ],
-   [
-    "Remote Americas, no comp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c82f320d5528",
-  "last_seen": "2026-12-02",
-  "location": "Remote - Americas",
-  "posted": "2026-11-30T14:25:22-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 52,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
-   "source": "posting",
-   "why": [
-    "needs deep trading/FIX expertise",
-    "regulated but not data platform",
-    "Remote Americas, no comp"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Product Manager, Trading (Prime)",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6272981004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
-  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns Cloaked Pay: virtual and physical card systems, member verification and onboarding.",
   "bucket": "Remote (US)",
@@ -3447,58 +3520,138 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Agent - San Francisco | Palo Alto",
-  "company": "plaud",
-  "location": "San Francisco / Palo Alto / Remote",
-  "url": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
-  "posted": "2026-12-01T18:44:43.776000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": null,
+  "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
+  "blurb": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
   "bucket": "SF / Bay",
-  "sector": "compliance",
-  "blurb": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures \u2026",
-  "role_pts": 16,
-  "emailed": false,
+  "comp": "$190K \u2013 $270K",
+  "company": "airwallex",
+  "company_display": "Airwallex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-20T03:40:33.042520+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Growth/marketing PM, no data axis",
+    "hi"
+   ],
+   [
+    "Staff level, $190-270K",
+    "hi"
+   ],
+   [
+    "SF office 3 days a week",
+    "hi"
+   ]
+  ],
   "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "id": "85590855887a",
   "last_seen": "2026-12-02",
-  "company_display": "Plaud",
+  "location": "US - San Francisco / Remote",
+  "posted": "2026-11-20T02:16:38.379000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 52,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "sector": "compliance",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-20T14:46:41Z",
+   "company": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
+   "source": "posting",
+   "why": [
+    "Growth/marketing PM, no data axis",
+    "Staff level, $190-270K",
+    "SF office 3 days a week"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Growth",
+  "url": "https://jobs.ashbyhq.com/airwallex/616eda6b-59cc-46e1-a210-2b042644b374",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
+  "company_about": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Plaud Inc. is a Delaware-incorporated, San Francisco-based company.",
+  "blurb": "Owns the agent product that turns recorded conversations into actions for professionals.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "plaud",
+  "company_display": "Plaud",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer AI, hardware-led",
+    "hi"
+   ],
+   [
+    "SF/Palo Alto, Peninsula risk",
+    "hi"
+   ],
+   [
+    "No comp stated",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "31a0a4116fe6",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco / Palo Alto / Remote",
+  "posted": "2026-12-01T18:44:43.776000+00:00",
+  "role10": 3,
+  "role_pts": 16,
+  "score": 51,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 16",
+  "sector": "compliance",
   "signals": [
    "compliance",
    "AI/LLM",
    "B2B"
   ],
-  "id": "31a0a4116fe6",
-  "score": 51,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Plaud sells AI note-taking devices and software, with 3M+ users since 2023 and SOC 2 and HIPAA compliance.",
+   "context": "Plaud sells voice-recorder hardware plus AI transcription subscriptions to professionals. It competes with Otter.ai, Fireflies and Limitless. Revenue comes from device sales and paid plans.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the agent product that turns recorded conversations into actions for professionals.",
+   "source": "posting",
+   "why": [
+    "Consumer AI, hardware-led",
+    "SF/Palo Alto, Peninsula risk",
+    "No comp stated"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Agent - San Francisco | Palo Alto",
+  "url": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=31a0a4116fe6&co=Plaud&ti=Senior%20Product%20Manager%2C%20Agent%20-%20San%20Francisco%20%7C%20Palo%20Alto",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=31a0a4116fe6&co=Plaud&ti=Senior%20Product%20Manager%2C%20Agent%20-%20San%20Francisco%20%7C%20Palo%20Alto",
-  "company_about": "The only AI note-taking platform that bridges in-person, phone calls, and online meetings into one workflow, trusted by 2.5 million+ users globally. Discover...",
+  "company_about": "Plaud sells voice-recorder hardware plus AI transcription subscriptions to professionals. It competes with Otter.ai, Fireflies and Limitless. Revenue comes from device sales and paid plans.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaud&network=%5B%22S%22%5D"
  },
  {
@@ -3570,53 +3723,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ibotta&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, EMR Platform",
-  "company": "hims-and-hers",
-  "location": "US - Remote / Remote",
-  "url": "https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b",
-  "posted": "2026-11-24T23:21:55.655000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$200K \u2013 $235K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "About the Role: The EMR (electronic medical record) is the internal tool every clinician on the hims & hers platform uses to care for about 2.8M subscribers. You own it end to end: what clinicians see, the AI inside it, and the systems under it.",
-  "role_pts": 19,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Hims-And-Hers",
   "about": "We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery.",
+  "blurb": "Owns the EMR platform clinicians use for patient records and prescribing workflows.",
+  "bucket": "Remote (US)",
+  "comp": "$200K \u2013 $235K",
+  "company": "hims-and-hers",
+  "company_display": "Hims-And-Hers",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Health data platform, regulated",
+    "hi"
+   ],
+   [
+    "Remote US, $200-235K",
+    "hi"
+   ],
+   [
+    "Consumer telehealth, not mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "69186176caf9",
+  "last_seen": "2026-12-02",
+  "location": "US - Remote / Remote",
+  "posted": "2026-11-24T23:21:55.655000+00:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 51,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "sector": "health",
   "signals": [
    "platform",
    "compliance"
   ],
-  "id": "69186176caf9",
-  "score": 51,
-  "role10": 4,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "platform",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Hims & Hers is a public telehealth and wellness company selling prescriptions and care direct to consumers.",
+   "context": "Hims & Hers earns subscription and per-order revenue from consumers for treatments such as hair loss and weight management. It competes with Ro, Teladoc and Amazon One Medical.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the EMR platform clinicians use for patient records and prescribing workflows.",
+   "source": "posting",
+   "why": [
+    "Health data platform, regulated",
+    "Remote US, $200-235K",
+    "Consumer telehealth, not mission"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, EMR Platform",
+  "url": "https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=69186176caf9&co=Hims-And-Hers&ti=Product%20Manager%2C%20EMR%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=69186176caf9&co=Hims-And-Hers&ti=Product%20Manager%2C%20EMR%20Platform",
-  "company_about": "We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery.",
+  "company_about": "Hims & Hers earns subscription and per-order revenue from consumers for treatments such as hair loss and weight management. It competes with Ro, Teladoc and Amazon One Medical.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hims-And-Hers&network=%5B%22S%22%5D"
  },
  {
@@ -3957,57 +4128,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Delinea&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, GTM Agents",
-  "company": "anthropic",
-  "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
-  "posted": "2026-12-01T18:01:30-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$305\u2013385K",
-  "bucket": "Seattle",
-  "sector": "ai",
-  "blurb": "About the role Anthropic's customers increasingly work with a team made of people and Claude. Our account executives, business development reps and account managers work alongside Claude agents that help them understand accounts, reach customers and follow \u2026",
-  "role_pts": 6,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Anthropic",
   "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
+  "blurb": "Owns Claude agents that help account executives and BDRs research accounts and follow through.",
+  "bucket": "Seattle",
+  "comp": "$305\u2013385K",
+  "company": "anthropic",
+  "company_display": "Anthropic",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "AI agents, internal sales tooling",
+    "hi"
+   ],
+   [
+    "Seattle or SF, $305-385K",
+    "hi"
+   ],
+   [
+    "No energy or regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "60a01d0b01b4",
+  "last_seen": "2026-12-02",
+  "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+  "posted": "2026-12-01T18:01:30-05:00",
+  "role10": 1,
+  "role_pts": 6,
+  "score": 48,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 6 \u00b7 target company +8",
+  "sector": "ai",
   "signals": [
    "B2B",
    "0\u21921"
   ],
-  "id": "60a01d0b01b4",
-  "score": 48,
-  "role10": 1,
-  "tier": "good",
-  "target": "b",
-  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 6 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Anthropic is an AI safety and research company building the Claude models.",
+   "context": "Anthropic sells Claude via API and subscriptions to developers and enterprises. It competes with OpenAI and Google DeepMind. This team builds agents for Anthropic's own sales and account staff.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Claude agents that help account executives and BDRs research accounts and follow through.",
+   "source": "posting",
+   "why": [
+    "AI agents, internal sales tooling",
+    "Seattle or SF, $305-385K",
+    "No energy or regulated data"
    ]
-  ],
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Product Manager, GTM Agents",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
-  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "company_about": "Anthropic sells Claude via API and subscriptions to developers and enterprises. It competes with OpenAI and Google DeepMind. This team builds agents for Anthropic's own sales and account staff.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
  },
  {
@@ -4416,144 +4601,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Wheel&network=%5B%22S%22%5D"
  },
  {
-  "about": "We\u2019re committed to creating category-leading enterprise software that unleashes that power.",
-  "blurb": "Owns Maestro's end-to-end strategy and roadmap, including how coding agents build and run processes.",
-  "bucket": "Seattle",
-  "comp": "$190K \u2013 $250K",
-  "company": "uipath",
-  "company_display": "Uipath",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Principal scope, Bellevue",
-    "hi"
-   ],
-   [
-    "$190-250K, in comp range",
-    "hi"
-   ],
-   [
-    "Enterprise AI, no regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5c93af008e01",
-  "last_seen": "2026-11-24",
-  "liked": true,
-  "location": "Bellevue",
-  "posted": "2026-11-19T18:21:02.497000+00:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 47,
-  "score_why": "unknown sector 10 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "ai",
-   "B2B"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-19T22:48:24.339Z",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "UiPath sells enterprise automation software; Maestro is its agentic business process orchestration platform.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Maestro's end-to-end strategy and roadmap, including how coding agents build and run processes.",
-   "source": "posting",
-   "why": [
-    "Principal scope, Bellevue",
-    "$190-250K, in comp range",
-    "Enterprise AI, no regulated data"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Principal Product Manager, Agentic AI & Orchestration ",
-  "url": "https://jobs.ashbyhq.com/uipath/3c66daaf-10c7-4f03-ab54-a7849428a906",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5c93af008e01&co=Uipath&ti=Principal%20Product%20Manager%2C%20Agentic%20AI%20%26%20Orchestration%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5c93af008e01&co=Uipath&ti=Principal%20Product%20Manager%2C%20Agentic%20AI%20%26%20Orchestration%20",
-  "company_about": "UiPath sells enterprise automation software; Maestro is its agentic business process orchestration platform.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Uipath&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re committed to creating category-leading enterprise software that unleashes that power.",
-  "blurb": "Owns key Maestro experiences: agents, people and automations running business processes, discovery to launch.",
-  "bucket": "Seattle",
-  "comp": "$155K \u2013 $215K",
-  "company": "uipath",
-  "company_display": "Uipath",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Agentic workflow, no data axis",
-    "hi"
-   ],
-   [
-    "Bellevue, $155-215K",
-    "hi"
-   ],
-   [
-    "Seniority fits, domain generic",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "0bc42d046bce",
-  "last_seen": "2026-11-24",
-  "liked": true,
-  "location": "Bellevue",
-  "posted": "2026-11-19T18:12:59.557000+00:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 47,
-  "score_why": "unknown sector 10 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "ai",
-   "B2B"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-19T22:48:24.134Z",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "UiPath sells enterprise automation software; this role sits on Maestro, its agentic process orchestration product.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns key Maestro experiences: agents, people and automations running business processes, discovery to launch.",
-   "source": "posting",
-   "why": [
-    "Agentic workflow, no data axis",
-    "Bellevue, $155-215K",
-    "Seniority fits, domain generic"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Agentic AI & Orchestration",
-  "url": "https://jobs.ashbyhq.com/uipath/c475a00b-ac15-487c-b1b5-17d787841f85",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0bc42d046bce&co=Uipath&ti=Senior%20Product%20Manager%2C%20Agentic%20AI%20%26%20Orchestration",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0bc42d046bce&co=Uipath&ti=Senior%20Product%20Manager%2C%20Agentic%20AI%20%26%20Orchestration",
-  "company_about": "UiPath sells enterprise automation software; this role sits on Maestro, its agentic process orchestration product.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Uipath&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
   "bucket": "SF / Bay",
@@ -4817,57 +4864,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Deaa6Ad2-D184-436B-B69E-17F761Da1D94&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Connect",
-  "company": "gamma",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/gamma/098cd7f3-fc6f-49d8-8001-4f5d73c9374e",
-  "posted": "2026-12-01T19:30:42.441000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$225\u2013290K",
-  "bucket": "SF / Bay",
-  "sector": "ai",
-  "blurb": "You'll decide what that experience is. You'll own the Connect roadmap end to end: what agents and developers can do with Gamma, how well they can do it, and how it's priced and governed for the enterprises adopting it.",
-  "role_pts": 7,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Gamma",
   "about": "We're always excited about meeting great people.",
+  "blurb": "Owns Gamma's public API, MCP server, connectors and assistant integrations, including pricing and governance.",
+  "bucket": "SF / Bay",
+  "comp": "$225\u2013290K",
+  "company": "gamma",
+  "company_display": "Gamma",
+  "company_line": "Lenny 100; AI presentation product",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "API/platform scope, 0-to-1-ish",
+    "hi"
+   ],
+   [
+    "SF in-office, $225-290K",
+    "hi"
+   ],
+   [
+    "No energy or regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "08a72baca22d",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco",
+  "posted": "2026-12-01T19:30:42.441000+00:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 45,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 7 \u00b7 target company +4",
+  "sector": "ai",
   "signals": [
    "AI/LLM",
    "B2B"
   ],
-  "id": "08a72baca22d",
-  "score": 45,
-  "role10": 1,
-  "tier": "good",
-  "target": "c",
-  "company_line": "Lenny 100; AI presentation product",
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 7 \u00b7 target company +4",
-  "summary": null,
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Gamma is an AI tool for generating presentations, documents and websites; the posting gives no size.",
+   "context": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Gamma's public API, MCP server, connectors and assistant integrations, including pricing and governance.",
+   "source": "posting",
+   "why": [
+    "API/platform scope, 0-to-1-ish",
+    "SF in-office, $225-290K",
+    "No energy or regulated data"
    ]
-  ],
+  },
+  "target": "c",
+  "tier": "good",
+  "title": "Senior Product Manager, Connect",
+  "url": "https://jobs.ashbyhq.com/gamma/098cd7f3-fc6f-49d8-8001-4f5d73c9374e",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
-  "company_about": "We're always excited about meeting great people.",
+  "company_about": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
  },
  {
@@ -5074,72 +5135,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0cd2da5e2a02&co=Adyen&ti=Senior%20Product%20Manager%2C%20Capital",
   "company_about": "Adyen: global payments and financial platform; building Capital (lending) within its Financial OS.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
-  "bucket": "SF / Bay",
-  "comp": "$190K \u2013 $270K",
-  "company": "airwallex",
-  "company_display": "Airwallex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-20T03:40:33.042520+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Growth/marketing PM, no data axis",
-    "hi"
-   ],
-   [
-    "Staff level, $190-270K",
-    "hi"
-   ],
-   [
-    "SF office 3 days a week",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "85590855887a",
-  "last_seen": "2026-12-02",
-  "location": "US - San Francisco / Remote",
-  "posted": "2026-11-20T02:16:38.379000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 44,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "compliance",
-  "signals": [
-   "energy",
-   "compliance"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-20T14:46:41Z",
-   "company": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
-   "source": "posting",
-   "why": [
-    "Growth/marketing PM, no data axis",
-    "Staff level, $190-270K",
-    "SF office 3 days a week"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Growth",
-  "url": "https://jobs.ashbyhq.com/airwallex/616eda6b-59cc-46e1-a210-2b042644b374",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
-  "company_about": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -6204,53 +6199,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager",
-  "company": "clarium",
-  "location": "Remote/US / Remote",
-  "url": "https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc",
-  "posted": "2026-12-01T14:36:00.206000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$150\u2013190K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "As a Senior PM, you'll own a significant product domain within Astra OS, working alongside engineering, design, data, and our customer-facing teams to drive clarity and execution in an environment that still has a lot of green pasture. This is not a role \u2026",
-  "role_pts": 7,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Clarium",
   "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
+  "blurb": "Owns product for Astra OS, covering supply chain data visibility and workflow automation for hospitals.",
+  "bucket": "Remote (US)",
+  "comp": "$150\u2013190K",
+  "company": "clarium",
+  "company_display": "Clarium",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Messy data platform, healthcare",
+    "hi"
+   ],
+   [
+    "Remote US, $150-190K below target",
+    "hi"
+   ],
+   [
+    "Senior title, early stage",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8af2aeeec287",
+  "last_seen": "2026-12-02",
+  "location": "Remote/US / Remote",
+  "posted": "2026-12-01T14:36:00.206000+00:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 39,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 7",
+  "sector": "health",
   "signals": [
    "AI/LLM",
    "B2B"
   ],
-  "id": "8af2aeeec287",
-  "score": 39,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 7",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Clarium sells an AI supply chain platform (Astra OS) to hospitals; founded 2020, $43M raised, Series A.",
+   "context": "Hospitals and health systems pay subscriptions for supply chain visibility and automation. Customers named include Yale New Haven, Stanford and Kaiser. It competes with Workday and Oracle supply modules and Vizient-style tooling.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product for Astra OS, covering supply chain data visibility and workflow automation for hospitals.",
+   "source": "posting",
+   "why": [
+    "Messy data platform, healthcare",
+    "Remote US, $150-190K below target",
+    "Senior title, early stage"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager",
+  "url": "https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8af2aeeec287&co=Clarium&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8af2aeeec287&co=Clarium&ti=Senior%20Product%20Manager",
-  "company_about": "AI-Powered Supply Chain for Healthcare. Clarium\u2019s supply chain resilience platform provides real-time visibility and intelligent automation to unlock efficiency for hospitals and \u2026",
+  "company_about": "Hospitals and health systems pay subscriptions for supply chain visibility and automation. Customers named include Yale New Haven, Stanford and Kaiser. It competes with Workday and Oracle supply modules and Vizient-style tooling.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clarium&network=%5B%22S%22%5D"
  },
  {
@@ -7514,50 +7527,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Model Routing & Inference",
-  "company": "temporal",
-  "location": "San Francisco, California / Remote",
-  "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
-  "posted": "2026-12-01T17:19:58.847000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$160K \u2013 $262.5K",
-  "bucket": "SF / Bay",
-  "sector": "datainfra",
-  "blurb": "As Staff Product Manager, Model Routing & Inference, you\u2019ll own the developer experience for choosing and calling models across providers, with explicit policies for fallback, retries, and capacity. You\u2019ll help teams improve quality, cost, latency, and \u2026",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Temporal",
   "about": "",
-  "signals": [],
-  "id": "20b3a747aa11",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
+  "blurb": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
+  "bucket": "SF / Bay",
+  "comp": "$160K \u2013 $262.5K",
+  "company": "temporal",
+  "company_display": "Temporal",
   "company_line": "SEATTLE; durable-execution platform for developers",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Platform PM, 0-to-1 AI infra",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "Remote or SF, $160-262K",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "No energy or regulated data",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "20b3a747aa11",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, California / Remote",
+  "posted": "2026-12-01T17:19:58.847000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Temporal makes an open-source durable-execution platform for building reliable distributed apps.",
+   "context": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
+   "source": "posting",
+   "why": [
+    "Platform PM, 0-to-1 AI infra",
+    "Remote or SF, $160-262K",
+    "No energy or regulated data"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Staff Product Manager, Model Routing & Inference",
+  "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
-  "company_about": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
+  "company_about": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
  },
  {
@@ -7592,6 +7623,7 @@
   "hidden": false,
   "id": "78ffb15fdc69",
   "last_seen": "2026-12-01",
+  "liked": true,
   "location": "US - Remote",
   "posted": "2026-12-01T04:07:52.148302+00:00",
   "role10": 0,
@@ -7601,6 +7633,8 @@
   "sector": "",
   "signals": [],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.679Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
@@ -7618,9 +7652,6 @@
   "tier": "other",
   "title": "Lead Product Manager (Digital Health & Benefits Experience)",
   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Lead-Product-Manager--Digital-Health---Benefits-Experience-_R23288",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.679Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "company_about": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
@@ -10312,6 +10343,132 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Livecareer&network=%5B%22S%22%5D"
  },
  {
+  "about": "Atoms is a company driven by invention and continuous change - we are constantly reimagining our industries, building new products, and refining how we operate.",
+  "blurb": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
+  "bucket": "SF / Bay",
+  "comp": "$224\u2013272K",
+  "company": "cssmerge",
+  "company_display": "Atoms",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-19T03:46:39.598682+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer ops, no data axis",
+    "hi"
+   ],
+   [
+    "Onsite Mountain View, not SF",
+    "hi"
+   ],
+   [
+    "$224-272K base is on target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4dfbe2069118",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-18T18:02:24-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 30,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 0",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-19T14:46:24Z",
+   "company": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
+   "source": "posting",
+   "why": [
+    "Consumer ops, no data axis",
+    "Onsite Mountain View, not SF",
+    "$224-272K base is on target"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Product Manager, Courier Lifecycle",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950640002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
+  "company_about": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Atoms is building the machines that power the next era of progress.",
+  "blurb": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
+  "bucket": "SF / Bay",
+  "comp": "$224\u2013272K",
+  "company": "cssmerge",
+  "company_display": "Atoms",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-19T03:46:39.598682+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
+    "hi"
+   ],
+   [
+    "Likely onsite, Peninsula-area",
+    "hi"
+   ],
+   [
+    "No mission or regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "55a0b2c46bb4",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-18T17:26:06-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 30,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 0",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-19T14:46:24Z",
+   "company": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Likely onsite, Peninsula-area",
+    "No mission or regulated data"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Product Manager, Marketplace and Eater Experience",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950641002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
+  "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
   "blurb": "Owns the vision for the retailer app and shared buying-journey UI components.",
   "bucket": "SF / Bay",
@@ -10573,74 +10730,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=939e194fd21b&co=Trm-Labs&ti=Lead%20Product%20Manager",
   "company_about": "TRM Labs sells blockchain and financial-crime intelligence to government and financial institutions.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns the client-facing Performance reporting tool: dashboards, alerts, exports, insights.",
-  "bucket": "Remote (US)",
-  "comp": "$128\u2013153K",
-  "company": "ibotta",
-  "company_display": "Ibotta",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Data product, but ad-tech reporting",
-    "hi"
-   ],
-   [
-    "Denver hybrid, 3 days in office",
-    "hi"
-   ],
-   [
-    "$128-153K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "16c050faa8da",
-  "last_seen": "2026-11-24",
-  "liked": true,
-  "location": "Hybrid - Denver / Remote",
-  "posted": "2026-11-23T20:11:05.267000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 29,
-  "score_why": "unknown sector 10 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-24T02:16:45.637Z",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Ibotta runs a CPG-brand cashback and ad network; this team builds client campaign reporting.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the client-facing Performance reporting tool: dashboards, alerts, exports, insights.",
-   "source": "posting",
-   "why": [
-    "Data product, but ad-tech reporting",
-    "Denver hybrid, 3 days in office",
-    "$128-153K below target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Client Reporting",
-  "url": "https://jobs.ashbyhq.com/ibotta/67e19882-216a-4f66-a2f0-0fa87a8cc449",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16c050faa8da&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Client%20Reporting",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16c050faa8da&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Client%20Reporting",
-  "company_about": "Ibotta runs a CPG-brand cashback and ad network; this team builds client campaign reporting.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Ibotta&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people.",
@@ -10969,6 +11058,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Premier+Global+Links+LLC&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Principal PM for person data, per title only; likely contact data products (unclear).",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "zoominfo-technologies-llc",
+  "company_display": "ZoomInfo Technologies LLC",
+  "company_line": null,
+  "company_name": "ZoomInfo Technologies LLC",
+  "emailed": true,
+  "first_seen": "2026-11-21T20:12:58.984388+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Data product title, but sales-intel data",
+    "hi"
+   ],
+   [
+    "Principal level, role scope unknown",
+    "hi"
+   ],
+   [
+    "\"Anywhere in the World\" location",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e98de89eca59",
+  "last_seen": "2026-12-02",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-11-21T06:02:29+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 28,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "data"
+  ],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-11-21T23:46:26Z",
+   "company": "Go-to-market data and intelligence vendor (posting text unavailable).",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Principal PM for person data, per title only; likely contact data products (unclear).",
+   "source": "fallback",
+   "why": [
+    "Data product title, but sales-intel data",
+    "Principal level, role scope unknown",
+    "\"Anywhere in the World\" location"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal Product Manager, Person Data",
+  "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-manager-person-data",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e98de89eca59&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%2C%20Person%20Data",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e98de89eca59&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%2C%20Person%20Data",
+  "company_about": "Go-to-market data and intelligence vendor (posting text unavailable).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ZoomInfo+Technologies+LLC&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Axon, we\u2019re on a mission to Protect Life.",
   "blurb": "Owns the Evidence.com experience for registering, updating, and maintaining fleets of TASER devices.",
   "bucket": "Seattle",
@@ -11168,132 +11322,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5b501dd6e1f5&co=Pointclickcare&ti=Senior%20Product%20Manager%20%E2%80%93%20Agentic%20Platform",
   "company_about": "PointClickCare is a privately held health tech company serving 30,000+ long-term care providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is a company driven by invention and continuous change - we are constantly reimagining our industries, building new products, and refining how we operate.",
-  "blurb": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Consumer ops, no data axis",
-    "hi"
-   ],
-   [
-    "Onsite Mountain View, not SF",
-    "hi"
-   ],
-   [
-    "$224-272K base is on target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4dfbe2069118",
-  "last_seen": "2026-12-02",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T18:02:24-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 28,
-  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-   "source": "posting",
-   "why": [
-    "Consumer ops, no data axis",
-    "Onsite Mountain View, not SF",
-    "$224-272K base is on target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Courier Lifecycle",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950640002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "company_about": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is building the machines that power the next era of progress.",
-  "blurb": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Likely onsite, Peninsula-area",
-    "hi"
-   ],
-   [
-    "No mission or regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "55a0b2c46bb4",
-  "last_seen": "2026-12-02",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T17:26:06-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 28,
-  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "Likely onsite, Peninsula-area",
-    "No mission or regulated data"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Marketplace and Eater Experience",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950641002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -11659,6 +11687,7 @@
   "hidden": false,
   "id": "6ec2a317c317",
   "last_seen": "2026-12-01",
+  "liked": true,
   "location": "US Remote",
   "posted": "2026-12-01T04:07:15.579600+00:00",
   "role10": 0,
@@ -11668,6 +11697,8 @@
   "sector": "",
   "signals": [],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.610Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
@@ -11685,9 +11716,6 @@
   "tier": "other",
   "title": "Staff Product Manager, Accounting",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.610Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "company_about": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
@@ -13333,71 +13361,6 @@
  },
  {
   "about": "",
-  "blurb": "Principal PM for person data, per title only; likely contact data products (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "zoominfo-technologies-llc",
-  "company_display": "ZoomInfo Technologies LLC",
-  "company_line": null,
-  "company_name": "ZoomInfo Technologies LLC",
-  "emailed": true,
-  "first_seen": "2026-11-21T20:12:58.984388+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Data product title, but sales-intel data",
-    "hi"
-   ],
-   [
-    "Principal level, role scope unknown",
-    "hi"
-   ],
-   [
-    "\"Anywhere in the World\" location",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e98de89eca59",
-  "last_seen": "2026-12-02",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-21T06:02:29+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 20,
-  "score_why": "unknown sector 10 \u00b7 role match 10",
-  "sector": "",
-  "signals": [
-   "data"
-  ],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-21T23:46:26Z",
-   "company": "Go-to-market data and intelligence vendor (posting text unavailable).",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for person data, per title only; likely contact data products (unclear).",
-   "source": "fallback",
-   "why": [
-    "Data product title, but sales-intel data",
-    "Principal level, role scope unknown",
-    "\"Anywhere in the World\" location"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Person Data",
-  "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-manager-person-data",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e98de89eca59&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%2C%20Person%20Data",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e98de89eca59&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%2C%20Person%20Data",
-  "company_about": "Go-to-market data and intelligence vendor (posting text unavailable).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=ZoomInfo+Technologies+LLC&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Likely leads AI agent product work; posting text unavailable.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -13593,48 +13556,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Duckcreek&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Hardware",
-  "company": "tin-can",
-  "location": "Seattle",
-  "url": "https://jobs.ashbyhq.com/tin-can/4a775550-6786-4163-81a9-4442a74c3142",
-  "posted": "2026-12-01T19:37:10.711000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$160K \u2013 $200K",
-  "bucket": "Seattle",
-  "sector": "",
-  "blurb": "The Role A Tin Can that arrives on time, works the first time, and survives a kid\u2019s everyday love is a launch that went right. Behind it sit dozens of decisions across design, mechanical, electrical, firmware, quality, and the factory, and someone has to see \u2026",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Tin-Can",
   "about": "We\u2019re creating screen-free, delightful devices and services that let families call the people who matter most, free from the noise of today\u2019s digital world.",
-  "signals": [
-   "compliance"
-  ],
-  "id": "d8be5f27bb33",
-  "score": 19,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the hardware product line from design through manufacturing and on-time launch.",
+  "bucket": "Seattle",
+  "comp": "$160K \u2013 $200K",
+  "company": "tin-can",
+  "company_display": "Tin-Can",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 9",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "compliance",
+    "Hardware-first, dealbreaker",
+    "hi"
+   ],
+   [
+    "Seattle, $160-200K",
+    "hi"
+   ],
+   [
+    "No data or energy angle",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "d8be5f27bb33",
+  "last_seen": "2026-12-02",
+  "location": "Seattle",
+  "posted": "2026-12-01T19:37:10.711000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 19,
+  "score_why": "unknown sector 10 \u00b7 role match 9",
+  "sector": "",
+  "signals": [
+   "compliance"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Tin Can sells a Wi-Fi landline phone for kids with no screens, aimed at families.",
+   "context": "Parents buy the device and pay for service so children can call approved contacts. It competes with Gabb, Bark Phone and basic landlines or smartwatches.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the hardware product line from design through manufacturing and on-time launch.",
+   "source": "posting",
+   "why": [
+    "Hardware-first, dealbreaker",
+    "Seattle, $160-200K",
+    "No data or energy angle"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Hardware",
+  "url": "https://jobs.ashbyhq.com/tin-can/4a775550-6786-4163-81a9-4442a74c3142",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8be5f27bb33&co=Tin-Can&ti=Senior%20Product%20Manager%2C%20Hardware",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8be5f27bb33&co=Tin-Can&ti=Senior%20Product%20Manager%2C%20Hardware",
-  "company_about": "The super-magical Wi-Fi landline for kids. No screens, no texting, no strangers \u2014 just real conversation with Grandma, besties, and contacts you approve. Plug in, twirl that cord \u2026",
+  "company_about": "Parents buy the device and pay for service so children can call approved contacts. It competes with Gabb, Bark Phone and basic landlines or smartwatches.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Tin-Can&network=%5B%22S%22%5D"
  },
  {
@@ -13795,6 +13780,7 @@
   "hidden": false,
   "id": "27b61cb6c33f",
   "last_seen": "2026-12-01",
+  "liked": true,
   "location": "Remote",
   "posted": "2026-12-01T04:07:01.315957+00:00",
   "role10": 0,
@@ -13804,14 +13790,13 @@
   "sector": "",
   "signals": [],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T05:08:24.292Z",
   "summary": null,
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:08:24.292Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
@@ -13977,7 +13962,7 @@
   ],
   "hidden": false,
   "id": "495a11509c48",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco, California, United States",
   "posted": "2026-11-18T00:00:00+00:00",
@@ -14007,6 +13992,7 @@
   "tier": "other",
   "title": "Senior Staff Product Manager",
   "url": "https://apply.workable.com/j/2DE2DDE345",
+  "verified_at": "2026-12-02T14:48:12.539065+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=495a11509c48&co=Raydar&ti=Senior%20Staff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=495a11509c48&co=Raydar&ti=Senior%20Staff%20Product%20Manager",
   "company_about": "Raydar: company and product unclear from the listing (unclear).",
@@ -14466,6 +14452,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
  },
  {
+  "about": "We are committed to building a diverse and inclusive culture where all Inkers can thrive.",
+  "blurb": "Owns the behavioral decisioning layer that detects customer patterns and fires marketing triggers.",
+  "bucket": "Remote (US)",
+  "comp": "$168\u2013215K",
+  "company": "movableink",
+  "company_display": "Movableink",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-04T20:30:45.142779+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Marketing tech, no regulated data",
+    "hi"
+   ],
+   [
+    "Technical data-platform scope",
+    "hi"
+   ],
+   [
+    "NY-remote; $168-215K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "55aa860da980",
+  "last_seen": "2026-12-02",
+  "location": "Movable Ink - New York (Remote) ",
+  "posted": "2026-11-04T09:28:19-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 18,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-04T22:45:58Z",
+   "company": "Movable Ink, ~600-person marketing personalization platform.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the behavioral decisioning layer that detects customer patterns and fires marketing triggers.",
+   "source": "posting",
+   "why": [
+    "Marketing tech, no regulated data",
+    "Technical data-platform scope",
+    "NY-remote; $168-215K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager",
+  "url": "https://movableink.com/job-listing?gh_jid=8301175",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-02T12:57:59.249Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55aa860da980&co=Movableink&ti=Lead%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55aa860da980&co=Movableink&ti=Lead%20Product%20Manager",
+  "company_about": "Movable Ink, ~600-person marketing personalization platform.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Movableink&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns product performance measurement and experimentation for professional trading features.",
   "bucket": "SF / Bay",
@@ -14532,48 +14584,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Conversation Intelligence",
-  "company": "outreach",
-  "location": "Seattle, WA",
-  "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
-  "posted": "2026-12-02T01:59:58.284000+00:00",
-  "source": "lever",
-  "company_name": "",
-  "comp": "$165\u2013225K",
-  "bucket": "Seattle",
-  "sector": "b2b",
-  "blurb": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every \u2026",
-  "role_pts": 3,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Outreach",
   "about": "",
+  "blurb": "Owns Conversation Intelligence: call recording, analysis and coaching features for sales reps and managers.",
+  "bucket": "Seattle",
+  "comp": "$165\u2013225K",
+  "company": "outreach",
+  "company_display": "Outreach",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Sales tech, no data axis",
+    "hi"
+   ],
+   [
+    "Seattle, $165-225K",
+    "hi"
+   ],
+   [
+    "Seniority matches",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "a423a7d0afb1",
+  "last_seen": "2026-12-02",
+  "location": "Seattle, WA",
+  "posted": "2026-12-02T01:59:58.284000+00:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 15,
+  "score_why": "b2b sector 12 \u00b7 role match 3",
+  "sector": "b2b",
   "signals": [
    "B2B"
   ],
-  "id": "a423a7d0afb1",
-  "score": 15,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "b2b sector 12 \u00b7 role match 3",
-  "summary": null,
-  "fit_tags": [
-   [
-    "b2b",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
+  "source": "lever",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Outreach is a sales-engagement and revenue-intelligence platform for revenue teams, now pitched as agentic AI.",
+   "context": "Outreach sells subscriptions to sales organizations for prospecting, conversation intelligence and forecasting. It competes with Salesloft, Gong and Clari.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Conversation Intelligence: call recording, analysis and coaching features for sales reps and managers.",
+   "source": "posting",
+   "why": [
+    "Sales tech, no data axis",
+    "Seattle, $165-225K",
+    "Seniority matches"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Conversation Intelligence",
+  "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
-  "company_about": "Outreach is the Agentic AI platform for revenue teams \u2014 forecast, coach, close deals, and expand accounts. See it in action. Request a demo.",
+  "company_about": "Outreach sells subscriptions to sales organizations for prospecting, conversation intelligence and forecasting. It competes with Salesloft, Gong and Clari.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Outreach&network=%5B%22S%22%5D"
  },
  {
@@ -14912,6 +14986,7 @@
   "hidden": false,
   "id": "dba5adb8985d",
   "last_seen": "2026-12-02",
+  "liked": true,
   "location": "Remote US",
   "posted": "2026-11-30T13:10:57-05:00",
   "role10": 0,
@@ -14923,6 +14998,8 @@
    "B2B"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.266Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "Sprout Social sells social media management software to 30,000+ brands.",
@@ -14940,9 +15017,6 @@
   "tier": "other",
   "title": "Staff Product Manager, Growth",
   "url": "https://sproutsocial.com/careers/open-positions/8412014?gh_jid=8412014",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.266Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
@@ -14980,6 +15054,7 @@
   "hidden": false,
   "id": "0f1338189180",
   "last_seen": "2026-12-02",
+  "liked": true,
   "location": "Remote US",
   "posted": "2026-11-30T13:10:53-05:00",
   "role10": 0,
@@ -14991,6 +15066,8 @@
    "B2B"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.678Z",
   "summary": {
    "at": "2026-12-01T14:47:34Z",
    "company": "Sprout Social sells social media management software to 30,000+ brands.",
@@ -15008,55 +15085,74 @@
   "tier": "other",
   "title": "Staff Product Manager, Growth",
   "url": "https://sproutsocial.com/careers/open-positions/8412013/?gh_jid=8412013",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.678Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Longitudinal Patient Record",
-  "company": "clover-health",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
-  "posted": "2026-12-02T06:04:05+00:00",
-  "source": "wwr",
-  "company_name": "Clover Health",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "last_seen": "2026-12-02",
-  "company_display": "Clover Health",
   "about": "",
-  "signals": [],
-  "id": "3d7c5beb067e",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the longitudinal patient record that merges ADT, claims, labs and EHR feeds into one traceable history.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "clover-health",
+  "company_display": "Clover Health",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "Clover Health",
+  "emailed": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 7/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Data platform, traceable evidence",
+    "hi"
+   ],
+   [
+    "Staff, 0-to-1 data modeling",
+    "hi"
+   ],
+   [
+    "Healthcare, not energy; no comp",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "3d7c5beb067e",
+  "last_seen": "2026-12-02",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-02T06:04:05+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Clover Health's Counterpart unit sells AI tools to primary care physicians and health plan customers.",
+   "context": "Counterpart sells clinical software and AI for PCPs and health plans, tied to value-based care and risk adjustment. Clover Health is a public Medicare Advantage insurer. Competitors include Optum and Privia-style enablement platforms.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the longitudinal patient record that merges ADT, claims, labs and EHR feeds into one traceable history.",
+   "source": "posting",
+   "why": [
+    "Data platform, traceable evidence",
+    "Staff, 0-to-1 data modeling",
+    "Healthcare, not energy; no comp"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Longitudinal Patient Record",
+  "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d7c5beb067e&co=Clover%20Health&ti=Staff%20Product%20Manager%2C%20Longitudinal%20Patient%20Record",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d7c5beb067e&co=Clover%20Health&ti=Staff%20Product%20Manager%2C%20Longitudinal%20Patient%20Record",
-  "company_about": "",
+  "company_about": "Counterpart sells clinical software and AI for PCPs and health plans, tied to value-based care and risk adjustment. Clover Health is a public Medicare Advantage insurer. Competitors include Optum and Privia-style enablement platforms.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clover+Health&network=%5B%22S%22%5D"
  },
  {
@@ -16313,69 +16409,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d36bd8036ff3&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20Consumer%20Experience",
   "company_about": "Lawnstarter, online lawn care marketplace (unclear on scope from listing).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
- },
- {
-  "about": "We are committed to building a diverse and inclusive culture where all Inkers can thrive.",
-  "blurb": "Owns the behavioral decisioning layer that detects customer patterns and fires marketing triggers.",
-  "bucket": "Remote (US)",
-  "comp": "$168\u2013215K",
-  "company": "movableink",
-  "company_display": "Movableink",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T20:30:45.142779+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Marketing tech, no regulated data",
-    "hi"
-   ],
-   [
-    "Technical data-platform scope",
-    "hi"
-   ],
-   [
-    "NY-remote; $168-215K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "55aa860da980",
-  "last_seen": "2026-12-02",
-  "location": "Movable Ink - New York (Remote) ",
-  "posted": "2026-11-04T09:28:19-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-04T22:45:58Z",
-   "company": "Movable Ink, ~600-person marketing personalization platform.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the behavioral decisioning layer that detects customer patterns and fires marketing triggers.",
-   "source": "posting",
-   "why": [
-    "Marketing tech, no regulated data",
-    "Technical data-platform scope",
-    "NY-remote; $168-215K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Product Manager",
-  "url": "https://movableink.com/job-listing?gh_jid=8301175",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55aa860da980&co=Movableink&ti=Lead%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55aa860da980&co=Movableink&ti=Lead%20Product%20Manager",
-  "company_about": "Movable Ink, ~600-person marketing personalization platform.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Movableink&network=%5B%22S%22%5D"
  },
  {
   "about": "",
