@@ -30,7 +30,7 @@
   ],
   "hidden": false,
   "id": "4908c1e662f8",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / Remote",
   "posted": "2026-11-18T17:12:19.954000+00:00",
   "role10": 6,
@@ -67,6 +67,75 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
+  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
+  "blurb": "Owns the Lattice developer platform: APIs, SDKs, CLI, docs, and the partner path to fielding.",
+  "bucket": "Seattle",
+  "comp": "$167\u2013222K",
+  "company": "andurilindustries",
+  "company_display": "Anduril",
+  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "developer platform, 0-to-1 flavor",
+    "hi"
+   ],
+   [
+    "hardware/defense, edge deployments",
+    "hi"
+   ],
+   [
+    "Seattle, $167-222K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f481eb4d28ff",
+  "last_seen": "2026-12-02",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-11-30T13:41:47-05:00",
+  "role10": 3,
+  "role_pts": 14,
+  "score": 54,
+  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 14 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
+  "sector": "iot",
+  "signals": [
+   "api",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Anduril is a defense tech company; Lattice OS fuses data streams into a command-and-control system.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Lattice developer platform: APIs, SDKs, CLI, docs, and the partner path to fielding.",
+   "source": "posting",
+   "why": [
+    "developer platform, 0-to-1 flavor",
+    "hardware/defense, edge deployments",
+    "Seattle, $167-222K"
+   ]
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Senior Software Product Manager, SDK/API",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311913007?gh_jid=5311913007",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:08:24.491Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
+  "company_about": "Anduril is a defense tech company; Lattice OS fuses data streams into a command-and-control system.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are exploring how learning, practice, assessment, and evidence of capability can become part of the product experience for people using ChatGPT, Codex, and other OpenAI \u2026",
   "blurb": "Defines and builds a new 0-to-1 product for in-product AI learning, assessment, and credentials for enterprises.",
   "bucket": "SF / Bay",
@@ -97,7 +166,7 @@
   ],
   "hidden": false,
   "id": "03e93e6189e8",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / Remote",
   "posted": "2026-11-20T02:27:47.532000+00:00",
   "role10": 2,
@@ -134,28 +203,43 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
-  "blurb": "ABOUT THE JOB We are looking for a Senior Software Product Manager to join our rapidly growing team in Seattle, WA or Costa Mesa, CA. In this role, you'll own how third-party developers discover, build on, and deploy with Lattice.",
-  "bucket": "Seattle",
-  "comp": "$167\u2013222K",
-  "company": "andurilindustries",
-  "company_display": "Anduril",
-  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "title": "Product Manager, Healthcare",
+  "company": "openai",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
+  "posted": "2026-12-01T19:03:10.595000+00:00",
+  "source": "ashby",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "comp": "$401K \u2013 $510K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "About the role We are looking for a Product Manager for our ChatGPT for Clinicians product, a free experience that brings the best models and clinical evidence to verified healthcare providers. This is a hands-on individual contributor role.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "OpenAI",
+  "about": "We are a mission-driven organization focused on ensuring AI delivers better health outcomes at population-level scale.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "718449d2412a",
+  "score": 51,
+  "role10": 2,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
   "fit_tags": [
    [
-    "iot",
+    "ai",
     "hi"
    ],
    [
-    "api",
-    "mid"
-   ],
-   [
-    "AI/LLM",
-    "mid"
+    "compliance",
+    "hi"
    ],
    [
     "\u25ce target company",
@@ -166,30 +250,63 @@
     "amber"
    ]
   ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=718449d2412a&co=OpenAI&ti=Product%20Manager%2C%20Healthcare",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=718449d2412a&co=OpenAI&ti=Product%20Manager%2C%20Healthcare",
+  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Agent Safety",
+  "company": "openai",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1",
+  "posted": "2026-12-01T19:02:37.321000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$401K \u2013 $445K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "We lead OpenAI's commitment to developing and deploying safe Artificial General Intelligence (AGI), fostering a culture of trust, responsibility, and transparency. Our goal is to continuously learn from deployments, distribute AI\u2019s benefits widely, and ensure \u2026",
+  "role_pts": 9,
+  "emailed": false,
   "hidden": false,
-  "id": "f481eb4d28ff",
-  "last_seen": "2026-12-01",
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-11-30T13:41:47-05:00",
-  "role10": 3,
-  "role_pts": 14,
-  "score": 44,
-  "score_why": "iot sector 24 \u00b7 sector feedback +2 \u00b7 role match 14 \u00b7 target company +4",
-  "sector": "iot",
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "OpenAI",
+  "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
   "signals": [
-   "api",
-   "AI/LLM"
+   "compliance"
   ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": "c",
+  "id": "c3f5925f7391",
+  "score": 51,
+  "role10": 2,
   "tier": "network",
-  "title": "Senior Software Product Manager, SDK/API",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311913007?gh_jid=5311913007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f481eb4d28ff&co=Anduril&ti=Senior%20Software%20Product%20Manager%2C%20SDK%2FAPI",
-  "company_about": "Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of national security through AI, robotics, and \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
+  "target": "b",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c3f5925f7391&co=OpenAI&ti=Product%20Manager%2C%20Agent%20Safety",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c3f5925f7391&co=OpenAI&ti=Product%20Manager%2C%20Agent%20Safety",
+  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -222,7 +339,7 @@
   ],
   "hidden": false,
   "id": "bf97a13d481b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / Remote",
   "posted": "2026-11-19T18:32:37.856000+00:00",
   "role10": 0,
@@ -285,7 +402,7 @@
   ],
   "hidden": false,
   "id": "d71af5630e02",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York City / Remote",
   "posted": "2026-11-19T00:25:23.743000+00:00",
   "role10": 0,
@@ -320,6 +437,69 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
+  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
+  "blurb": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
+  "bucket": "Seattle",
+  "comp": "$167\u2013222K",
+  "company": "andurilindustries",
+  "company_display": "Anduril",
+  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-03T20:30:24.077020+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Defense, needs Secret clearance",
+    "hi"
+   ],
+   [
+    "IAM/security PM, no data axis",
+    "hi"
+   ],
+   [
+    "Seattle, $167-222K base",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "bf15196bb1d0",
+  "last_seen": "2026-12-02",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-11-03T12:00:00-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 40,
+  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-03T22:46:48Z",
+   "company": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
+   "source": "posting",
+   "why": [
+    "Defense, needs Secret clearance",
+    "IAM/security PM, no data axis",
+    "Seattle, $167-222K base"
+   ]
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Senior Product Manager, Identity",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283129007?gh_jid=5283129007",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
+  "company_about": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Exa is building a search engine for the AI era.",
   "blurb": "Owns roadmap, strategy and metrics for Agentic Search products (Exa Agent, Monitors, Websets).",
   "bucket": "SF / Bay",
@@ -350,7 +530,7 @@
   ],
   "hidden": false,
   "id": "578741b7ca97",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, California",
   "posted": "2026-11-20T23:45:14.806000+00:00",
   "role10": 0,
@@ -383,69 +563,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
-  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
-  "blurb": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
-  "bucket": "Seattle",
-  "comp": "$167\u2013222K",
-  "company": "andurilindustries",
-  "company_display": "Anduril",
-  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-03T20:30:24.077020+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Defense, needs Secret clearance",
-    "hi"
-   ],
-   [
-    "IAM/security PM, no data axis",
-    "hi"
-   ],
-   [
-    "Seattle, $167-222K base",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "bf15196bb1d0",
-  "last_seen": "2026-12-01",
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-11-03T12:00:00-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 30,
-  "score_why": "iot sector 24 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +4",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-03T22:46:48Z",
-   "company": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the internal identity roadmap: SSO, access reviews, device trust, and role-based access bundles.",
-   "source": "posting",
-   "why": [
-    "Defense, needs Secret clearance",
-    "IAM/security PM, no data axis",
-    "Seattle, $167-222K base"
-   ]
-  },
-  "target": "c",
-  "tier": "network",
-  "title": "Senior Product Manager, Identity",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283129007?gh_jid=5283129007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bf15196bb1d0&co=Anduril&ti=Senior%20Product%20Manager%2C%20Identity",
-  "company_about": "Anduril, defense technology company whose Lattice OS fuses sensor data streams for military use.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Leads strategy for the Data Catalog and asset management: lineage, observability, auditing, and governance metadata.",
   "bucket": "Seattle",
@@ -476,7 +593,7 @@
   ],
   "hidden": false,
   "id": "1ada5d9a9934",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York, NY / Seattle, WA / San Francisco, CA / Remote",
   "posted": "2026-11-18T00:52:25.898000+00:00",
   "role10": 8,
@@ -545,7 +662,7 @@
   ],
   "hidden": false,
   "id": "7185aa15fe26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Waterloo / Remote",
   "posted": "2026-11-18T03:04:21.467000+00:00",
@@ -616,10 +733,9 @@
   ],
   "hidden": false,
   "id": "10dcee39130c",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Bellevue",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-03T14:33:26.270000+00:00",
   "role10": 3,
   "role_pts": 16,
@@ -687,7 +803,7 @@
   ],
   "hidden": false,
   "id": "03f5cbb823af",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-26T06:26:46.623000+00:00",
   "role10": 8,
@@ -825,7 +941,7 @@
   ],
   "hidden": false,
   "id": "da865bd5f399",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA or Remote (USA) / Remote",
   "posted": "2026-11-18T16:32:37.515000+00:00",
   "role10": 4,
@@ -892,7 +1008,7 @@
   ],
   "hidden": false,
   "id": "cd078e54680c",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-11T18:13:07.767000+00:00",
   "role10": 5,
@@ -959,7 +1075,7 @@
   ],
   "hidden": false,
   "id": "72a30a30a9ef",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote U.S. / Remote",
   "posted": "2026-11-05T00:08:34.860000+00:00",
   "role10": 4,
@@ -1026,10 +1142,9 @@
   ],
   "hidden": false,
   "id": "bfb7d0aa535e",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "NerdWallet US / Remote",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-04T20:21:00.727000+00:00",
   "role10": 5,
   "role_pts": 23,
@@ -1097,7 +1212,7 @@
   ],
   "hidden": false,
   "id": "bc16b99a01b1",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco / Remote",
   "posted": "2026-11-03T21:51:24.791000+00:00",
@@ -1167,7 +1282,7 @@
   ],
   "hidden": false,
   "id": "337753dd0a9a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York, NY / Remote",
   "posted": "2026-11-04T21:15:03.757000+00:00",
   "role10": 6,
@@ -1235,7 +1350,7 @@
   ],
   "hidden": false,
   "id": "817d91f0a625",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Austin, Texas / Remote",
   "posted": "2026-11-04T21:14:44.442000+00:00",
   "role10": 6,
@@ -1303,10 +1418,9 @@
   ],
   "hidden": false,
   "id": "0828e3da8fde",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-04T15:39:31-05:00",
   "role10": 3,
   "role_pts": 16,
@@ -1374,7 +1488,7 @@
   ],
   "hidden": false,
   "id": "578f5e4aba74",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Bellevue Office / San Francisco Office (Fremont St) / Remote",
   "posted": "2026-11-18T20:23:38.410000+00:00",
@@ -1440,7 +1554,7 @@
   ],
   "hidden": false,
   "id": "0773745f0e46",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Hub - New York / Hub - San Francisco / Hub - Seattle / Remote",
   "posted": "2026-11-10T23:16:17.912000+00:00",
   "role10": 5,
@@ -1508,10 +1622,9 @@
   ],
   "hidden": false,
   "id": "6e8f481a6797",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco, CA or Remote (USA) / Remote",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-13T22:27:24.151000+00:00",
   "role10": 3,
   "role_pts": 16,
@@ -1579,7 +1692,7 @@
   ],
   "hidden": false,
   "id": "54571a1c5e78",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Mateo / New York / Remote",
   "posted": "2026-11-13T13:33:09.726000+00:00",
   "role10": 3,
@@ -1646,7 +1759,7 @@
   ],
   "hidden": false,
   "id": "e0f9ebf26f57",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-11T04:18:52.475000+00:00",
   "role10": 3,
@@ -1713,10 +1826,9 @@
   ],
   "hidden": false,
   "id": "b30bba057e31",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Boston or Remote",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-09T18:00:16-05:00",
   "role10": 3,
   "role_pts": 17,
@@ -1784,7 +1896,7 @@
   ],
   "hidden": false,
   "id": "a625c39a4847",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA or Remote (USA) / Remote",
   "posted": "2026-11-04T16:38:39.231000+00:00",
   "role10": 3,
@@ -1851,7 +1963,7 @@
   ],
   "hidden": false,
   "id": "b4ca95f9c0e1",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - Americas, Remote EU ",
   "posted": "2026-11-23T17:44:07-05:00",
   "role10": 3,
@@ -1918,7 +2030,7 @@
   ],
   "hidden": false,
   "id": "c13b1cd639e5",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA or Remote (USA) / Remote",
   "posted": "2026-11-04T16:36:58.559000+00:00",
   "role10": 3,
@@ -1985,10 +2097,9 @@
   ],
   "hidden": false,
   "id": "d047396628cd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote - US",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-02T15:59:52-05:00",
   "role10": 3,
   "role_pts": 15,
@@ -2056,7 +2167,7 @@
   ],
   "hidden": false,
   "id": "d8e0bb352a24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US - San Francisco / Remote",
   "posted": "2026-11-23T02:06:39.254000+00:00",
   "role10": 4,
@@ -2094,6 +2205,73 @@
  },
  {
   "about": "",
+  "blurb": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
+  "bucket": "Remote (US)",
+  "comp": "$150\u2013187K",
+  "company": "gomotive",
+  "company_display": "Motive",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-14T02:38:11.503281+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Data platform + partner data products",
+    "hi"
+   ],
+   [
+    "Consent/access controls, data schedules",
+    "hi"
+   ],
+   [
+    "Remote US; $150-187K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "393705b2ca86",
+  "last_seen": "2026-12-02",
+  "location": "United States - Remote",
+  "posted": "2026-11-13T16:06:25-05:00",
+  "role10": 6,
+  "role_pts": 29,
+  "score": 57,
+  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 29",
+  "sector": "iot",
+  "signals": [
+   "data",
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-14T14:46:12Z",
+   "company": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
+   "source": "posting",
+   "why": [
+    "Data platform + partner data products",
+    "Consent/access controls, data schedules",
+    "Remote US; $150-187K below target"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager - Data Partnerships",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8933687002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
+  "company_about": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns strategy, roadmap and economics for Protection Programs (damage, travel, chargeback insurance).",
   "bucket": "Remote (US)",
   "comp": "$170\u2013205K",
@@ -2123,7 +2301,7 @@
   ],
   "hidden": false,
   "id": "b167b2bbd9ea",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - US",
   "posted": "2026-11-10T15:36:30-05:00",
   "role10": 4,
@@ -2190,7 +2368,7 @@
   ],
   "hidden": false,
   "id": "5bca96a9bf43",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-11T18:21:05.004000+00:00",
   "role10": 3,
@@ -2227,7 +2405,7 @@
  },
  {
   "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "As Lead Product Manager, Tokenized Clearing, you will define and build a new category of market infrastructure: a multimodal clearinghouse that nets and mitigates settlement failures across the traditional and tokenized forms of the same security, across \u2026",
+  "blurb": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "alpaca",
@@ -2238,25 +2416,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "0-to-1 regulated infrastructure",
     "hi"
    ],
    [
-    "compliance",
+    "needs clearing and crypto depth",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "Remote Americas, no comp",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "f9fe3e0eca91",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - Americas",
   "posted": "2026-11-30T14:04:42-05:00",
   "role10": 2,
@@ -2269,14 +2447,26 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
+   "source": "posting",
+   "why": [
+    "0-to-1 regulated infrastructure",
+    "needs clearing and crypto depth",
+    "Remote Americas, no comp"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Lead Product Manager, Tokenized Clearing",
   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6242565004",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f9fe3e0eca91&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Tokenized%20Clearing",
-  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
+  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
@@ -2310,7 +2500,7 @@
   ],
   "hidden": false,
   "id": "5dae1338c7fb",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "New York - Remote / Austin - Remote / California - Remote / Seattle - Remote / Remote",
   "posted": "2026-11-28T00:04:14.673000+00:00",
@@ -2379,10 +2569,9 @@
   ],
   "hidden": false,
   "id": "92595d4c4502",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote - US",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-17T13:26:09-05:00",
   "role10": 2,
   "role_pts": 9,
@@ -2418,73 +2607,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Twilio&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
-  "bucket": "Remote (US)",
-  "comp": "$150\u2013187K",
-  "company": "gomotive",
-  "company_display": "Motive",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-14T02:38:11.503281+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data platform + partner data products",
-    "hi"
-   ],
-   [
-    "Consent/access controls, data schedules",
-    "hi"
-   ],
-   [
-    "Remote US; $150-187K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "393705b2ca86",
-  "last_seen": "2026-12-01",
-  "location": "United States - Remote",
-  "posted": "2026-11-13T16:06:25-05:00",
-  "role10": 6,
-  "role_pts": 29,
-  "score": 55,
-  "score_why": "iot sector 24 \u00b7 sector feedback +2 \u00b7 role match 29",
-  "sector": "iot",
-  "signals": [
-   "data",
-   "energy",
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-14T14:46:12Z",
-   "company": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the data partnerships platform: consent, APIs, access controls, and flagship partner data products.",
-   "source": "posting",
-   "why": [
-    "Data platform + partner data products",
-    "Consent/access controls, data schedules",
-    "Remote US; $150-187K below target"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager - Data Partnerships",
-  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8933687002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=393705b2ca86&co=Motive&ti=Senior%20Product%20Manager%20-%20Data%20Partnerships",
-  "company_about": "Motive sells fleet and physical-operations software to ~100,000 customers; fintech-style fleet spend and AI.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
- },
- {
   "about": "Dave is a financial app on a mission to build products that level the financial playing field.",
   "blurb": "Owns the loan management system and ledger: casting, servicing, collections, compliance tooling, and a platform migration.",
   "bucket": "Remote (US)",
@@ -2515,10 +2637,9 @@
   ],
   "hidden": false,
   "id": "c7114aa1165a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "United States / Remote",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-10T18:14:58.923000+00:00",
   "role10": 2,
   "role_pts": 12,
@@ -2585,7 +2706,7 @@
   ],
   "hidden": false,
   "id": "169de665ec24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote U.S. / Remote",
   "posted": "2026-11-05T18:42:13.290000+00:00",
   "role10": 2,
@@ -2651,10 +2772,9 @@
   ],
   "hidden": false,
   "id": "d13bd3fbbf6a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote",
-  "nudged_at": "2026-11-27T05:03:46.765973+00:00",
   "posted": "2026-11-05T17:07:57-05:00",
   "role10": 2,
   "role_pts": 12,
@@ -2692,7 +2812,7 @@
  },
  {
   "about": "",
-  "blurb": "R5040710",
+  "blurb": "Appears to own a data product marketplace within a defense systems data fabric (unclear).",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "geaerospace",
@@ -2703,19 +2823,19 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 5/10",
+    "amber"
    ],
    [
-    "technical",
-    "mid"
+    "data platform title, good match",
+    "hi"
    ],
    [
-    "data",
-    "mid"
+    "defense, hardware-first parent",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Evendale/Livonia or Remote",
     "hi"
    ]
   ],
@@ -2734,14 +2854,29 @@
    "data"
   ],
   "source": "workday",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "GE Aerospace role; posting text unavailable, so the business is inferred from the title.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Appears to own a data product marketplace within a defense systems data fabric (unclear).",
+   "source": "fallback",
+   "why": [
+    "data platform title, good match",
+    "defense, hardware-first parent",
+    "Evendale/Livonia or Remote"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Sr Staff Technical Product Manager \u2013 Data Product Marketplace, Defense & Systems Data Fabric",
   "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Evendale/Sr-Staff-Technical-Product-Manager---Data-Product-Marketplace--Defense---Systems-Data-Fabric_R5040710-2",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.184Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4cbb07559d63&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager%20%E2%80%93%20Data%20Product%20Marketplace%2C%20Defense%20%26%20Systems%20Data%20Fabric",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4cbb07559d63&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager%20%E2%80%93%20Data%20Product%20Marketplace%2C%20Defense%20%26%20Systems%20Data%20Fabric",
-  "company_about": "",
+  "company_about": "GE Aerospace role; posting text unavailable, so the business is inferred from the title.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Geaerospace&network=%5B%22S%22%5D"
  },
  {
@@ -2775,7 +2910,7 @@
   ],
   "hidden": false,
   "id": "88c6387be2c2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Seattle, , United States",
   "posted": "2026-11-17T01:55:14.624000+00:00",
@@ -2843,7 +2978,7 @@
   ],
   "hidden": false,
   "id": "f0eed7038d58",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA | New York City, NY",
   "posted": "2026-11-10T16:04:21-05:00",
   "role10": 2,
@@ -2912,7 +3047,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Remote-USA",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-04T02:41:18.006009+00:00",
   "role10": 4,
   "role_pts": 20,
@@ -2979,7 +3113,7 @@
   ],
   "hidden": false,
   "id": "b6b10e139212",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-20T12:43:44-05:00",
   "role10": 4,
@@ -3082,16 +3216,35 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "Our Alpaca Prime product team is looking for a Senior Product Manager to own the trading, assets, and connectivity layer \u2014 spanning multi-asset trading, Direct Market Access, algo orders, FIX API connectivity, and new asset class expansion. You will own this \u2026",
-  "bucket": "Remote (US)",
-  "comp": null,
+  "title": "Product Manager, Margin & Risk (Prime)",
   "company": "alpaca",
-  "company_display": "Alpaca",
-  "company_line": null,
+  "location": "Remote - Americas",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275358004",
+  "posted": "2026-12-01T09:41:12-05:00",
+  "source": "greenhouse",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "compliance",
+  "blurb": "Our Alpaca Prime product team is looking for a Product Manager to own the margin and risk foundation of Alpaca Prime: the systems that allow our customers to deploy their strategies and allow the firm to manage the risk. In this role, you will define and ship \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Alpaca",
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "signals": [
+   "compliance"
+  ],
+  "id": "be0abc1d2035",
+  "score": 52,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
   "fit_tags": [
    [
     "compliance",
@@ -3106,9 +3259,92 @@
     "hi"
    ]
   ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=be0abc1d2035&co=Alpaca&ti=Product%20Manager%2C%20Margin%20%26%20Risk%20%28Prime%29",
+  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Dashboard & Mobile (Prime)",
+  "company": "alpaca",
+  "location": "Remote - Americas",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6275357004",
+  "posted": "2026-12-01T09:33:53-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "compliance",
+  "blurb": "Our Alpaca Prime product team is looking for a Product Manager to own the client-facing trading experience: the advanced trading dashboard on web and desktop, and the Alpaca Prime mobile app. In this role, you will define and ship the tools institutional \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Alpaca",
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "signals": [
+   "compliance"
+  ],
+  "id": "0a96836c796a",
+  "score": 52,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0a96836c796a&co=Alpaca&ti=Product%20Manager%2C%20Dashboard%20%26%20Mobile%20%28Prime%29",
+  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
+  "blurb": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "alpaca",
+  "company_display": "Alpaca",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "needs deep trading/FIX expertise",
+    "hi"
+   ],
+   [
+    "regulated but not data platform",
+    "hi"
+   ],
+   [
+    "Remote Americas, no comp",
+    "hi"
+   ]
+  ],
   "hidden": false,
   "id": "c82f320d5528",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - Americas",
   "posted": "2026-11-30T14:25:22-05:00",
   "role10": 2,
@@ -3120,14 +3356,26 @@
    "compliance"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Alpaca Prime trading: multi-asset orders, smart routing, algo orders, FIX connectivity.",
+   "source": "posting",
+   "why": [
+    "needs deep trading/FIX expertise",
+    "regulated but not data platform",
+    "Remote Americas, no comp"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Product Manager, Trading (Prime)",
   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6272981004",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c82f320d5528&co=Alpaca&ti=Product%20Manager%2C%20Trading%20%28Prime%29",
-  "company_about": "Who We Are: Alpaca is a US California headquartered brokerage infrastructure technology company and self-clearing broker-dealer, delivering execution and custody solutions for \u2026",
+  "company_about": "Alpaca provides brokerage APIs for stocks, options and crypto; 400+ staff, $400M raised.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
@@ -3161,7 +3409,7 @@
   ],
   "hidden": false,
   "id": "5c11b6806fdf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "New York, NY / Remote",
   "posted": "2026-11-25T19:01:30.480000+00:00",
@@ -3199,6 +3447,61 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Agent - San Francisco | Palo Alto",
+  "company": "plaud",
+  "location": "San Francisco / Palo Alto / Remote",
+  "url": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
+  "posted": "2026-12-01T18:44:43.776000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "compliance",
+  "blurb": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures \u2026",
+  "role_pts": 16,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Plaud",
+  "about": "Plaud Inc. is a Delaware-incorporated, San Francisco-based company.",
+  "signals": [
+   "compliance",
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "31a0a4116fe6",
+  "score": 51,
+  "role10": 3,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=31a0a4116fe6&co=Plaud&ti=Senior%20Product%20Manager%2C%20Agent%20-%20San%20Francisco%20%7C%20Palo%20Alto",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=31a0a4116fe6&co=Plaud&ti=Senior%20Product%20Manager%2C%20Agent%20-%20San%20Francisco%20%7C%20Palo%20Alto",
+  "company_about": "The only AI note-taking platform that bridges in-person, phone calls, and online meetings into one workflow, trusted by 2.5 million+ users globally. Discover...",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaud&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Ibotta is seeking a Senior Product Manager, Market Insights to join our team and contribute to our mission to Make Every Purchase Rewarding.",
   "blurb": "Owns market-insights products that size sales opportunities for sellers from shopper and retail data.",
   "bucket": "Remote (US)",
@@ -3229,7 +3532,7 @@
   ],
   "hidden": false,
   "id": "1ad0065fee2d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Hybrid - Denver / Remote",
   "posted": "2026-11-25T18:07:37.871000+00:00",
   "role10": 4,
@@ -3265,6 +3568,56 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1ad0065fee2d&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Market%20Insights",
   "company_about": "Ibotta runs a cash-back rewards and retail performance network connecting shoppers and brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ibotta&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, EMR Platform",
+  "company": "hims-and-hers",
+  "location": "US - Remote / Remote",
+  "url": "https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b",
+  "posted": "2026-11-24T23:21:55.655000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$200K \u2013 $235K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "About the Role: The EMR (electronic medical record) is the internal tool every clinician on the hims & hers platform uses to care for about 2.8M subscribers. You own it end to end: what clinicians see, the AI inside it, and the systems under it.",
+  "role_pts": 19,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Hims-And-Hers",
+  "about": "We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery.",
+  "signals": [
+   "platform",
+   "compliance"
+  ],
+  "id": "69186176caf9",
+  "score": 51,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "platform",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=69186176caf9&co=Hims-And-Hers&ti=Product%20Manager%2C%20EMR%20Platform",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=69186176caf9&co=Hims-And-Hers&ti=Product%20Manager%2C%20EMR%20Platform",
+  "company_about": "We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hims-And-Hers&network=%5B%22S%22%5D"
  },
  {
   "about": "At Snowflake, we are powering the era of the agentic enterprise.",
@@ -3364,10 +3717,9 @@
   ],
   "hidden": false,
   "id": "33b8d508cd22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote - US",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-13T15:08:32-05:00",
   "role10": 1,
   "role_pts": 3,
@@ -3433,7 +3785,7 @@
   ],
   "hidden": false,
   "id": "82650f38e2a9",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Hub - San Francisco / Hub - Seattle / Remote",
   "posted": "2026-11-12T17:30:54.438000+00:00",
   "role10": 3,
@@ -3499,7 +3851,7 @@
   ],
   "hidden": false,
   "id": "1cca4a158998",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-11T18:17:27.257000+00:00",
   "role10": 1,
@@ -3566,10 +3918,9 @@
   ],
   "hidden": false,
   "id": "fe51bbfe62bf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "U.S. Remote / Remote",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-09T19:52:58.805000+00:00",
   "role10": 4,
   "role_pts": 19,
@@ -3606,6 +3957,60 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Delinea&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager, GTM Agents",
+  "company": "anthropic",
+  "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
+  "posted": "2026-12-01T18:01:30-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$305\u2013385K",
+  "bucket": "Seattle",
+  "sector": "ai",
+  "blurb": "About the role Anthropic's customers increasingly work with a team made of people and Claude. Our account executives, business development reps and account managers work alongside Claude agents that help them understand accounts, reach customers and follow \u2026",
+  "role_pts": 6,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Anthropic",
+  "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
+  "signals": [
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "60a01d0b01b4",
+  "score": 48,
+  "role10": 1,
+  "tier": "good",
+  "target": "b",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 6 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
+  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We\u2019re a leader in analytics with over 29,000 customers and $277M invested from prominent investors: like Andreessen-Horowitz, Sequoia, YC, and, most recently, Bain Capital.",
   "blurb": "Owns AI infrastructure: MCP stack, context engine, evals framework, prompt infra, AI compliance.",
   "bucket": "SF / Bay",
@@ -3636,7 +4041,7 @@
   ],
   "hidden": false,
   "id": "c5b60dce19fd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-23T15:56:31-05:00",
   "role10": 5,
@@ -3772,7 +4177,7 @@
   ],
   "hidden": false,
   "id": "4ae24fcdbdd3",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA",
   "posted": "2026-11-17T19:01:30.086000+00:00",
   "role10": 1,
@@ -3842,7 +4247,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "US, CA, Santa Clara / US, WA, Seattle",
-  "nudged_at": "2026-11-27T05:03:46.765973+00:00",
   "posted": "2026-11-13T02:53:43.523977+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -3911,7 +4315,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "US, CA, Santa Clara / US, WA, Seattle",
-  "nudged_at": "2026-12-01T04:43:10.552929+00:00",
   "posted": "2026-11-09T23:10:11.601985+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -3977,7 +4380,7 @@
   ],
   "hidden": false,
   "id": "c91620faa7c6",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote, USA / Remote",
   "posted": "2026-11-20T20:32:52.813000+00:00",
   "role10": 2,
@@ -4152,7 +4555,7 @@
  },
  {
   "about": "",
-  "blurb": "As Staff PM, Agent Actions & Policy, you\u2019ll define how organizations govern the actions their agents take: what they can access and change, whose authority they act under, and when a person must approve. You\u2019ll turn those needs into reusable platform \u2026",
+  "blurb": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
   "bucket": "SF / Bay",
   "comp": "$160K \u2013 $262.5K",
   "company": "temporal",
@@ -4163,25 +4566,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
+    "fit 7/10",
     "amber"
+   ],
+   [
+    "audit trail and policy governance",
+    "hi"
+   ],
+   [
+    "developer platform, Staff level",
+    "hi"
+   ],
+   [
+    "SF or Remote, $160-262K",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "13b9c0f38157",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, California / Remote",
   "posted": "2026-12-01T02:18:53.708000+00:00",
   "role10": 2,
@@ -4194,14 +4597,26 @@
    "B2B"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
+   "source": "posting",
+   "why": [
+    "audit trail and policy governance",
+    "developer platform, Staff level",
+    "SF or Remote, $160-262K"
+   ]
+  },
   "target": "b",
   "tier": "good",
   "title": "Staff Product Manager, Agent Actions & Policy",
   "url": "https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
-  "company_about": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
+  "company_about": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
  },
  {
@@ -4235,7 +4650,7 @@
   ],
   "hidden": false,
   "id": "09c25e0a7f7a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco or New York (Hybrid) / Remote",
   "posted": "2026-11-13T20:53:59.170000+00:00",
   "role10": 2,
@@ -4301,7 +4716,7 @@
   ],
   "hidden": false,
   "id": "9d8e8a3cf9de",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-11T18:24:10.203000+00:00",
   "role10": 1,
@@ -4402,6 +4817,60 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Deaa6Ad2-D184-436B-B69E-17F761Da1D94&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Connect",
+  "company": "gamma",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/gamma/098cd7f3-fc6f-49d8-8001-4f5d73c9374e",
+  "posted": "2026-12-01T19:30:42.441000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$225\u2013290K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "You'll decide what that experience is. You'll own the Connect roadmap end to end: what agents and developers can do with Gamma, how well they can do it, and how it's priced and governed for the enterprises adopting it.",
+  "role_pts": 7,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Gamma",
+  "about": "We're always excited about meeting great people.",
+  "signals": [
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "08a72baca22d",
+  "score": 45,
+  "role10": 1,
+  "tier": "good",
+  "target": "c",
+  "company_line": "Lenny 100; AI presentation product",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 7 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
+  "company_about": "We're always excited about meeting great people.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns product strategy for financial-crime and compliance products sold to banks and fintechs.",
   "bucket": "Remote (US)",
@@ -4432,7 +4901,7 @@
   ],
   "hidden": false,
   "id": "de4b43519d8a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "United States / Remote",
   "posted": "2026-11-25T17:14:52.222000+00:00",
@@ -4502,7 +4971,7 @@
   ],
   "hidden": false,
   "id": "b43a01591d69",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Bellevue, WA; Menlo Park, CA",
   "posted": "2026-11-17T23:23:39-05:00",
@@ -4572,7 +5041,7 @@
   ],
   "hidden": false,
   "id": "0cd2da5e2a02",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-20T02:19:16-05:00",
   "role10": 2,
@@ -4637,7 +5106,7 @@
   ],
   "hidden": false,
   "id": "85590855887a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US - San Francisco / Remote",
   "posted": "2026-11-20T02:16:38.379000+00:00",
   "role10": 2,
@@ -4771,7 +5240,7 @@
   ],
   "hidden": false,
   "id": "55984b88cab0",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Washington - Seattle Campus",
   "posted": "2026-11-16T23:00:57.669950+00:00",
   "role10": 2,
@@ -4839,7 +5308,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "(USA) BELLEVUE SKYLINE OFFICE WA BELLEVUE Home Office / (USA) 221 River St NJ HOBOKEN Home Office",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-07T02:19:40.417640+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -4908,7 +5376,6 @@
   "last_seen": "2026-11-30",
   "liked": true,
   "location": "Milpitas, California, US / San Jose, California, US / San Francisco, California, US / Santa Clara, California, US / San Mateo, California, US",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-07T02:17:05.459749+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -4974,7 +5441,7 @@
   ],
   "hidden": false,
   "id": "d74420c1e0f4",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Dallas, Texas, United States; Los Angeles, California, United States; San Francisco, CA, United States",
   "posted": "2026-11-04T20:32:59-05:00",
   "role10": 2,
@@ -5039,7 +5506,7 @@
   ],
   "hidden": false,
   "id": "123b7325304b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States - Remote",
   "posted": "2026-11-16T11:38:09-05:00",
   "role10": 3,
@@ -5173,7 +5640,7 @@
   ],
   "hidden": false,
   "id": "93046cafedb1",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US - Remote",
   "posted": "2026-11-03T17:43:58-05:00",
   "role10": 2,
@@ -5238,7 +5705,7 @@
   ],
   "hidden": false,
   "id": "a8879dc97cc0",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": " Palo Alto, CA  / Remote",
   "posted": "2026-11-02T20:55:17.189000+00:00",
@@ -5307,7 +5774,7 @@
   ],
   "hidden": false,
   "id": "e54d13aec8fd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-18T13:54:42-05:00",
   "role10": 4,
@@ -5373,7 +5840,7 @@
   ],
   "hidden": false,
   "id": "8aa94575374c",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-16T20:06:08-05:00",
   "role10": 2,
@@ -5438,10 +5905,9 @@
   ],
   "hidden": false,
   "id": "50eb93dab89d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Bellevue Office / San Francisco Office (Fremont St) / Remote",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-13T22:14:16.387000+00:00",
   "role10": 1,
   "role_pts": 3,
@@ -5507,7 +5973,7 @@
   ],
   "hidden": false,
   "id": "50e98d9d5dd6",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City / San Francisco",
   "posted": "2026-11-09T20:18:04.509000+00:00",
   "role10": 2,
@@ -5572,7 +6038,7 @@
   ],
   "hidden": false,
   "id": "06f16771f6fe",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-05T23:37:54.013000+00:00",
   "role10": 2,
@@ -5702,7 +6168,7 @@
   ],
   "hidden": false,
   "id": "7331775c40ce",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US-CA-Menlo Park / US-WA-Bellevue / Remote",
   "posted": "2026-11-07T19:41:13.774000+00:00",
   "role10": 1,
@@ -5738,6 +6204,56 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager",
+  "company": "clarium",
+  "location": "Remote/US / Remote",
+  "url": "https://jobs.ashbyhq.com/clarium/b530b339-da06-45d6-b037-aa4cdd51d1dc",
+  "posted": "2026-12-01T14:36:00.206000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$150\u2013190K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "As a Senior PM, you'll own a significant product domain within Astra OS, working alongside engineering, design, data, and our customer-facing teams to drive clarity and execution in an environment that still has a lot of green pasture. This is not a role \u2026",
+  "role_pts": 7,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Clarium",
+  "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
+  "signals": [
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "8af2aeeec287",
+  "score": 39,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 7",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8af2aeeec287&co=Clarium&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8af2aeeec287&co=Clarium&ti=Senior%20Product%20Manager",
+  "company_about": "AI-Powered Supply Chain for Healthcare. Clarium\u2019s supply chain resilience platform provides real-time visibility and intelligent automation to unlock efficiency for hospitals and \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Clarium&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Coinbase is a remote-first, but not remote-only company.",
   "blurb": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
   "bucket": "Remote (US)",
@@ -5768,7 +6284,7 @@
   ],
   "hidden": false,
   "id": "f05e6dfda55d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-24T19:03:24-05:00",
   "role10": 5,
@@ -5836,7 +6352,7 @@
   ],
   "hidden": false,
   "id": "4734664f7756",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - United States",
   "posted": "2026-11-06T16:22:57-05:00",
   "role10": 4,
@@ -5874,7 +6390,7 @@
  },
  {
   "about": "",
-  "blurb": "We are looking for an experienced Senior Product Manager to lead the strategy and development of innovative offers and loyalty products in collaboration with major financial institution partners. In this high-impact role, you will own the product roadmap \u2026",
+  "blurb": "Leads offers and loyalty products with bank partners: personalization, marketplace economics.",
   "bucket": "SF / Bay",
   "comp": null,
   "company": "jobgether",
@@ -5885,25 +6401,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "compliance",
+    "consumer loyalty, no data axis",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
+    "Bay Area, location not specific",
+    "hi"
    ],
    [
-    "you liked similar",
+    "no comp, company unnamed",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "c2341f5d8b77",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco Bay Area",
   "posted": "2026-11-30T12:06:52.447000+00:00",
   "role10": 2,
@@ -5916,19 +6432,31 @@
    "B2B"
   ],
   "source": "lever",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Jobgether lists this for an unnamed partner company working with financial institutions.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads offers and loyalty products with bank partners: personalization, marketplace economics.",
+   "source": "posting",
+   "why": [
+    "consumer loyalty, no data axis",
+    "Bay Area, location not specific",
+    "no comp, company unnamed"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Offers & Loyalty Partnerships - Remote (San Francisco Bay Area)",
   "url": "https://jobs.lever.co/jobgether/0aea9601-ff04-46a7-8f6f-e9d6ab9ab03a",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c2341f5d8b77&co=Jobgether&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships%20-%20Remote%20%28San%20Francisco%20Bay%20Area%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c2341f5d8b77&co=Jobgether&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships%20-%20Remote%20%28San%20Francisco%20Bay%20Area%29",
-  "company_about": "",
+  "company_about": "Jobgether lists this for an unnamed partner company working with financial institutions.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "We are looking for an experienced Senior Product Manager to lead the strategy and development of innovative offers and loyalty products in collaboration with major financial institution partners. In this high-impact role, you will own the product roadmap \u2026",
+  "blurb": "Leads offers and loyalty products with bank partners: personalization, marketplace economics.",
   "bucket": "Seattle",
   "comp": null,
   "company": "jobgether",
@@ -5939,25 +6467,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "compliance",
+    "consumer loyalty, no data axis",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
+    "regulated environment is a small plus",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Seattle, no comp, company unnamed",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "41bee09a3cd0",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Seattle, WA",
   "posted": "2026-11-30T12:06:29.863000+00:00",
   "role10": 2,
@@ -5970,14 +6498,26 @@
    "B2B"
   ],
   "source": "lever",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Jobgether lists this for an unnamed partner company working with financial institutions.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads offers and loyalty products with bank partners: personalization, marketplace economics.",
+   "source": "posting",
+   "why": [
+    "consumer loyalty, no data axis",
+    "regulated environment is a small plus",
+    "Seattle, no comp, company unnamed"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Offers & Loyalty Partnerships - Remote (Seattle)",
   "url": "https://jobs.lever.co/jobgether/3aeea038-eddb-4593-ae20-72551d6c16d3",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=41bee09a3cd0&co=Jobgether&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships%20-%20Remote%20%28Seattle%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=41bee09a3cd0&co=Jobgether&ti=Senior%20Product%20Manager%2C%20Offers%20%26%20Loyalty%20Partnerships%20-%20Remote%20%28Seattle%29",
-  "company_about": "",
+  "company_about": "Jobgether lists this for an unnamed partner company working with financial institutions.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
@@ -6011,7 +6551,7 @@
   ],
   "hidden": false,
   "id": "ec7e6a5cb512",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-25T15:20:52-05:00",
   "role10": 1,
@@ -6209,7 +6749,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "San Francisco, California, US",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-03T20:32:09.783164+00:00",
   "role10": 4,
   "role_pts": 20,
@@ -6276,7 +6815,7 @@
   ],
   "hidden": false,
   "id": "40a6020d801f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York / San Francisco / Remote",
   "posted": "2026-11-12T18:49:05.941000+00:00",
   "role10": 1,
@@ -6341,7 +6880,7 @@
   ],
   "hidden": false,
   "id": "f9c98fd622bf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States (Remote)",
   "posted": "2026-11-09T15:40:41-05:00",
   "role10": 1,
@@ -6406,7 +6945,7 @@
   ],
   "hidden": false,
   "id": "51729fec5218",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA",
   "posted": "2026-11-24T21:47:45.695000+00:00",
   "role10": 1,
@@ -6471,7 +7010,7 @@
   ],
   "hidden": false,
   "id": "9f8b0ee52691",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Seattle, Washington, United States",
   "posted": "2026-11-23T23:09:59-05:00",
   "role10": 4,
@@ -6538,7 +7077,7 @@
   ],
   "hidden": false,
   "id": "7f44cddde90d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, California, United States",
   "posted": "2026-11-23T23:09:56-05:00",
   "role10": 4,
@@ -6668,7 +7207,7 @@
   ],
   "hidden": false,
   "id": "0d32c64d4f45",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-19T09:55:12-05:00",
   "role10": 5,
@@ -6707,6 +7246,74 @@
  },
  {
   "about": "",
+  "blurb": "Principal Technical PM for a User Terminal; likely hardware product.",
+  "bucket": "Seattle",
+  "comp": null,
+  "company": "blueorigin",
+  "company_display": "Blueorigin",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-18T21:31:46.026983+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Seattle fits location",
+    "hi"
+   ],
+   [
+    "Hardware-first, dealbreaker-ish",
+    "hi"
+   ],
+   [
+    "No data-platform axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7b93e224156b",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "Greater Seattle Area / Cupertino, CA",
+  "posted": "2026-11-18T21:32:22.082950+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 36,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [
+   "technical"
+  ],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:58:57.869046+00:00",
+  "summary": {
+   "at": "2026-11-18T23:47:18Z",
+   "company": "Blue Origin builds rockets and space systems.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Principal Technical PM for a User Terminal; likely hardware product.",
+   "source": "fallback",
+   "why": [
+    "Seattle fits location",
+    "Hardware-first, dealbreaker-ish",
+    "No data-platform axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal Technical Product Manager - User Terminal",
+  "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Principal-Technical-Product-Manager---User-Terminal_R75993-1",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
+  "company_about": "Blue Origin builds rockets and space systems.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Blueorigin&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Principal PM for fixed-income investment analytics tools, per title only.",
   "bucket": "SF / Bay",
   "comp": null,
@@ -6739,7 +7346,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Los Angeles / New York / San Francisco",
-  "nudged_at": "2026-11-26T05:05:47.038840+00:00",
   "posted": "2026-11-12T03:17:40.595870+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -6808,7 +7414,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Los Angeles / New York / San Francisco",
-  "nudged_at": "2026-11-26T22:59:40.491012+00:00",
   "posted": "2026-11-04T02:37:46.172924+00:00",
   "role10": 2,
   "role_pts": 10,
@@ -6874,7 +7479,7 @@
   ],
   "hidden": false,
   "id": "7a5432bb2ad4",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City / Seattle / San Francisco / Remote",
   "posted": "2026-11-24T02:48:19.086000+00:00",
   "role10": 1,
@@ -6909,8 +7514,55 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Model Routing & Inference",
+  "company": "temporal",
+  "location": "San Francisco, California / Remote",
+  "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
+  "posted": "2026-12-01T17:19:58.847000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$160K \u2013 $262.5K",
+  "bucket": "SF / Bay",
+  "sector": "datainfra",
+  "blurb": "As Staff Product Manager, Model Routing & Inference, you\u2019ll own the developer experience for choosing and calling models across providers, with explicit policies for fallback, retries, and capacity. You\u2019ll help teams improve quality, cost, latency, and \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Temporal",
   "about": "",
-  "blurb": "R23288",
+  "signals": [],
+  "id": "20b3a747aa11",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "SEATTLE; durable-execution platform for developers",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
+  "company_about": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Appears to lead a consumer digital health and benefits experience.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "wexinc",
@@ -6921,15 +7573,19 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "consumer UX, no data axis",
+    "hi"
    ],
    [
-    "you liked similar",
+    "health benefits, loosely regulated",
+    "hi"
+   ],
+   [
+    "Lead level, US Remote",
     "hi"
    ]
   ],
@@ -6945,19 +7601,34 @@
   "sector": "",
   "signals": [],
   "source": "workday",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Appears to lead a consumer digital health and benefits experience.",
+   "source": "fallback",
+   "why": [
+    "consumer UX, no data axis",
+    "health benefits, loosely regulated",
+    "Lead level, US Remote"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Lead Product Manager (Digital Health & Benefits Experience)",
   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Lead-Product-Manager--Digital-Health---Benefits-Experience-_R23288",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.679Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
-  "company_about": "",
+  "company_about": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Wexinc&network=%5B%22S%22%5D"
  },
  {
   "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
-  "blurb": "What you will do: Drive product discovery. Define which problems are worth solving.",
+  "blurb": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
   "bucket": "SF / Bay",
   "comp": "$177K \u2013 $236.5K",
   "company": "hex",
@@ -6968,21 +7639,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "data platform plus AI agents",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "wants agentic/dev-tool experience",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "Remote, $177-236K, small team",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "f3a80dd82d7f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / New York / Remote",
   "posted": "2026-11-30T21:15:37.373000+00:00",
   "role10": 0,
@@ -6992,19 +7667,31 @@
   "sector": "datainfra",
   "signals": [],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
+   "source": "posting",
+   "why": [
+    "data platform plus AI agents",
+    "wants agentic/dev-tool experience",
+    "Remote, $177-236K, small team"
+   ]
+  },
   "target": "b",
   "tier": "other",
   "title": "Product Manager, Agent Product",
   "url": "https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
-  "company_about": "Rethinking BI Conversational analytics and Context management for the agentic era.",
+  "company_about": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "fivetran",
@@ -7015,21 +7702,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "core data platform, Staff level",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "needs CDC/replication depth",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "Remote, $244-305K",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "b23612d41236",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-30T18:32:07+00:00",
   "role10": 0,
@@ -7039,14 +7730,26 @@
   "sector": "datainfra",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
+   "source": "posting",
+   "why": [
+    "core data platform, Staff level",
+    "needs CDC/replication depth",
+    "Remote, $244-305K"
+   ]
+  },
   "target": "b",
   "tier": "other",
   "title": "Staff Product Manager, Databases",
   "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
-  "company_about": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "company_about": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
  },
  {
@@ -7080,7 +7783,7 @@
   ],
   "hidden": false,
   "id": "6985634fe7f4",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-29T06:02:32+00:00",
   "role10": 0,
@@ -7143,7 +7846,7 @@
   ],
   "hidden": false,
   "id": "9f442e4cfcbf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-26T06:02:20+00:00",
@@ -7275,7 +7978,7 @@
   ],
   "hidden": false,
   "id": "141b0313ef05",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Washington - Seattle Campus",
   "posted": "2026-11-24T22:32:03.585902+00:00",
@@ -7605,7 +8308,7 @@
   ],
   "hidden": false,
   "id": "095df68c40d2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-20T18:31:01+00:00",
@@ -7774,6 +8477,72 @@
  },
  {
   "about": "",
+  "blurb": "Owns authentication product strategy and API roadmap across 3DS, tokens and AI-agent checkout, plus standards work.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "visa",
+  "company_display": "Visa",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-16T02:20:15.676749+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Technical platform PM, seniority ok",
+    "hi"
+   ],
+   [
+    "SF but 3 days in office",
+    "hi"
+   ],
+   [
+    "Payments auth, no energy/data axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6bab7cd07687",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "US - San Francisco, CA",
+  "posted": "2026-11-16T02:23:18.672580+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:55:04.541621+00:00",
+  "summary": {
+   "at": "2026-11-16T14:47:21Z",
+   "company": "Visa is a global payments network connecting consumers, merchants, banks and governments in 200+ countries.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns authentication product strategy and API roadmap across 3DS, tokens and AI-agent checkout, plus standards work.",
+   "source": "posting",
+   "why": [
+    "Technical platform PM, seniority ok",
+    "SF but 3 days in office",
+    "Payments auth, no energy/data axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager \u2013 Global Authentication Product Solutioning",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---San-Francisco-CA/Senior-Product-Manager---Global-Authentication-Product-Solutioning_REF090217W",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6bab7cd07687&co=Visa&ti=Senior%20Product%20Manager%20%E2%80%93%20Global%20Authentication%20Product%20Solutioning",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6bab7cd07687&co=Visa&ti=Senior%20Product%20Manager%20%E2%80%93%20Global%20Authentication%20Product%20Solutioning",
+  "company_about": "Visa is a global payments network connecting consumers, merchants, banks and governments in 200+ countries.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Visa&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Likely leads engineering-facing product for Application Synthetics monitoring (inferred from title).",
   "bucket": "SF / Bay",
   "comp": null,
@@ -7806,7 +8575,6 @@
   "last_seen": "2026-11-30",
   "liked": true,
   "location": "San Francisco, California, US / Milpitas, California, US / Mountain View, California, US",
-  "nudged_at": "2026-11-28T21:44:54.328010+00:00",
   "posted": "2026-11-14T18:50:10.245275+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -7907,6 +8675,72 @@
  },
  {
   "about": "",
+  "blurb": "Senior PM for Visa Spend Clarity, a spend visibility product; details not available.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "visa",
+  "company_display": "Visa",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-13T20:37:15.708985+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Spend/financial data, finance-adjacent",
+    "hi"
+   ],
+   [
+    "SF location, Senior level",
+    "hi"
+   ],
+   [
+    "No comp, no energy axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "694df7d33410",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "US - San Francisco, CA",
+  "posted": "2026-11-13T20:41:59.560189+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:55:04.541621+00:00",
+  "summary": {
+   "at": "2026-11-13T23:46:56Z",
+   "company": "Visa: global payments network; Spend Clarity is a spend-data product (posting text unavailable).",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Senior PM for Visa Spend Clarity, a spend visibility product; details not available.",
+   "source": "fallback",
+   "why": [
+    "Spend/financial data, finance-adjacent",
+    "SF location, Senior level",
+    "No comp, no energy axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Sr. Product Manager - Visa Spend Clarity",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---San-Francisco-CA/Sr-Product-Manager---Visa-Spend-Clarity_REF090435W",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=694df7d33410&co=Visa&ti=Sr.%20Product%20Manager%20-%20Visa%20Spend%20Clarity",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=694df7d33410&co=Visa&ti=Sr.%20Product%20Manager%20-%20Visa%20Spend%20Clarity",
+  "company_about": "Visa: global payments network; Spend Clarity is a spend-data product (posting text unavailable).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Visa&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Likely owns product strategy for the Cloud Workload Protection security product (inferred from title).",
   "bucket": "Seattle",
   "comp": null,
@@ -7939,7 +8773,6 @@
   "last_seen": "2026-11-25",
   "liked": true,
   "location": "USA - Sunnyvale, CA / USA - New York, NY / USA - Austin, TX / USA - Redmond, WA",
-  "nudged_at": "2026-11-28T21:44:54.328010+00:00",
   "posted": "2026-11-13T18:50:17.370749+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8006,7 +8839,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Remote-USA",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-12T20:42:19.566113+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8073,7 +8905,6 @@
   "last_seen": "2026-11-25",
   "liked": true,
   "location": "San Francisco, California, US / San Jose, California, US",
-  "nudged_at": "2026-11-24T23:29:00.341970+00:00",
   "posted": "2026-11-10T20:35:27.875976+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8137,10 +8968,9 @@
   ],
   "hidden": false,
   "id": "48e7114dff56",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "USA - Remote",
-  "nudged_at": "2026-12-01T04:43:10.552929+00:00",
   "posted": "2026-11-09T23:11:31.891098+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8172,6 +9002,72 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=48e7114dff56&co=Workiva&ti=Principal%20BT%20Product%20Manager",
   "company_about": "Workiva sells cloud software for financial, ESG, and compliance reporting (details from fallback).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Workiva&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Senior PM for the Chronosphere observability product; the posting text was unavailable, so scope is unclear.",
+  "bucket": "Seattle",
+  "comp": null,
+  "company": "paloaltonetworks",
+  "company_display": "Palo Alto Networks (Chronosphere)",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-10T20:34:02.654603+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Data/telemetry platform product",
+    "hi"
+   ],
+   [
+    "Seattle among listed locations",
+    "hi"
+   ],
+   [
+    "Infra-observability, no regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "043532f1aa8d",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "Burbank, United States of America / Arlington, United States of America / Austin, United States of America / Jacksonville, United States of America / Hartford, United States of America / Bridgeport, United States of America / Boston, United States of America / Seattle, United States of America / Portland, United States of America / New York City, United States of America",
+  "posted": "2026-11-09T20:38:10.450163+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:55:04.541621+00:00",
+  "summary": {
+   "at": "2026-11-10T23:55:00+00:00",
+   "company": "Palo Alto Networks (Chronosphere): cloud observability and telemetry platform, now part of Palo Alto Networks.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Senior PM for the Chronosphere observability product; the posting text was unavailable, so scope is unclear.",
+   "source": "fallback",
+   "why": [
+    "Data/telemetry platform product",
+    "Seattle among listed locations",
+    "Infra-observability, no regulated data"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager (Chronosphere)",
+  "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Burbank-United-States-of-America/Senior-Product-Manager--Chronosphere-_JR-022415",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=043532f1aa8d&co=Palo%20Alto%20Networks%20%28Chronosphere%29&ti=Senior%20Product%20Manager%20%28Chronosphere%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=043532f1aa8d&co=Palo%20Alto%20Networks%20%28Chronosphere%29&ti=Senior%20Product%20Manager%20%28Chronosphere%29",
+  "company_about": "Palo Alto Networks (Chronosphere): cloud observability and telemetry platform, now part of Palo Alto Networks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Palo+Alto+Networks+%28Chronosphere%29&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8207,7 +9103,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Remote-USA",
-  "nudged_at": "2026-11-28T04:44:27.730867+00:00",
   "posted": "2026-11-07T02:19:45.754783+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8274,7 +9169,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Remote-USA",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-06T20:07:42.305006+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -8404,7 +9298,7 @@
   ],
   "hidden": false,
   "id": "eba67818086f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, California / Seattle, Washington / United States (Remote) / New York, New York / Remote",
   "posted": "2026-11-04T19:48:15.392000+00:00",
   "role10": 0,
@@ -8467,7 +9361,7 @@
   ],
   "hidden": false,
   "id": "95b0bbe6ec2f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Bellevue, Washington, United States; San Francisco, California, United States",
   "posted": "2026-11-03T18:35:32-05:00",
   "role10": 2,
@@ -8569,6 +9463,138 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Workday&network=%5B%22S%22%5D"
  },
  {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+  "bucket": "Seattle",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-19T19:57:12.768704+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Travel booking, no data axis",
+    "hi"
+   ],
+   [
+    "Seattle hybrid, 3 days in office",
+    "hi"
+   ],
+   [
+    "$184-230K, seniority ok",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "57888895bd97",
+  "last_seen": "2026-12-02",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-12-01T20:34:10-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 33,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 19",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+   "source": "posting",
+   "why": [
+    "Travel booking, no data axis",
+    "Seattle hybrid, 3 days in office",
+    "$184-230K, seniority ok"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Travel",
+  "url": "https://www.brex.com/careers/8967971002?gh_jid=8967971002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+  "bucket": "SF / Bay",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-19T19:57:12.768704+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Travel booking, no data axis",
+    "hi"
+   ],
+   [
+    "SF/Seattle hybrid, 3 days in office",
+    "hi"
+   ],
+   [
+    "$184-230K, seniority ok",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "00aff3b65e9f",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-01T20:34:07-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 33,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 19",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+   "source": "posting",
+   "why": [
+    "Travel booking, no data axis",
+    "SF/Seattle hybrid, 3 days in office",
+    "$184-230K, seniority ok"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Travel",
+  "url": "https://www.brex.com/careers/8967970002?gh_jid=8967970002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Taskrabbit, we want to transform lives one task at a time.",
   "blurb": "Owns the global commerce platform: client payments, Tasker payouts, processing cost, compliance.",
   "bucket": "SF / Bay",
@@ -8599,7 +9625,7 @@
   ],
   "hidden": false,
   "id": "8310d8062fe3",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco, California, United States",
   "posted": "2026-11-24T16:23:58-05:00",
@@ -8734,7 +9760,7 @@
   ],
   "hidden": false,
   "id": "78f2ceb9fe73",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote - USA",
   "posted": "2026-11-06T13:57:42-05:00",
@@ -8791,7 +9817,7 @@
   ],
   "hidden": false,
   "id": "34f04cc4466f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote  / Remote",
   "posted": "2026-12-01T01:56:32.893000+00:00",
   "role10": 0,
@@ -8854,7 +9880,7 @@
   ],
   "hidden": false,
   "id": "d97f99f56851",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York / San Francisco",
   "posted": "2026-11-25T01:12:21.619000+00:00",
   "role10": 4,
@@ -8921,7 +9947,7 @@
   ],
   "hidden": false,
   "id": "812400f4a4a0",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Mountain View, CA / Remote",
   "posted": "2026-11-19T17:37:12.385000+00:00",
   "role10": 0,
@@ -8984,7 +10010,7 @@
   ],
   "hidden": false,
   "id": "6200970c9f89",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York, NY / Remote",
   "posted": "2026-11-18T17:23:07.685000+00:00",
   "role10": 3,
@@ -9117,7 +10143,7 @@
   ],
   "hidden": false,
   "id": "230afd57572e",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-05T09:59:09-05:00",
   "role10": 4,
@@ -9184,7 +10210,7 @@
   ],
   "hidden": false,
   "id": "fcca99f3e49b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-23T06:00:42+00:00",
   "role10": 4,
@@ -9250,7 +10276,7 @@
   ],
   "hidden": false,
   "id": "56a28a25500f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States (Remote)",
   "posted": "2026-11-20T16:08:48-05:00",
   "role10": 4,
@@ -9316,7 +10342,7 @@
   ],
   "hidden": false,
   "id": "8a2388199104",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA",
   "posted": "2026-11-06T19:53:15-05:00",
   "role10": 3,
@@ -9382,7 +10408,7 @@
   ],
   "hidden": false,
   "id": "9441658adaa0",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City, NY; San Francisco, CA",
   "posted": "2026-11-06T17:58:10-05:00",
   "role10": 3,
@@ -9448,7 +10474,7 @@
   ],
   "hidden": false,
   "id": "a9c2ab7dbfb8",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / Remote",
   "posted": "2026-11-03T21:55:10.198000+00:00",
   "role10": 2,
@@ -9514,7 +10540,7 @@
   ],
   "hidden": false,
   "id": "939e194fd21b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States / Remote",
   "posted": "2026-11-25T17:15:01.618000+00:00",
   "role10": 1,
@@ -9647,7 +10673,7 @@
   ],
   "hidden": false,
   "id": "23fbc0ba1d72",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Bellevue, Washington, United States",
   "posted": "2026-11-12T15:32:07-05:00",
   "role10": 1,
@@ -9713,7 +10739,7 @@
   ],
   "hidden": false,
   "id": "f1e8653eefca",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City Office / San Francisco HQ / Remote",
   "posted": "2026-11-05T01:39:55.009000+00:00",
   "role10": 3,
@@ -9784,7 +10810,7 @@
   ],
   "hidden": false,
   "id": "3de9c272b4ff",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-03T23:13:33.951000+00:00",
   "role10": 4,
@@ -9840,7 +10866,7 @@
   ],
   "hidden": false,
   "id": "7b16896696dd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-27T06:02:42+00:00",
   "role10": 2,
@@ -9905,7 +10931,7 @@
   ],
   "hidden": false,
   "id": "f310954d30d9",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (USA Only)",
   "posted": "2026-11-22T17:00:55+00:00",
@@ -9973,7 +10999,7 @@
   ],
   "hidden": false,
   "id": "633a26dd3b28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Seattle, Washington, United States",
   "posted": "2026-11-19T20:54:11-05:00",
@@ -10041,7 +11067,7 @@
   ],
   "hidden": false,
   "id": "17f22d444f13",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote, USA",
   "posted": "2026-11-19T14:30:38.417000+00:00",
   "role10": 2,
@@ -10106,7 +11132,7 @@
   ],
   "hidden": false,
   "id": "5b501dd6e1f5",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote or Mississauga",
   "posted": "2026-11-19T14:27:57.015000+00:00",
@@ -10144,6 +11170,200 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
  },
  {
+  "about": "Atoms is a company driven by invention and continuous change - we are constantly reimagining our industries, building new products, and refining how we operate.",
+  "blurb": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
+  "bucket": "SF / Bay",
+  "comp": "$224\u2013272K",
+  "company": "cssmerge",
+  "company_display": "Atoms",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-19T03:46:39.598682+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer ops, no data axis",
+    "hi"
+   ],
+   [
+    "Onsite Mountain View, not SF",
+    "hi"
+   ],
+   [
+    "$224-272K base is on target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4dfbe2069118",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-18T18:02:24-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 28,
+  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-19T14:46:24Z",
+   "company": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
+   "source": "posting",
+   "why": [
+    "Consumer ops, no data axis",
+    "Onsite Mountain View, not SF",
+    "$224-272K base is on target"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Product Manager, Courier Lifecycle",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950640002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
+  "company_about": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Atoms is building the machines that power the next era of progress.",
+  "blurb": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
+  "bucket": "SF / Bay",
+  "comp": "$224\u2013272K",
+  "company": "cssmerge",
+  "company_display": "Atoms",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-19T03:46:39.598682+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
+    "hi"
+   ],
+   [
+    "Likely onsite, Peninsula-area",
+    "hi"
+   ],
+   [
+    "No mission or regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "55a0b2c46bb4",
+  "last_seen": "2026-12-02",
+  "location": "San Francisco, CA",
+  "posted": "2026-11-18T17:26:06-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 28,
+  "score_why": "iot sector 24 \u00b7 sector feedback +4 \u00b7 role match 0",
+  "sector": "iot",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-19T14:46:24Z",
+   "company": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Likely onsite, Peninsula-area",
+    "No mission or regulated data"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Product Manager, Marketplace and Eater Experience",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950641002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
+  "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Senior PM for international platform and globalization (title only).",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "clio",
+  "company_display": "Clio",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-05T20:46:43.495484+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Platform PM, but localization focus",
+    "hi"
+   ],
+   [
+    "Remote NY/NJ/PA; no stated comp",
+    "hi"
+   ],
+   [
+    "Legal SaaS, no data or energy axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "c151d677fe68",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "New York / Remote - PA / Remote - NJ / Remote - NY, USA",
+  "posted": "2026-11-05T20:48:34.705632+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 28,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "platform"
+  ],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:58:57.869046+00:00",
+  "summary": {
+   "at": "2026-11-05T22:46:15Z",
+   "company": "Clio makes legal practice management software; the posting text was unavailable.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Senior PM for international platform and globalization (title only).",
+   "source": "fallback",
+   "why": [
+    "Platform PM, but localization focus",
+    "Remote NY/NJ/PA; no stated comp",
+    "Legal SaaS, no data or energy axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager,  International Platform and Globalization",
+  "url": "https://clio.wd3.myworkdayjobs.com/en-US/cliocareersite/job/New-York/Senior-Product-Manager---International-Platform-and-Globalization_REQ-5610",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c151d677fe68&co=Clio&ti=Senior%20Product%20Manager%2C%20%20International%20Platform%20and%20Globalization",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c151d677fe68&co=Clio&ti=Senior%20Product%20Manager%2C%20%20International%20Platform%20and%20Globalization",
+  "company_about": "Clio makes legal practice management software; the posting text was unavailable.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Clio&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
   "blurb": "Owns buy/sell/convert UI flows for retail trading, driving conversion and revenue.",
   "bucket": "Remote (US)",
@@ -10174,7 +11394,7 @@
   ],
   "hidden": false,
   "id": "6c75f2cb8d94",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-10T15:38:00-05:00",
   "role10": 3,
@@ -10240,7 +11460,7 @@
   ],
   "hidden": false,
   "id": "16ccb5c99921",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-06T17:01:40-05:00",
   "role10": 3,
@@ -10306,7 +11526,7 @@
   ],
   "hidden": false,
   "id": "e2db66c68b4c",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-04T15:57:28-05:00",
   "role10": 3,
@@ -10372,7 +11592,7 @@
   ],
   "hidden": false,
   "id": "cf394b99f0a8",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-03T12:17:23-05:00",
   "role10": 3,
@@ -10409,6 +11629,72 @@
  },
  {
   "about": "",
+  "blurb": "Appears to own the accounting product area at Staff level.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "servicetitan",
+  "company_display": "Servicetitan",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "accounting ties to finance background",
+    "hi"
+   ],
+   [
+    "Staff, US Remote",
+    "hi"
+   ],
+   [
+    "no data-platform axis visible",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6ec2a317c317",
+  "last_seen": "2026-12-01",
+  "location": "US Remote",
+  "posted": "2026-12-01T04:07:15.579600+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 26,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Appears to own the accounting product area at Staff level.",
+   "source": "fallback",
+   "why": [
+    "accounting ties to finance background",
+    "Staff, US Remote",
+    "no data-platform axis visible"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Accounting",
+  "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.610Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
+  "company_about": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Servicetitan&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns product vision for financial-crime prevention and compliance products sold to banks, fintechs and payment providers.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -10438,7 +11724,7 @@
   ],
   "hidden": false,
   "id": "44a77e09f956",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (US Only)",
   "posted": "2026-11-28T00:40:38+00:00",
   "role10": 0,
@@ -10501,7 +11787,7 @@
   ],
   "hidden": false,
   "id": "c09749d47be3",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (USA Only)",
   "posted": "2026-11-27T16:00:41+00:00",
@@ -10567,7 +11853,7 @@
   ],
   "hidden": false,
   "id": "915db8790cee",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States / Remote",
   "posted": "2026-11-25T17:14:57.983000+00:00",
   "role10": 0,
@@ -10759,7 +12045,7 @@
   ],
   "hidden": false,
   "id": "7be19e66edc2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City Office / Philadelphia / Remote",
   "posted": "2026-11-18T21:28:59.520000+00:00",
   "role10": 0,
@@ -10790,132 +12076,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7be19e66edc2&co=Veho-Tech-Inc&ti=Senior%20Product%20Manager%20-%20Under%20The%20Roof%20Tech",
   "company_about": "Veho is an ecommerce last-mile delivery company with a vertically integrated network.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Veho-Tech-Inc&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is a company driven by invention and continuous change - we are constantly reimagining our industries, building new products, and refining how we operate.",
-  "blurb": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Consumer ops, no data axis",
-    "hi"
-   ],
-   [
-    "Onsite Mountain View, not SF",
-    "hi"
-   ],
-   [
-    "$224-272K base is on target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4dfbe2069118",
-  "last_seen": "2026-12-01",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T18:02:24-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "iot sector 24 \u00b7 sector feedback +2 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-   "source": "posting",
-   "why": [
-    "Consumer ops, no data axis",
-    "Onsite Mountain View, not SF",
-    "$224-272K base is on target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Courier Lifecycle",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950640002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "company_about": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is building the machines that power the next era of progress.",
-  "blurb": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Likely onsite, Peninsula-area",
-    "hi"
-   ],
-   [
-    "No mission or regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "55a0b2c46bb4",
-  "last_seen": "2026-12-01",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T17:26:06-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "iot sector 24 \u00b7 sector feedback +2 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "Likely onsite, Peninsula-area",
-    "No mission or regulated data"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Marketplace and Eater Experience",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950641002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -11051,6 +12211,72 @@
  },
  {
   "about": "",
+  "blurb": "Owns voice and telephony platform strategy: carriers, call quality, routing, shared call model and voice compliance.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "servicetitan",
+  "company_display": "Servicetitan",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-12T21:01:32.506190+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Telecom domain, no energy/data axis",
+    "hi"
+   ],
+   [
+    "Staff IC, US Remote",
+    "hi"
+   ],
+   [
+    "No comp stated",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "9731b7a10f62",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "US Remote",
+  "posted": "2026-11-12T21:05:31.334911+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 26,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-11-12T22:36:46.245Z",
+  "summary": {
+   "at": "2026-11-12T23:46:26Z",
+   "company": "ServiceTitan makes software for trades and home-service businesses, including phone and contact center products.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns voice and telephony platform strategy: carriers, call quality, routing, shared call model and voice compliance.",
+   "source": "posting",
+   "why": [
+    "Telecom domain, no energy/data axis",
+    "Staff IC, US Remote",
+    "No comp stated"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Voice & Telephony",
+  "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Voice---Telephony_JR116471",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
+  "company_about": "ServiceTitan makes software for trades and home-service businesses, including phone and contact center products.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Servicetitan&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Lead PM for host pricing; posting text unavailable, likely pricing tools for car hosts.",
   "bucket": "SF / Bay",
   "comp": null,
@@ -11149,7 +12375,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "United States - Remote",
-  "nudged_at": "2026-12-01T04:43:10.552929+00:00",
   "posted": "2026-11-02T22:31:58.679531+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -11213,7 +12438,7 @@
   ],
   "hidden": false,
   "id": "d761cd3e8621",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-26T06:27:01.662000+00:00",
   "role10": 3,
@@ -11280,7 +12505,7 @@
   ],
   "hidden": false,
   "id": "05bad3f45b48",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US Remote / Remote",
   "posted": "2026-11-19T03:29:15.100000+00:00",
   "role10": 1,
@@ -11345,7 +12570,7 @@
   ],
   "hidden": false,
   "id": "096d8afc8865",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York, NY; Remote, US (Hub cities)",
   "posted": "2026-11-17T13:58:06-05:00",
   "role10": 0,
@@ -11410,7 +12635,7 @@
   ],
   "hidden": false,
   "id": "1c8677b6a46d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote, US",
   "posted": "2026-11-13T17:27:28-05:00",
@@ -11442,7 +12667,6 @@
   "tier": "other",
   "title": "Principal Product Manager - Catering & Events",
   "url": "https://careers.toasttab.com/jobs?gh_jid=8383535",
-  "nudged_at": "2026-12-01T04:43:10.552929+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
@@ -11479,7 +12703,7 @@
   ],
   "hidden": false,
   "id": "931373e1beaa",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States - Remote",
   "posted": "2026-11-10T15:23:41-05:00",
   "role10": 2,
@@ -11610,7 +12834,7 @@
   ],
   "hidden": false,
   "id": "6dcf1e0d4a8d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco / Remote",
   "posted": "2026-11-12T22:42:49.810000+00:00",
   "role10": 1,
@@ -11676,7 +12900,7 @@
   ],
   "hidden": false,
   "id": "dfc0b45f0a95",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco, CA / New York, NY / Remote",
   "posted": "2026-11-12T17:07:12.858000+00:00",
@@ -11745,10 +12969,9 @@
   ],
   "hidden": false,
   "id": "5d929895885c",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Washington - Seattle Campus / USA - Illinois - Chicago / USA - California - San Jose",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
   "posted": "2026-11-06T20:04:19.209731+00:00",
   "role10": 0,
   "role_pts": -10,
@@ -11812,7 +13035,7 @@
   ],
   "hidden": false,
   "id": "c240ab57f03f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States, Remote",
   "posted": "2026-11-16T09:00:34-05:00",
   "role10": 3,
@@ -11878,7 +13101,7 @@
   ],
   "hidden": false,
   "id": "df0ea546c4d9",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA, CAN, MEX",
   "posted": "2026-11-25T11:00:21-05:00",
   "role10": 1,
@@ -11944,7 +13167,7 @@
   ],
   "hidden": false,
   "id": "ff737e834386",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-29T06:02:32+00:00",
   "role10": 2,
@@ -12009,7 +13232,7 @@
   ],
   "hidden": false,
   "id": "a75c174ea84a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-28T18:31:12+00:00",
   "role10": 2,
@@ -12074,7 +13297,7 @@
   ],
   "hidden": false,
   "id": "676554fd108f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (in the U.S.)",
   "posted": "2026-11-23T12:29:55-05:00",
   "role10": 2,
@@ -12139,7 +13362,7 @@
   ],
   "hidden": false,
   "id": "e98de89eca59",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-21T06:02:29+00:00",
   "role10": 2,
@@ -12204,7 +13427,7 @@
   ],
   "hidden": false,
   "id": "c07cc622c72a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States / Remote",
   "posted": "2026-11-16T00:00:00+00:00",
   "role10": 2,
@@ -12237,6 +13460,72 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c07cc622c72a&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
   "company_about": "LawnStarter runs an online lawn-care marketplace (inferred from name; posting text unavailable) (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns product strategy and execution for a new B2C gaming rewards mobile app in Ads & Rewards.",
+  "bucket": "Remote (US)",
+  "comp": "$150\u2013190K",
+  "company": "xsolla",
+  "company_display": "Xsolla",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-06T20:02:24.397367+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Consumer gaming app, no data axis",
+    "hi"
+   ],
+   [
+    "Remote US, $150-190K",
+    "hi"
+   ],
+   [
+    "Below target comp; no mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8de447469485",
+  "last_seen": "2026-12-02",
+  "liked": true,
+  "location": "Remote USA",
+  "posted": "2026-11-06T17:56:33.005000+00:00",
+  "role10": 0,
+  "role_pts": -10,
+  "score": 20,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [],
+  "source": "lever",
+  "status": "interested",
+  "status_at": "2026-11-06T21:31:48.085Z",
+  "summary": {
+   "at": "2026-11-06T22:46:22Z",
+   "company": "Xsolla is a global commerce company providing payment and monetization tools for video game developers.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product strategy and execution for a new B2C gaming rewards mobile app in Ads & Rewards.",
+   "source": "posting",
+   "why": [
+    "Consumer gaming app, no data axis",
+    "Remote US, $150-190K",
+    "Below target comp; no mission"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Xsolla Ads & Rewards",
+  "url": "https://jobs.lever.co/xsolla/3ec4fcff-0a36-4f02-a2fc-47dc5a4e52b9",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8de447469485&co=Xsolla&ti=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8de447469485&co=Xsolla&ti=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards",
+  "company_about": "Xsolla is a global commerce company providing payment and monetization tools for video game developers.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Xsolla&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -12304,8 +13593,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Duckcreek&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Hardware",
+  "company": "tin-can",
+  "location": "Seattle",
+  "url": "https://jobs.ashbyhq.com/tin-can/4a775550-6786-4163-81a9-4442a74c3142",
+  "posted": "2026-12-01T19:37:10.711000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$160K \u2013 $200K",
+  "bucket": "Seattle",
+  "sector": "",
+  "blurb": "The Role A Tin Can that arrives on time, works the first time, and survives a kid\u2019s everyday love is a launch that went right. Behind it sit dozens of decisions across design, mechanical, electrical, firmware, quality, and the factory, and someone has to see \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Tin-Can",
+  "about": "We\u2019re creating screen-free, delightful devices and services that let families call the people who matter most, free from the noise of today\u2019s digital world.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "d8be5f27bb33",
+  "score": 19,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 9",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8be5f27bb33&co=Tin-Can&ti=Senior%20Product%20Manager%2C%20Hardware",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8be5f27bb33&co=Tin-Can&ti=Senior%20Product%20Manager%2C%20Hardware",
+  "company_about": "The super-magical Wi-Fi landline for kids. No screens, no texting, no strangers \u2014 just real conversation with Grandma, besties, and contacts you approve. Plug in, twirl that cord \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Tin-Can&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Roo empowers the largest network of over 30,000 veterinary professionals to earn and learn on their schedule, helping Veterinarians earn over $400 million.",
-  "blurb": "About the Role As a Senior Product Manager at Roo, you'll work with a cross-functional team of engineers, designers, analysts and marketers to grow one of Roo's newest lines of business. This role sits in the Relief-to-Hire Business Unit (BU).",
+  "blurb": "Owns the product roadmap and funnel for Relief-to-Hire, turning shift work into full-time placements.",
   "bucket": "Remote (US)",
   "comp": "$125\u2013225K",
   "company": "roo",
@@ -12316,17 +13650,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "marketplace",
-    "mid"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "B2B",
-    "mid"
+    "marketplace growth, no data axis",
+    "hi"
+   ],
+   [
+    "Remote, $165-225K top tier",
+    "hi"
+   ],
+   [
+    "wants 4+ yrs marketplace/funnel",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "00b88c1dbd80",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-30T14:03:40-05:00",
   "role10": 1,
@@ -12338,14 +13680,26 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Roo runs a veterinary staffing and careers marketplace: 30,000+ vet professionals, 10,000+ animal hospitals.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the product roadmap and funnel for Relief-to-Hire, turning shift work into full-time placements.",
+   "source": "posting",
+   "why": [
+    "marketplace growth, no data axis",
+    "Remote, $165-225K top tier",
+    "wants 4+ yrs marketplace/funnel"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager (Relief to Hire)",
   "url": "https://job-boards.greenhouse.io/roo/jobs/5491598008",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=00b88c1dbd80&co=Roo&ti=Senior%20Product%20Manager%20%28Relief%20to%20Hire%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00b88c1dbd80&co=Roo&ti=Senior%20Product%20Manager%20%28Relief%20to%20Hire%29",
-  "company_about": "About Roo Happy vets make for happy pets.",
+  "company_about": "Roo runs a veterinary staffing and careers marketplace: 30,000+ vet professionals, 10,000+ animal hospitals.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Roo&network=%5B%22S%22%5D"
  },
  {
@@ -12379,7 +13733,7 @@
   ],
   "hidden": false,
   "id": "4b6a8691d8fd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Hybrid - San Francisco, California",
   "posted": "2026-11-13T13:38:00-05:00",
   "role10": 2,
@@ -12415,15 +13769,15 @@
  },
  {
   "about": "",
-  "blurb": "JR116645",
+  "blurb": "R23085",
   "bucket": "Remote (US)",
   "comp": null,
-  "company": "servicetitan",
-  "company_display": "Servicetitan",
+  "company": "nelnet",
+  "company_display": "Nelnet",
   "company_line": null,
   "company_name": "",
   "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "first_seen": "2026-10-03T17:46:06.365326+00:00",
   "fit_tags": [
    [
     "sector unknown",
@@ -12439,10 +13793,10 @@
    ]
   ],
   "hidden": false,
-  "id": "6ec2a317c317",
+  "id": "27b61cb6c33f",
   "last_seen": "2026-12-01",
-  "location": "US Remote",
-  "posted": "2026-12-01T04:07:15.579600+00:00",
+  "location": "Remote",
+  "posted": "2026-12-01T04:07:01.315957+00:00",
   "role10": 0,
   "role_pts": 0,
   "score": 18,
@@ -12453,12 +13807,15 @@
   "summary": null,
   "target": null,
   "tier": "other",
-  "title": "Staff Product Manager, Accounting",
-  "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
+  "title": "Senior Product Manager",
+  "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:08:24.292Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Servicetitan&network=%5B%22S%22%5D"
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nelnet&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -12491,7 +13848,7 @@
   ],
   "hidden": false,
   "id": "50d182bc7910",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, California, United States",
   "posted": "2026-11-24T00:00:00+00:00",
   "role10": 0,
@@ -12657,6 +14014,72 @@
  },
  {
   "about": "",
+  "blurb": "Commercial product management for NGS segments, likely market-facing rather than data platform.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "danaher",
+  "company_display": "Danaher",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-13T20:37:15.708985+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Commercial/marketing-leaning PM",
+    "hi"
+   ],
+   [
+    "Life-science reagents, no data axis",
+    "hi"
+   ],
+   [
+    "Remote US, no comp",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8d5dcaa04fcb",
+  "last_seen": "2026-12-01",
+  "liked": true,
+  "location": "USA - Remote / USA - Boulder - Integrated DNA Technologies, Inc.",
+  "posted": "2026-11-13T20:38:29.957435+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 18,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [],
+  "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-01T15:55:04.541621+00:00",
+  "summary": {
+   "at": "2026-11-13T23:46:56Z",
+   "company": "Danaher: life-sciences conglomerate; IDT makes DNA/NGS reagents (posting text unavailable).",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Commercial product management for NGS segments, likely market-facing rather than data platform.",
+   "source": "fallback",
+   "why": [
+    "Commercial/marketing-leaning PM",
+    "Life-science reagents, no data axis",
+    "Remote US, no comp"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Commercial Product Manager, NGS Segments",
+  "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Senior-Commercial-Product-Manager--NGS-Segments_R1322567",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8d5dcaa04fcb&co=Danaher&ti=Senior%20Commercial%20Product%20Manager%2C%20NGS%20Segments",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8d5dcaa04fcb&co=Danaher&ti=Senior%20Commercial%20Product%20Manager%2C%20NGS%20Segments",
+  "company_about": "Danaher: life-sciences conglomerate; IDT makes DNA/NGS reagents (posting text unavailable).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Danaher&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Senior PM for customer success; scope not visible beyond the title (unclear).",
   "bucket": "Remote (US)",
   "comp": null,
@@ -12723,73 +14146,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns voice and telephony platform strategy: carriers, call quality, routing, shared call model and voice compliance.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "servicetitan",
-  "company_display": "Servicetitan",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-12T21:01:32.506190+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Telecom domain, no energy/data axis",
-    "hi"
-   ],
-   [
-    "Staff IC, US Remote",
-    "hi"
-   ],
-   [
-    "No comp stated",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9731b7a10f62",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "US Remote",
-  "nudged_at": "2026-11-26T22:59:40.491012+00:00",
-  "posted": "2026-11-12T21:05:31.334911+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-12T22:36:46.245Z",
-  "summary": {
-   "at": "2026-11-12T23:46:26Z",
-   "company": "ServiceTitan makes software for trades and home-service businesses, including phone and contact center products.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns voice and telephony platform strategy: carriers, call quality, routing, shared call model and voice compliance.",
-   "source": "posting",
-   "why": [
-    "Telecom domain, no energy/data axis",
-    "Staff IC, US Remote",
-    "No comp stated"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Voice & Telephony",
-  "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Voice---Telephony_JR116471",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
-  "company_about": "ServiceTitan makes software for trades and home-service businesses, including phone and contact center products.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Servicetitan&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Sr PM for financial crime and AML products; the posting text was unavailable.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -12822,7 +14178,6 @@
   "last_seen": "2026-12-01",
   "liked": true,
   "location": "Alpharetta, GA / Remote - USA - Nationwide",
-  "nudged_at": "2026-11-25T23:06:07.840027+00:00",
   "posted": "2026-11-10T20:38:15.277238+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -12886,7 +14241,7 @@
   ],
   "hidden": false,
   "id": "43c50cf78563",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote or Mississauga",
   "posted": "2026-11-10T16:45:29.858000+00:00",
   "role10": 0,
@@ -12949,7 +14304,7 @@
   ],
   "hidden": false,
   "id": "5b0cbbf224e5",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote, USA",
   "posted": "2026-11-10T16:41:07.791000+00:00",
   "role10": 0,
@@ -13012,10 +14367,9 @@
   ],
   "hidden": false,
   "id": "841cda890f09",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (North America Only)",
-  "nudged_at": "2026-11-30T04:15:35.119135+00:00",
   "posted": "2026-11-09T01:53:37+00:00",
   "role10": 0,
   "role_pts": 0,
@@ -13079,7 +14433,7 @@
   ],
   "hidden": false,
   "id": "160e91cf584d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote, USA",
   "posted": "2026-11-05T18:26:37.033000+00:00",
   "role10": 0,
@@ -13142,7 +14496,7 @@
   ],
   "hidden": false,
   "id": "2ebe6f6857dd",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "San Francisco Bay Area",
   "posted": "2026-11-27T07:33:22.719000+00:00",
@@ -13178,6 +14532,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Conversation Intelligence",
+  "company": "outreach",
+  "location": "Seattle, WA",
+  "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
+  "posted": "2026-12-02T01:59:58.284000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": "$165\u2013225K",
+  "bucket": "Seattle",
+  "sector": "b2b",
+  "blurb": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hireAI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every \u2026",
+  "role_pts": 3,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Outreach",
+  "about": "",
+  "signals": [
+   "B2B"
+  ],
+  "id": "a423a7d0afb1",
+  "score": 15,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "b2b sector 12 \u00b7 role match 3",
+  "summary": null,
+  "fit_tags": [
+   [
+    "b2b",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
+  "company_about": "Outreach is the Agentic AI platform for revenue teams \u2014 forecast, coach, close deals, and expand accounts. See it in action. Request a demo.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Outreach&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Poshmark empowers sellers to grow meaningful businesses, keeps fashion in circulation longer, and gives shoppers access to unique and trusted finds, from everyday pieces to \u2026",
   "blurb": "Drives new-user onboarding and early lifecycle growth on the marketplace.",
   "bucket": "Remote (US)",
@@ -13208,7 +14607,7 @@
   ],
   "hidden": false,
   "id": "575c8d349c7e",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "US California (Redwood City) - Office / Remote",
   "posted": "2026-11-20T23:39:09.111000+00:00",
   "role10": 0,
@@ -13273,7 +14672,7 @@
   ],
   "hidden": false,
   "id": "e191f65c98c2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - United States",
   "posted": "2026-11-20T15:48:08-05:00",
   "role10": 0,
@@ -13339,7 +14738,7 @@
   ],
   "hidden": false,
   "id": "13c9c17edbc7",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco, CA / Remote",
   "posted": "2026-11-25T00:55:40.579000+00:00",
   "role10": 1,
@@ -13396,7 +14795,7 @@
   ],
   "hidden": false,
   "id": "774656e5056f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "San Francisco",
   "posted": "2026-11-17T22:25:25.040000+00:00",
   "role10": 1,
@@ -13417,51 +14816,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=774656e5056f&co=Bobyard&ti=Staff%20Product%20Manager",
   "company_about": "Construction takeoff software for trade contractors. Bobyard\u2019s AI reads drawings and aerial imagery, you review every quantity, and it rolls into an estimate.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bobyard&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're a profitable, rapidly growing company with a team of roughly 140 people distributed across North and South America.",
-  "blurb": "The Role We\u2019re looking for a Senior Product Manager to help us launch and scale new products. We need someone obsessed with UX clarity; someone who thinks deeply about user behavior, flow, and comprehension.",
-  "bucket": "Seattle",
-  "comp": null,
-  "company": "canals",
-  "company_display": "Canals",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-02T18:58:08.033736+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "97239547ba09",
-  "last_seen": "2026-12-01",
-  "location": "Denver / New York / San Francisco / Seattle / Remote",
-  "posted": "2026-11-13T21:09:38.506000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 13,
-  "score_why": "unknown sector 10 \u00b7 role match 3",
-  "sector": "",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager",
-  "url": "https://jobs.ashbyhq.com/canals/cd6c54e7-d6ee-4fe8-981f-bbabb80c3978",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=97239547ba09&co=Canals&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=97239547ba09&co=Canals&ti=Senior%20Product%20Manager",
-  "company_about": "AI built for manufacturing, distribution, and construction that automates sales order entry, accounts payable, PO tracking, and more to keep material moving.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Canals&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re here to serve small and medium businesses.",
@@ -13494,7 +14848,7 @@
   ],
   "hidden": false,
   "id": "a341e956fef6",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
   "posted": "2026-11-16T10:24:32-05:00",
   "role10": 0,
@@ -13528,15 +14882,168 @@
  },
  {
   "about": "",
-  "blurb": "R23085",
+  "blurb": "Builds Sprout's self-serve PLG journey: signup, checkout, expansion and retention.",
   "bucket": "Remote (US)",
-  "comp": null,
-  "company": "nelnet",
-  "company_display": "Nelnet",
+  "comp": "$165\u2013272K",
+  "company": "ssreferrals",
+  "company_display": "Ssreferrals",
   "company_line": null,
   "company_name": "",
   "emailed": true,
-  "first_seen": "2026-10-03T17:46:06.365326+00:00",
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "consumer-style growth, no data axis",
+    "hi"
+   ],
+   [
+    "needs 10+ yrs B2B SaaS, PLG",
+    "hi"
+   ],
+   [
+    "Remote US, up to $272K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "dba5adb8985d",
+  "last_seen": "2026-12-02",
+  "location": "Remote US",
+  "posted": "2026-11-30T13:10:57-05:00",
+  "role10": 0,
+  "role_pts": -7,
+  "score": 11,
+  "score_why": "unknown sector 10 \u00b7 role match -7 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Sprout Social sells social media management software to 30,000+ brands.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Builds Sprout's self-serve PLG journey: signup, checkout, expansion and retention.",
+   "source": "posting",
+   "why": [
+    "consumer-style growth, no data axis",
+    "needs 10+ yrs B2B SaaS, PLG",
+    "Remote US, up to $272K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Growth",
+  "url": "https://sproutsocial.com/careers/open-positions/8412014?gh_jid=8412014",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.266Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
+  "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Ssreferrals&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Builds Sprout's self-serve PLG journey: signup, checkout, expansion and retention.",
+  "bucket": "Remote (US)",
+  "comp": "$165\u2013272K",
+  "company": "sproutsocial",
+  "company_display": "Sproutsocial",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "consumer-style growth, no data axis",
+    "hi"
+   ],
+   [
+    "needs 10+ yrs B2B SaaS, PLG",
+    "hi"
+   ],
+   [
+    "Remote US, up to $272K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "0f1338189180",
+  "last_seen": "2026-12-02",
+  "location": "Remote US",
+  "posted": "2026-11-30T13:10:53-05:00",
+  "role10": 0,
+  "role_pts": -7,
+  "score": 11,
+  "score_why": "unknown sector 10 \u00b7 role match -7 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Sprout Social sells social media management software to 30,000+ brands.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Builds Sprout's self-serve PLG journey: signup, checkout, expansion and retention.",
+   "source": "posting",
+   "why": [
+    "consumer-style growth, no data axis",
+    "needs 10+ yrs B2B SaaS, PLG",
+    "Remote US, up to $272K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Growth",
+  "url": "https://sproutsocial.com/careers/open-positions/8412013/?gh_jid=8412013",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-01T05:43:31.678Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
+  "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Longitudinal Patient Record",
+  "company": "clover-health",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
+  "posted": "2026-12-02T06:04:05+00:00",
+  "source": "wwr",
+  "company_name": "Clover Health",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "last_seen": "2026-12-02",
+  "company_display": "Clover Health",
+  "about": "",
+  "signals": [],
+  "id": "3d7c5beb067e",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
   "fit_tags": [
    [
     "sector unknown",
@@ -13547,31 +15054,14 @@
     "dim"
    ]
   ],
-  "hidden": false,
-  "id": "27b61cb6c33f",
-  "last_seen": "2026-12-01",
-  "location": "Remote",
-  "posted": "2026-12-01T04:07:01.315957+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager",
-  "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d7c5beb067e&co=Clover%20Health&ti=Staff%20Product%20Manager%2C%20Longitudinal%20Patient%20Record",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d7c5beb067e&co=Clover%20Health&ti=Staff%20Product%20Manager%2C%20Longitudinal%20Patient%20Record",
   "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nelnet&network=%5B%22S%22%5D"
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Clover+Health&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Owns strategy and quality system for SOC security agents (triage, hunting, response).",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "sumo-logic",
@@ -13582,17 +15072,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "needs 10+ yrs security software",
+    "hi"
+   ],
+   [
+    "auditability noted, no domain match",
+    "hi"
+   ],
+   [
+    "Remote, no comp stated",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "f654379ff6d3",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-30T18:32:55+00:00",
   "role10": 0,
@@ -13602,19 +15100,31 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Sumo Logic sells Cloud SIEM and log analytics; this role sits on its AI security agents.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns strategy and quality system for SOC security agents (triage, hunting, response).",
+   "source": "posting",
+   "why": [
+    "needs 10+ yrs security software",
+    "auditability noted, no domain match",
+    "Remote, no comp stated"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Principal Product Manager",
   "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-product-manager",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f654379ff6d3&co=Sumo%20Logic&ti=Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f654379ff6d3&co=Sumo%20Logic&ti=Principal%20Product%20Manager",
-  "company_about": "",
+  "company_about": "Sumo Logic sells Cloud SIEM and log analytics; this role sits on its AI security agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sumo+Logic&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re the payroll engine behind the platforms businesses rely on every day.",
-  "blurb": "On our team, you'll use creative problem-solving, critical thinking, and grit to simplify the complexity of payroll for thousands of employers of every size, across all industries. We ignore conventional role boundaries in favor of the unique strengths and \u2026",
+  "blurb": "Owns Payouts: ACH today, moving toward same-day pay and new payment methods.",
   "bucket": "SF / Bay",
   "comp": "$184,050 \u2013 $224,950",
   "company": "check-technologies",
@@ -13625,17 +15135,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 5/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "payments infra, regulated adjacent",
+    "hi"
+   ],
+   [
+    "well-scoped, not 0-to-1",
+    "hi"
+   ],
+   [
+    "Remote, $184-225K, Senior",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "93a5c9831dc4",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote / New York City, NY / San Francisco, CA",
   "posted": "2026-11-30T16:31:57.291000+00:00",
   "role10": 0,
@@ -13645,14 +15163,26 @@
   "sector": "",
   "signals": [],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Check provides embedded payroll infrastructure through APIs to software platforms.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Payouts: ACH today, moving toward same-day pay and new payment methods.",
+   "source": "posting",
+   "why": [
+    "payments infra, regulated adjacent",
+    "well-scoped, not 0-to-1",
+    "Remote, $184-225K, Senior"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://jobs.ashbyhq.com/check-technologies/f97a7dd6-21f3-480c-a06d-f443fffdda16",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=93a5c9831dc4&co=Check-Technologies&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93a5c9831dc4&co=Check-Technologies&ti=Senior%20Product%20Manager",
-  "company_about": "Embed payroll into your platform with Check. Everything you need to build native payroll products for customers of any size, structure, and industry.",
+  "company_about": "Check provides embedded payroll infrastructure through APIs to software platforms.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Check-Technologies&network=%5B%22S%22%5D"
  },
  {
@@ -13686,7 +15216,7 @@
   ],
   "hidden": false,
   "id": "348364534ce5",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-29T18:32:49+00:00",
   "role10": 0,
@@ -13749,7 +15279,7 @@
   ],
   "hidden": false,
   "id": "d8ee38f1f1f2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-29T06:01:15+00:00",
   "role10": 0,
@@ -13812,7 +15342,7 @@
   ],
   "hidden": false,
   "id": "3dcb9539c721",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (US Only)",
   "posted": "2026-11-28T02:40:39+00:00",
   "role10": 0,
@@ -13875,7 +15405,7 @@
   ],
   "hidden": false,
   "id": "e388e0a92d99",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-27T06:03:16+00:00",
   "role10": 0,
@@ -13938,7 +15468,7 @@
   ],
   "hidden": false,
   "id": "a979d5b0a12b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-27T06:01:41+00:00",
   "role10": 0,
@@ -14001,7 +15531,7 @@
   ],
   "hidden": false,
   "id": "4b6f111e9ed6",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States / Remote",
   "posted": "2026-11-26T00:00:00+00:00",
   "role10": 0,
@@ -14064,7 +15594,7 @@
   ],
   "hidden": false,
   "id": "1a01629ec0b2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "North Carolina, United States / Remote",
   "posted": "2026-11-24T00:00:00+00:00",
   "role10": 0,
@@ -14127,7 +15657,7 @@
   ],
   "hidden": false,
   "id": "07f2e4b52c47",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-23T18:32:28+00:00",
   "role10": 0,
@@ -14190,7 +15720,7 @@
   ],
   "hidden": false,
   "id": "e93232363baf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-23T18:32:25+00:00",
   "role10": 0,
@@ -14438,7 +15968,7 @@
   ],
   "hidden": false,
   "id": "bba4f0f4b26b",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-19T18:30:55+00:00",
   "role10": 0,
@@ -14500,7 +16030,7 @@
   ],
   "hidden": false,
   "id": "ca4e9255bfc2",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-19T18:30:55+00:00",
   "role10": 0,
@@ -14563,7 +16093,7 @@
   ],
   "hidden": false,
   "id": "1d0f931dcab9",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Denver, Colorado, United States / Remote",
   "posted": "2026-11-19T00:00:00+00:00",
   "role10": 0,
@@ -14626,7 +16156,7 @@
   ],
   "hidden": false,
   "id": "280c2147a9b7",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "New York City, NY / Remote",
   "posted": "2026-11-18T20:07:08.552000+00:00",
   "role10": 0,
@@ -14689,7 +16219,7 @@
   ],
   "hidden": false,
   "id": "44c6a561d91f",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "United States / Remote",
   "posted": "2026-11-16T00:00:00+00:00",
   "role10": 0,
@@ -14752,7 +16282,7 @@
   ],
   "hidden": false,
   "id": "d36bd8036ff3",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Dallas, Texas, United States / Remote",
   "posted": "2026-11-10T00:00:00+00:00",
   "role10": 0,
@@ -14815,7 +16345,7 @@
   ],
   "hidden": false,
   "id": "55aa860da980",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Movable Ink - New York (Remote) ",
   "posted": "2026-11-04T09:28:19-05:00",
   "role10": 0,
@@ -14974,134 +16504,8 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lendingclub&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Editor product management; scope unknown from the title and tags alone.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "descript",
-  "company_display": "Descript",
-  "company_line": null,
-  "company_name": "Descript",
-  "emailed": true,
-  "first_seen": "2026-11-02T22:26:39.249340+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer creative tool, no data axis",
-    "hi"
-   ],
-   [
-    "Lead title, remote (global)",
-    "hi"
-   ],
-   [
-    "Details unavailable, low confidence",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e2d1ec9a2301",
-  "last_seen": "2026-11-18",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-02T07:31:04+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-02T22:46:01Z",
-   "company": "Descript, an audio and video editing product; posting text was unavailable (unclear).",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Editor product management; scope unknown from the title and tags alone.",
-   "source": "fallback",
-   "why": [
-    "Consumer creative tool, no data axis",
-    "Lead title, remote (global)",
-    "Details unavailable, low confidence"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Editor Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/descript-lead-editor-product-manager",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e2d1ec9a2301&co=Descript&ti=Lead%20Editor%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e2d1ec9a2301&co=Descript&ti=Lead%20Editor%20Product%20Manager",
-  "company_about": "Descript, an audio and video editing product; posting text was unavailable (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Descript&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Principal PM for an Identity area; scope not stated in available text.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "zoominfo-technologies-llc",
-  "company_display": "ZoomInfo Technologies LLC",
-  "company_line": null,
-  "company_name": "ZoomInfo Technologies LLC",
-  "emailed": true,
-  "first_seen": "2026-11-01T18:29:43.181034+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Principal level, remote",
-    "hi"
-   ],
-   [
-    "Role says anywhere in the world",
-    "hi"
-   ],
-   [
-    "Sales-data domain, details missing",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "33d495bc1022",
-  "last_seen": "2026-11-18",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-01T07:31:04+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-01T22:46:14Z",
-   "company": "ZoomInfo, a go-to-market data company (unclear); posting text unavailable.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for an Identity area; scope not stated in available text.",
-   "source": "fallback",
-   "why": [
-    "Principal level, remote",
-    "Role says anywhere in the world",
-    "Sales-data domain, details missing"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager - Identity",
-  "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-manager-identity",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=33d495bc1022&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%20-%20Identity",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=33d495bc1022&co=ZoomInfo%20Technologies%20LLC&ti=Principal%20Product%20Manager%20-%20Identity",
-  "company_about": "ZoomInfo, a go-to-market data company (unclear); posting text unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=ZoomInfo+Technologies+LLC&network=%5B%22S%22%5D"
- },
- {
   "about": "Coinbase is a remote-first, but not remote-only company.",
-  "blurb": "Expect to get together quarterly for in-person working sessions We are hiring a remote Staff Product Manager on our CX Product Experience team to build the next generation of social support. You will own our social support products end to end, from strategy \u2026",
+  "blurb": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
   "bucket": "Remote (US)",
   "comp": "$207\u2013244K",
   "company": "coinbase",
@@ -15112,17 +16516,25 @@
   "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "fintech",
-    "mid"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "consumer support ops, no data axis",
+    "hi"
+   ],
+   [
+    "needs 8+ yrs consumer social care",
+    "hi"
+   ],
+   [
+    "Remote USA, $207-244K",
+    "hi"
    ]
   ],
   "hidden": false,
   "id": "9e50f1049cc1",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote - USA",
   "posted": "2026-11-30T17:40:36-05:00",
   "role10": 0,
@@ -15134,14 +16546,26 @@
    "AI/LLM"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
+   "source": "posting",
+   "why": [
+    "consumer support ops, no data axis",
+    "needs 8+ yrs consumer social care",
+    "Remote USA, $207-244K"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager, Social Support ",
   "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
-  "company_about": "Ready to be pushed beyond what you think you\u2019re capable of?",
+  "company_about": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
@@ -15175,7 +16599,7 @@
   ],
   "hidden": false,
   "id": "9598ff90bf17",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "liked": true,
   "location": "Remote (USA Only)",
   "posted": "2026-11-21T17:01:12+00:00",
@@ -15212,163 +16636,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns product strategy and execution for a new B2C gaming rewards mobile app in Ads & Rewards.",
-  "bucket": "Remote (US)",
-  "comp": "$150\u2013190K",
-  "company": "xsolla",
-  "company_display": "Xsolla",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-06T20:02:24.397367+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer gaming app, no data axis",
-    "hi"
-   ],
-   [
-    "Remote US, $150-190K",
-    "hi"
-   ],
-   [
-    "Below target comp; no mission",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "8de447469485",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "Remote USA",
-  "nudged_at": "2026-11-27T22:43:06.064696+00:00",
-  "posted": "2026-11-06T17:56:33.005000+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 8,
-  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "status": "interested",
-  "status_at": "2026-11-06T21:31:48.085Z",
-  "summary": {
-   "at": "2026-11-06T22:46:22Z",
-   "company": "Xsolla is a global commerce company providing payment and monetization tools for video game developers.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product strategy and execution for a new B2C gaming rewards mobile app in Ads & Rewards.",
-   "source": "posting",
-   "why": [
-    "Consumer gaming app, no data axis",
-    "Remote US, $150-190K",
-    "Below target comp; no mission"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager - Xsolla Ads & Rewards",
-  "url": "https://jobs.lever.co/xsolla/3ec4fcff-0a36-4f02-a2fc-47dc5a4e52b9",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8de447469485&co=Xsolla&ti=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8de447469485&co=Xsolla&ti=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards",
-  "company_about": "Xsolla is a global commerce company providing payment and monetization tools for video game developers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Xsolla&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Description Sprout Social is hiring a Staff Product Manager to lead the strategy of our self-serve customer journey as part of the Growth product team. This is a build-from-zero role: product-led growth is a new priority at Sprout, and you will define how \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$165\u2013272K",
-  "company": "ssreferrals",
-  "company_display": "Ssreferrals",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "dba5adb8985d",
-  "last_seen": "2026-12-01",
-  "location": "Remote US",
-  "posted": "2026-11-30T13:10:57-05:00",
-  "role10": 0,
-  "role_pts": -7,
-  "score": 3,
-  "score_why": "unknown sector 10 \u00b7 role match -7",
-  "sector": "",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Growth",
-  "url": "https://sproutsocial.com/careers/open-positions/8412014?gh_jid=8412014",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dba5adb8985d&co=Ssreferrals&ti=Staff%20Product%20Manager%2C%20Growth",
-  "company_about": "Important Notice: Please do not share this link or any job listings with individuals outside of our organization.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Ssreferrals&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Description Sprout Social is hiring a Staff Product Manager to lead the strategy of our self-serve customer journey as part of the Growth product team. This is a build-from-zero role: product-led growth is a new priority at Sprout, and you will define how \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$165\u2013272K",
-  "company": "sproutsocial",
-  "company_display": "Sproutsocial",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "0f1338189180",
-  "last_seen": "2026-12-01",
-  "location": "Remote US",
-  "posted": "2026-11-30T13:10:53-05:00",
-  "role10": 0,
-  "role_pts": -7,
-  "score": 3,
-  "score_why": "unknown sector 10 \u00b7 role match -7",
-  "sector": "",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Growth",
-  "url": "https://sproutsocial.com/careers/open-positions/8412013/?gh_jid=8412013",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Owns the B2B2C growth funnel and client eligibility integrations that bring members into Maven.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -15398,7 +16665,7 @@
   ],
   "hidden": false,
   "id": "e3ecf22f350d",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-29T18:33:08+00:00",
   "role10": 0,
@@ -15461,7 +16728,7 @@
   ],
   "hidden": false,
   "id": "5935cd393db5",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-28T18:31:12+00:00",
   "role10": 0,
@@ -15524,7 +16791,7 @@
   ],
   "hidden": false,
   "id": "5f322777d6b9",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-27T06:03:25+00:00",
   "role10": 0,
@@ -15587,7 +16854,7 @@
   ],
   "hidden": false,
   "id": "1c515172624e",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "location": "Remote",
   "posted": "2026-11-09T16:28:55.392000+00:00",
   "role10": 0,
