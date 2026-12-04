@@ -3863,6 +3863,74 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
  },
  {
+  "about": "Coinbase is a remote-first, but not remote-only company.",
+  "blurb": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
+  "bucket": "Remote (US)",
+  "comp": "$180\u2013212K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-25T22:41:18.700319+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Internal ops platform, auditable billing",
+    "hi"
+   ],
+   [
+    "$180-212K, Remote US",
+    "hi"
+   ],
+   [
+    "Crypto employer, workforce scope",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f05e6dfda55d",
+  "last_seen": "2026-12-03",
+  "location": "Remote - USA",
+  "posted": "2026-11-24T19:03:24-05:00",
+  "role10": 5,
+  "role_pts": 25,
+  "score": 49,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 25 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "data platform",
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-25T23:47:04Z",
+   "company": "Coinbase is a public crypto exchange; Shared Platforms builds internal CX and financial-crimes ops tools.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
+   "source": "posting",
+   "why": [
+    "Internal ops platform, auditable billing",
+    "$180-212K, Remote US",
+    "Crypto employer, workforce scope"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Workforce Management ",
+  "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f05e6dfda55d&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f05e6dfda55d&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20",
+  "company_about": "Coinbase is a public crypto exchange; Shared Platforms builds internal CX and financial-crimes ops tools.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are always looking for people who will bring something new to the table!",
   "blurb": "Scouts and validates Horizon 3 product bets on emerging tech like AI and quantum, prototype to business case.",
   "bucket": "Remote (US)",
@@ -4605,6 +4673,76 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nvidia&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Owns product strategy for financial-crime and compliance products sold to banks and fintechs.",
+  "bucket": "Remote (US)",
+  "comp": "$200\u2013250K",
+  "company": "trm-labs",
+  "company_display": "Trm-Labs",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-25T22:41:18.700319+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Compliance product, regulated buyers",
+    "hi"
+   ],
+   [
+    "$200-250K, Remote US",
+    "hi"
+   ],
+   [
+    "Crypto risk domain, not energy",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "de4b43519d8a",
+  "last_seen": "2026-12-03",
+  "liked": true,
+  "location": "United States / Remote",
+  "posted": "2026-11-25T17:14:52.222000+00:00",
+  "role10": 3,
+  "role_pts": 15,
+  "score": 47,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +16",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "status": "interested",
+  "status_at": "2026-11-25T23:44:52.946Z",
+  "summary": {
+   "at": "2026-11-25T23:47:04Z",
+   "company": "TRM Labs sells blockchain and financial-crime intelligence to government and financial institutions.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product strategy for financial-crime and compliance products sold to banks and fintechs.",
+   "source": "posting",
+   "why": [
+    "Compliance product, regulated buyers",
+    "$200-250K, Remote US",
+    "Crypto risk domain, not energy"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Lead Product Manager, Financial Institutions",
+  "url": "https://jobs.ashbyhq.com/trm-labs/bb550764-270b-40c6-9979-2df01e7e71b3",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=de4b43519d8a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=de4b43519d8a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
+  "company_about": "TRM Labs sells blockchain and financial-crime intelligence to government and financial institutions.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Wheel solutions include configurable virtual care programs, an intuitive consumer interface, and access to a nationwide network of board-certified clinicians.",
   "blurb": "Owns prior authorization, pharmacy routing and patient payments, with AI automation of manual workflows.",
   "bucket": "Remote (US)",
@@ -4669,6 +4807,76 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c91620faa7c6&co=Wheel&ti=Senior%20Product%20Manager",
   "company_about": "Wheel provides a virtual care platform that enterprise partners use to run telehealth programs.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Wheel&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Our mission is to democratize finance for all.",
+  "blurb": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
+  "bucket": "Seattle",
+  "comp": "$150\u2013225K",
+  "company": "robinhood",
+  "company_display": "Robinhood",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-24T23:13:27.614011+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Bellevue ok, 3 days in office",
+    "hi"
+   ],
+   [
+    "platform + LLM eval, regulated",
+    "hi"
+   ],
+   [
+    "needs dev-platform PM history",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "b43a01591d69",
+  "last_seen": "2026-12-03",
+  "liked": true,
+  "location": "Bellevue, WA; Menlo Park, CA",
+  "posted": "2026-11-17T23:23:39-05:00",
+  "role10": 5,
+  "role_pts": 23,
+  "score": 47,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 23 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "ai",
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-11-25T00:18:35.613Z",
+  "summary": {
+   "at": "2026-11-24T23:47:04Z",
+   "company": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
+   "source": "posting",
+   "why": [
+    "Bellevue ok, 3 days in office",
+    "platform + LLM eval, regulated",
+    "needs dev-platform PM history"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, AI",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
+  "company_about": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Robinhood&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -5000,146 +5208,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
   "company_about": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns product strategy for financial-crime and compliance products sold to banks and fintechs.",
-  "bucket": "Remote (US)",
-  "comp": "$200\u2013250K",
-  "company": "trm-labs",
-  "company_display": "Trm-Labs",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-25T22:41:18.700319+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Compliance product, regulated buyers",
-    "hi"
-   ],
-   [
-    "$200-250K, Remote US",
-    "hi"
-   ],
-   [
-    "Crypto risk domain, not energy",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "de4b43519d8a",
-  "last_seen": "2026-12-03",
-  "liked": true,
-  "location": "United States / Remote",
-  "posted": "2026-11-25T17:14:52.222000+00:00",
-  "role10": 3,
-  "role_pts": 15,
-  "score": 45,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +16",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-25T23:44:52.946Z",
-  "summary": {
-   "at": "2026-11-25T23:47:04Z",
-   "company": "TRM Labs sells blockchain and financial-crime intelligence to government and financial institutions.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product strategy for financial-crime and compliance products sold to banks and fintechs.",
-   "source": "posting",
-   "why": [
-    "Compliance product, regulated buyers",
-    "$200-250K, Remote US",
-    "Crypto risk domain, not energy"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead Product Manager, Financial Institutions",
-  "url": "https://jobs.ashbyhq.com/trm-labs/bb550764-270b-40c6-9979-2df01e7e71b3",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=de4b43519d8a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=de4b43519d8a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Financial%20Institutions",
-  "company_about": "TRM Labs sells blockchain and financial-crime intelligence to government and financial institutions.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
- },
- {
-  "about": "Our mission is to democratize finance for all.",
-  "blurb": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
-  "bucket": "Seattle",
-  "comp": "$150\u2013225K",
-  "company": "robinhood",
-  "company_display": "Robinhood",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Bellevue ok, 3 days in office",
-    "hi"
-   ],
-   [
-    "platform + LLM eval, regulated",
-    "hi"
-   ],
-   [
-    "needs dev-platform PM history",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b43a01591d69",
-  "last_seen": "2026-12-03",
-  "liked": true,
-  "location": "Bellevue, WA; Menlo Park, CA",
-  "posted": "2026-11-17T23:23:39-05:00",
-  "role10": 5,
-  "role_pts": 23,
-  "score": 45,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 23 \u00b7 your \ud83d\udc4d +8",
-  "sector": "fintech",
-  "signals": [
-   "ai",
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-25T00:18:35.613Z",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
-   "source": "posting",
-   "why": [
-    "Bellevue ok, 3 days in office",
-    "platform + LLM eval, regulated",
-    "needs dev-platform PM history"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, AI",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
-  "company_about": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Robinhood&network=%5B%22S%22%5D"
  },
  {
   "about": "At Adyen, everything we do is engineered for ambition.",
@@ -6206,74 +6274,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clarium&network=%5B%22S%22%5D"
  },
  {
-  "about": "Coinbase is a remote-first, but not remote-only company.",
-  "blurb": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
-  "bucket": "Remote (US)",
-  "comp": "$180\u2013212K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-25T22:41:18.700319+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Internal ops platform, auditable billing",
-    "hi"
-   ],
-   [
-    "$180-212K, Remote US",
-    "hi"
-   ],
-   [
-    "Crypto employer, workforce scope",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f05e6dfda55d",
-  "last_seen": "2026-12-03",
-  "location": "Remote - USA",
-  "posted": "2026-11-24T19:03:24-05:00",
-  "role10": 5,
-  "role_pts": 25,
-  "score": 39,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 25",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "data platform",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-25T23:47:04Z",
-   "company": "Coinbase is a public crypto exchange; Shared Platforms builds internal CX and financial-crimes ops tools.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
-   "source": "posting",
-   "why": [
-    "Internal ops platform, auditable billing",
-    "$180-212K, Remote US",
-    "Crypto employer, workforce scope"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Workforce Management ",
-  "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f05e6dfda55d&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f05e6dfda55d&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20",
-  "company_about": "Coinbase is a public crypto exchange; Shared Platforms builds internal CX and financial-crimes ops tools.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns roadmap for finance systems (Zip, Coupa, NetSuite, Workiva) across procure-to-pay and record-to-report.",
   "bucket": "Remote (US)",
@@ -6538,6 +6538,140 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Abnormal+Security&network=%5B%22S%22%5D"
  },
  {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
+  "bucket": "Seattle",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-24T23:13:27.614011+00:00",
+  "fit_tags": [
+   [
+    "fit 8/10",
+    "amber"
+   ],
+   [
+    "substantiation/audit = his core",
+    "hi"
+   ],
+   [
+    "Seattle, $184-230K",
+    "hi"
+   ],
+   [
+    "AI removes manual review: SubHub",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "9f8b0ee52691",
+  "last_seen": "2026-12-03",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-11-23T23:09:59-05:00",
+  "role10": 4,
+  "role_pts": 22,
+  "score": 38,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 22",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-24T23:47:04Z",
+   "company": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
+   "fit": 8,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
+   "source": "posting",
+   "why": [
+    "substantiation/audit = his core",
+    "Seattle, $184-230K",
+    "AI removes manual review: SubHub"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Expenses",
+  "url": "https://www.brex.com/careers/8959594002?gh_jid=8959594002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9f8b0ee52691&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9f8b0ee52691&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
+  "company_about": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
+  "bucket": "SF / Bay",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-24T23:13:27.614011+00:00",
+  "fit_tags": [
+   [
+    "fit 8/10",
+    "amber"
+   ],
+   [
+    "substantiation/audit = his core",
+    "hi"
+   ],
+   [
+    "SF, 3 office days; $184-230K",
+    "hi"
+   ],
+   [
+    "AI removes manual review: SubHub",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7f44cddde90d",
+  "last_seen": "2026-12-03",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-11-23T23:09:56-05:00",
+  "role10": 4,
+  "role_pts": 22,
+  "score": 38,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 22",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-24T23:47:04Z",
+   "company": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
+   "fit": 8,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
+   "source": "posting",
+   "why": [
+    "substantiation/audit = his core",
+    "SF, 3 office days; $184-230K",
+    "AI removes manual review: SubHub"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Expenses",
+  "url": "https://www.brex.com/careers/8959593002?gh_jid=8959593002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7f44cddde90d&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7f44cddde90d&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
+  "company_about": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Principal PM role; scope not visible (unclear).",
   "bucket": "Seattle",
@@ -6733,6 +6867,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
+  "blurb": "Owns buy/sell/convert UI flows for retail trading, driving conversion and revenue.",
+  "bucket": "Remote (US)",
+  "comp": "$218\u2013256K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-11T02:08:12.391218+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
+    "hi"
+   ],
+   [
+    "Needs 2+ yrs trading/fintech",
+    "hi"
+   ],
+   [
+    "Remote US, Senior match",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6c75f2cb8d94",
+  "last_seen": "2026-12-03",
+  "location": "Remote - USA",
+  "posted": "2026-11-10T15:38:00-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 37,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-11T14:47:21Z",
+   "company": "Coinbase is a crypto exchange; this role sits on the consumer Simple Trading team.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns buy/sell/convert UI flows for retail trading, driving conversion and revenue.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Needs 2+ yrs trading/fintech",
+    "Remote US, Senior match"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Simple Trading",
+  "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6c75f2cb8d94&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Simple%20Trading",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6c75f2cb8d94&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Simple%20Trading",
+  "company_about": "Coinbase is a crypto exchange; this role sits on the consumer Simple Trading team.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents \u2026",
   "blurb": "Owns the Application Observability product: traces, profiles, and AI-first investigation workflows.",
   "bucket": "Remote (US)",
@@ -6798,6 +6998,138 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grafana+Labs&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
+  "blurb": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
+  "bucket": "Remote (US)",
+  "comp": "$207\u2013244K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-07T02:15:59.660059+00:00",
+  "fit_tags": [
+   [
+    "fit 8/10",
+    "amber"
+   ],
+   [
+    "Regulated compliance data platform",
+    "hi"
+   ],
+   [
+    "Platform/API PM, Remote US",
+    "hi"
+   ],
+   [
+    "$207-244K; needs fintech compliance exp",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "16ccb5c99921",
+  "last_seen": "2026-12-03",
+  "location": "Remote - USA",
+  "posted": "2026-11-06T17:01:40-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 37,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-07T13:46:52Z",
+   "company": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
+   "fit": 8,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
+   "source": "posting",
+   "why": [
+    "Regulated compliance data platform",
+    "Platform/API PM, Remote US",
+    "$207-244K; needs fintech compliance exp"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager",
+  "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
+  "company_about": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
+  "blurb": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
+  "bucket": "Remote (US)",
+  "comp": "$207\u2013244K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-05T02:42:01.890089+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Payments funnel, no data-platform axis",
+    "hi"
+   ],
+   [
+    "Remote US, $207-244K",
+    "hi"
+   ],
+   [
+    "Regulated finance, partial fit",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e2db66c68b4c",
+  "last_seen": "2026-12-03",
+  "location": "Remote - USA",
+  "posted": "2026-11-04T15:57:28-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 37,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-05T13:48:03Z",
+   "company": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
+   "source": "posting",
+   "why": [
+    "Payments funnel, no data-platform axis",
+    "Remote US, $207-244K",
+    "Regulated finance, partial fit"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Payments",
+  "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
+  "company_about": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns strategy and market performance of AI revenue-cycle products like coding and documentation.",
   "bucket": "SF / Bay",
@@ -6861,140 +7193,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=51729fec5218&co=Akasa&ti=Staff%20Product%20Manager",
   "company_about": "AKASA: AI-native healthcare revenue-cycle products; $250M+ raised, customers include Mayo and Cleveland Clinic.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Akasa&network=%5B%22S%22%5D"
- },
- {
-  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
-  "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
-  "bucket": "Seattle",
-  "comp": "$184\u2013230K",
-  "company": "brex",
-  "company_display": "Brex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "substantiation/audit = his core",
-    "hi"
-   ],
-   [
-    "Seattle, $184-230K",
-    "hi"
-   ],
-   [
-    "AI removes manual review: SubHub",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9f8b0ee52691",
-  "last_seen": "2026-12-03",
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-11-23T23:09:59-05:00",
-  "role10": 4,
-  "role_pts": 22,
-  "score": 36,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 22",
-  "sector": "fintech",
-  "signals": [
-   "energy",
-   "compliance",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
-   "source": "posting",
-   "why": [
-    "substantiation/audit = his core",
-    "Seattle, $184-230K",
-    "AI removes manual review: SubHub"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Expenses",
-  "url": "https://www.brex.com/careers/8959594002?gh_jid=8959594002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9f8b0ee52691&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9f8b0ee52691&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
-  "company_about": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
- },
- {
-  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
-  "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
-  "bucket": "SF / Bay",
-  "comp": "$184\u2013230K",
-  "company": "brex",
-  "company_display": "Brex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "substantiation/audit = his core",
-    "hi"
-   ],
-   [
-    "SF, 3 office days; $184-230K",
-    "hi"
-   ],
-   [
-    "AI removes manual review: SubHub",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7f44cddde90d",
-  "last_seen": "2026-12-03",
-  "location": "San Francisco, California, United States",
-  "posted": "2026-11-23T23:09:56-05:00",
-  "role10": 4,
-  "role_pts": 22,
-  "score": 36,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 22",
-  "sector": "fintech",
-  "signals": [
-   "energy",
-   "compliance",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
-   "source": "posting",
-   "why": [
-    "substantiation/audit = his core",
-    "SF, 3 office days; $184-230K",
-    "AI removes manual review: SubHub"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Expenses",
-  "url": "https://www.brex.com/careers/8959593002?gh_jid=8959593002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7f44cddde90d&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7f44cddde90d&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
-  "company_about": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -7262,6 +7460,138 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6b3269e82fa2&co=Capgroup&ti=Principal%20Product%20Manager%2C%20AI%20Strategy%20and%20Product%20Development%20for%20Investment%20Research",
   "company_about": "Capital Group, a large investment management firm (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Capgroup&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+  "bucket": "Seattle",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-19T19:57:12.768704+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Travel booking, no data axis",
+    "hi"
+   ],
+   [
+    "Seattle hybrid, 3 days in office",
+    "hi"
+   ],
+   [
+    "$184-230K, seniority ok",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "57888895bd97",
+  "last_seen": "2026-12-03",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-12-01T20:34:10-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 35,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+   "source": "posting",
+   "why": [
+    "Travel booking, no data axis",
+    "Seattle hybrid, 3 days in office",
+    "$184-230K, seniority ok"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Travel",
+  "url": "https://www.brex.com/careers/8967971002?gh_jid=8967971002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+  "bucket": "SF / Bay",
+  "comp": "$184\u2013230K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-19T19:57:12.768704+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Travel booking, no data axis",
+    "hi"
+   ],
+   [
+    "SF/Seattle hybrid, 3 days in office",
+    "hi"
+   ],
+   [
+    "$184-230K, seniority ok",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "00aff3b65e9f",
+  "last_seen": "2026-12-03",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-01T20:34:07-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 35,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "sector": "fintech",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
+   "source": "posting",
+   "why": [
+    "Travel booking, no data axis",
+    "SF/Seattle hybrid, 3 days in office",
+    "$184-230K, seniority ok"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Travel",
+  "url": "https://www.brex.com/careers/8967970002?gh_jid=8967970002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
+  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9164,138 +9494,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
  },
  {
-  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
-  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
-  "bucket": "Seattle",
-  "comp": "$184\u2013230K",
-  "company": "brex",
-  "company_display": "Brex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-19T19:57:12.768704+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Travel booking, no data axis",
-    "hi"
-   ],
-   [
-    "Seattle hybrid, 3 days in office",
-    "hi"
-   ],
-   [
-    "$184-230K, seniority ok",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "57888895bd97",
-  "last_seen": "2026-12-03",
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-12-01T20:34:10-05:00",
-  "role10": 4,
-  "role_pts": 19,
-  "score": 33,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 19",
-  "sector": "fintech",
-  "signals": [
-   "energy",
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
-   "source": "posting",
-   "why": [
-    "Travel booking, no data axis",
-    "Seattle hybrid, 3 days in office",
-    "$184-230K, seniority ok"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Travel",
-  "url": "https://www.brex.com/careers/8967971002?gh_jid=8967971002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=57888895bd97&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
-  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
- },
- {
-  "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
-  "blurb": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
-  "bucket": "SF / Bay",
-  "comp": "$184\u2013230K",
-  "company": "brex",
-  "company_display": "Brex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-19T19:57:12.768704+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Travel booking, no data axis",
-    "hi"
-   ],
-   [
-    "SF/Seattle hybrid, 3 days in office",
-    "hi"
-   ],
-   [
-    "$184-230K, seniority ok",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "00aff3b65e9f",
-  "last_seen": "2026-12-03",
-  "location": "San Francisco, California, United States",
-  "posted": "2026-12-01T20:34:07-05:00",
-  "role10": 4,
-  "role_pts": 19,
-  "score": 33,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 19",
-  "sector": "fintech",
-  "signals": [
-   "energy",
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Brex Travel: booking, servicing, payments and reconciliation tied to Card and Expenses.",
-   "source": "posting",
-   "why": [
-    "Travel booking, no data axis",
-    "SF/Seattle hybrid, 3 days in office",
-    "$184-230K, seniority ok"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Travel",
-  "url": "https://www.brex.com/careers/8967970002?gh_jid=8967970002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00aff3b65e9f&co=Brex&ti=Senior%20Product%20Manager%2C%20Travel",
-  "company_about": "Brex sells corporate cards, banking and spend management to businesses in 200+ markets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
- },
- {
   "about": "At Taskrabbit, we want to transform lives one task at a time.",
   "blurb": "Owns the global commerce platform: client payments, Tasker payouts, processing cost, compliance.",
   "bucket": "SF / Bay",
@@ -9881,6 +10079,141 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Apartmentiq&network=%5B%22S%22%5D"
  },
  {
+  "about": "We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products.",
+  "blurb": "Owns Agent Trust, a Know Your Agent product that verifies AI agents acting on financial accounts.",
+  "bucket": "SF / Bay",
+  "comp": "$207.6K \u2013 $339.6K",
+  "company": "plaid",
+  "company_display": "Plaid",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-04T20:30:45.142779+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Needs fraud/identity/OAuth depth",
+    "hi"
+   ],
+   [
+    "Compliance-adjacent, Staff level",
+    "hi"
+   ],
+   [
+    "Remote/SF; $208-340K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f1e8653eefca",
+  "last_seen": "2026-12-03",
+  "location": "New York City Office / San Francisco HQ / Remote",
+  "posted": "2026-11-05T01:39:55.009000+00:00",
+  "role10": 3,
+  "role_pts": 15,
+  "score": 31,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 15",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-04T22:45:58Z",
+   "company": "Plaid, a fintech data network linking accounts across ~12,000 financial institutions, founded 2013.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Agent Trust, a Know Your Agent product that verifies AI agents acting on financial accounts.",
+   "source": "posting",
+   "why": [
+    "Needs fraud/identity/OAuth depth",
+    "Compliance-adjacent, Staff level",
+    "Remote/SF; $208-340K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager - Agent Trust",
+  "url": "https://jobs.ashbyhq.com/plaid/b5060d3e-7714-4f71-8141-b3956ef3af57",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f1e8653eefca&co=Plaid&ti=Staff%20Product%20Manager%20-%20Agent%20Trust",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f1e8653eefca&co=Plaid&ti=Staff%20Product%20Manager%20-%20Agent%20Trust",
+  "company_about": "Plaid, a fintech data network linking accounts across ~12,000 financial institutions, founded 2013.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaid&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
+  "bucket": "Remote (US)",
+  "comp": "$123\u2013187K",
+  "company": "dropbox",
+  "company_display": "Dropbox",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-03T16:01:40.930066+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "marketing web PM",
+    "hi"
+   ],
+   [
+    "no data/compliance axis",
+    "hi"
+   ],
+   [
+    "comp $123-187K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "a0dbf76b8359",
+  "last_seen": "2026-12-03",
+  "location": "Remote - US: Select locations",
+  "posted": "2026-12-02T12:10:55-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 30,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-03T23:46:43Z",
+   "company": "Public file storage and collaboration company; role sits in Marketing.",
+   "context": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
+   "source": "posting",
+   "why": [
+    "marketing web PM",
+    "no data/compliance axis",
+    "comp $123-187K below target"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Web Experience",
+  "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-04T00:47:21.854Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
+  "company_about": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Senior PM for AI platform and ecosystem; details not retrieved.",
   "bucket": "Remote (US)",
@@ -10402,73 +10735,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Flexport&network=%5B%22S%22%5D"
  },
  {
-  "about": "We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products.",
-  "blurb": "Owns Agent Trust, a Know Your Agent product that verifies AI agents acting on financial accounts.",
-  "bucket": "SF / Bay",
-  "comp": "$207.6K \u2013 $339.6K",
-  "company": "plaid",
-  "company_display": "Plaid",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T20:30:45.142779+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Needs fraud/identity/OAuth depth",
-    "hi"
-   ],
-   [
-    "Compliance-adjacent, Staff level",
-    "hi"
-   ],
-   [
-    "Remote/SF; $208-340K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f1e8653eefca",
-  "last_seen": "2026-12-03",
-  "location": "New York City Office / San Francisco HQ / Remote",
-  "posted": "2026-11-05T01:39:55.009000+00:00",
-  "role10": 3,
-  "role_pts": 15,
-  "score": 29,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 15",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-04T22:45:58Z",
-   "company": "Plaid, a fintech data network linking accounts across ~12,000 financial institutions, founded 2013.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Agent Trust, a Know Your Agent product that verifies AI agents acting on financial accounts.",
-   "source": "posting",
-   "why": [
-    "Needs fraud/identity/OAuth depth",
-    "Compliance-adjacent, Staff level",
-    "Remote/SF; $208-340K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager - Agent Trust",
-  "url": "https://jobs.ashbyhq.com/plaid/b5060d3e-7714-4f71-8141-b3956ef3af57",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f1e8653eefca&co=Plaid&ti=Staff%20Product%20Manager%20-%20Agent%20Trust",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f1e8653eefca&co=Plaid&ti=Staff%20Product%20Manager%20-%20Agent%20Trust",
-  "company_about": "Plaid, a fintech data network linking accounts across ~12,000 financial institutions, founded 2013.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaid&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns account creation, SSO/RBAC, CLI, public APIs and MCP server, and key-management security foundations.",
   "bucket": "Remote (US)",
@@ -10936,202 +11202,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clio&network=%5B%22S%22%5D"
  },
  {
-  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
-  "blurb": "Owns buy/sell/convert UI flows for retail trading, driving conversion and revenue.",
+  "about": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees \u2026",
+  "blurb": "Principal PM for Toast Catering & Events product adoption and depth.",
   "bucket": "Remote (US)",
-  "comp": "$218\u2013256K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
+  "comp": "$149\u2013304K",
+  "company": "toast",
+  "company_display": "Toast",
   "company_line": null,
   "company_name": "",
   "emailed": true,
-  "first_seen": "2026-11-11T02:08:12.391218+00:00",
+  "first_seen": "2026-11-16T22:59:16.390926+00:00",
   "fit_tags": [
    [
-    "fit 2/10",
+    "fit 3/10",
     "amber"
    ],
    [
-    "Consumer growth, no data axis",
+    "Restaurant SaaS, no data axis",
     "hi"
    ],
    [
-    "Needs 2+ yrs trading/fintech",
+    "Remote US, $149-304K",
     "hi"
    ],
    [
-    "Remote US, Senior match",
+    "Feature product, not platform",
     "hi"
    ]
   ],
   "hidden": false,
-  "id": "6c75f2cb8d94",
+  "id": "1c8677b6a46d",
   "last_seen": "2026-12-03",
-  "location": "Remote - USA",
-  "posted": "2026-11-10T15:38:00-05:00",
-  "role10": 3,
-  "role_pts": 13,
+  "liked": true,
+  "location": "Remote, US",
+  "posted": "2026-11-13T17:27:28-05:00",
+  "role10": 1,
+  "role_pts": 3,
   "score": 27,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 13",
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +8",
   "sector": "fintech",
   "signals": [
-   "compliance",
-   "AI/LLM"
+   "B2B"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-11-17T00:03:54.284Z",
   "summary": {
-   "at": "2026-11-11T14:47:21Z",
-   "company": "Coinbase is a crypto exchange; this role sits on the consumer Simple Trading team.",
-   "fit": 2,
+   "at": "2026-11-16T23:47:27Z",
+   "company": "Toast: restaurant technology platform; this team builds catering and event ordering.",
+   "fit": 3,
    "model": "claude-sonnet-5-5",
-   "role": "Owns buy/sell/convert UI flows for retail trading, driving conversion and revenue.",
+   "role": "Principal PM for Toast Catering & Events product adoption and depth.",
    "source": "posting",
    "why": [
-    "Consumer growth, no data axis",
-    "Needs 2+ yrs trading/fintech",
-    "Remote US, Senior match"
+    "Restaurant SaaS, no data axis",
+    "Remote US, $149-304K",
+    "Feature product, not platform"
    ]
   },
   "target": null,
   "tier": "other",
-  "title": "Senior Product Manager, Simple Trading",
-  "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6c75f2cb8d94&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Simple%20Trading",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6c75f2cb8d94&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Simple%20Trading",
-  "company_about": "Coinbase is a crypto exchange; this role sits on the consumer Simple Trading team.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
-  "blurb": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-07T02:15:59.660059+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Regulated compliance data platform",
-    "hi"
-   ],
-   [
-    "Platform/API PM, Remote US",
-    "hi"
-   ],
-   [
-    "$207-244K; needs fintech compliance exp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "16ccb5c99921",
-  "last_seen": "2026-12-03",
-  "location": "Remote - USA",
-  "posted": "2026-11-06T17:01:40-05:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 27,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 13",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-07T13:46:52Z",
-   "company": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
-   "source": "posting",
-   "why": [
-    "Regulated compliance data platform",
-    "Platform/API PM, Remote US",
-    "$207-244K; needs fintech compliance exp"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager",
-  "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
-  "company_about": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
-  "blurb": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T02:42:01.890089+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Payments funnel, no data-platform axis",
-    "hi"
-   ],
-   [
-    "Remote US, $207-244K",
-    "hi"
-   ],
-   [
-    "Regulated finance, partial fit",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e2db66c68b4c",
-  "last_seen": "2026-12-03",
-  "location": "Remote - USA",
-  "posted": "2026-11-04T15:57:28-05:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 27,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 13",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-05T13:48:03Z",
-   "company": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
-   "source": "posting",
-   "why": [
-    "Payments funnel, no data-platform axis",
-    "Remote US, $207-244K",
-    "Regulated finance, partial fit"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Payments",
-  "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
-  "company_about": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+  "title": "Principal Product Manager - Catering & Events",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8383535",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
+  "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -12045,74 +12181,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
  },
  {
-  "about": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees \u2026",
-  "blurb": "Principal PM for Toast Catering & Events product adoption and depth.",
-  "bucket": "Remote (US)",
-  "comp": "$149\u2013304K",
-  "company": "toast",
-  "company_display": "Toast",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-16T22:59:16.390926+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Restaurant SaaS, no data axis",
-    "hi"
-   ],
-   [
-    "Remote US, $149-304K",
-    "hi"
-   ],
-   [
-    "Feature product, not platform",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "1c8677b6a46d",
-  "last_seen": "2026-12-03",
-  "liked": true,
-  "location": "Remote, US",
-  "posted": "2026-11-13T17:27:28-05:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 25,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +8",
-  "sector": "fintech",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-17T00:03:54.284Z",
-  "summary": {
-   "at": "2026-11-16T23:47:27Z",
-   "company": "Toast: restaurant technology platform; this team builds catering and event ordering.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for Toast Catering & Events product adoption and depth.",
-   "source": "posting",
-   "why": [
-    "Restaurant SaaS, no data axis",
-    "Remote US, $149-304K",
-    "Feature product, not platform"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager - Catering & Events",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8383535",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
-  "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
- },
- {
   "about": "We're excited about you because\u2026 You have 7+ years of product management experience, including end-to-end ownership of internal tools, HR technology, case management, support, or \u2026",
   "blurb": "Owns HR-partner internal products (employee relations casework, workflow automation) and decides where AI stays human-reviewed.",
   "bucket": "Remote (US)",
@@ -12445,6 +12513,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Expedia&network=%5B%22S%22%5D"
  },
  {
+  "about": "Fleetio is also a proud founding member of the Rails Foundation !",
+  "blurb": "Builds Parts into a new product line and revenue stream for fleet maintenance purchasing.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "fleetio",
+  "company_display": "Fleetio",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-25T22:41:18.700319+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Transportation, commercial only",
+    "hi"
+   ],
+   [
+    "Staff, 0-to-1 line",
+    "hi"
+   ],
+   [
+    "Marketplace, not data; comp absent",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "df0ea546c4d9",
+  "last_seen": "2026-12-02",
+  "location": "Remote - USA, CAN, MEX",
+  "posted": "2026-11-25T11:00:21-05:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 23,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 7",
+  "sector": "fintech",
+  "signals": [
+   "AI/LLM",
+   "0\u21921"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-25T23:47:04Z",
+   "company": "Fleetio is fleet-management software for thousands of organizations; Series D $450M (2025).",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Builds Parts into a new product line and revenue stream for fleet maintenance purchasing.",
+   "source": "posting",
+   "why": [
+    "Transportation, commercial only",
+    "Staff, 0-to-1 line",
+    "Marketplace, not data; comp absent"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Parts",
+  "url": "https://job-boards.greenhouse.io/fleetio/jobs/5309413007",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=df0ea546c4d9&co=Fleetio&ti=Staff%20Product%20Manager%2C%20Parts",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=df0ea546c4d9&co=Fleetio&ti=Staff%20Product%20Manager%2C%20Parts",
+  "company_about": "Fleetio is fleet-management software for thousands of organizations; Series D $450M (2025).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.",
   "blurb": "Senior PM for Audience & Discovery capabilities for marketing and revenue teams.",
   "bucket": "Remote (US)",
@@ -12509,137 +12643,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c240ab57f03f&co=6Sense&ti=Sr.%20Product%20Manager",
   "company_about": "6sense: B2B marketing and revenue intelligence platform.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=6Sense&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
-  "bucket": "Remote (US)",
-  "comp": "$123\u2013187K",
-  "company": "dropbox",
-  "company_display": "Dropbox",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "marketing web PM",
-    "hi"
-   ],
-   [
-    "no data/compliance axis",
-    "hi"
-   ],
-   [
-    "comp $123-187K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a0dbf76b8359",
-  "last_seen": "2026-12-03",
-  "location": "Remote - US: Select locations",
-  "posted": "2026-12-02T12:10:55-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 22,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "devtools",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Public file storage and collaboration company; role sits in Marketing.",
-   "context": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
-   "context_source": "posting",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
-   "source": "posting",
-   "why": [
-    "marketing web PM",
-    "no data/compliance axis",
-    "comp $123-187K below target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Web Experience",
-  "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
-  "company_about": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
- },
- {
-  "about": "Fleetio is also a proud founding member of the Rails Foundation !",
-  "blurb": "Builds Parts into a new product line and revenue stream for fleet maintenance purchasing.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "fleetio",
-  "company_display": "Fleetio",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-25T22:41:18.700319+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Transportation, commercial only",
-    "hi"
-   ],
-   [
-    "Staff, 0-to-1 line",
-    "hi"
-   ],
-   [
-    "Marketplace, not data; comp absent",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "df0ea546c4d9",
-  "last_seen": "2026-12-02",
-  "location": "Remote - USA, CAN, MEX",
-  "posted": "2026-11-25T11:00:21-05:00",
-  "role10": 1,
-  "role_pts": 7,
-  "score": 21,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match 7",
-  "sector": "fintech",
-  "signals": [
-   "AI/LLM",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-25T23:47:04Z",
-   "company": "Fleetio is fleet-management software for thousands of organizations; Series D $450M (2025).",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Builds Parts into a new product line and revenue stream for fleet maintenance purchasing.",
-   "source": "posting",
-   "why": [
-    "Transportation, commercial only",
-    "Staff, 0-to-1 line",
-    "Marketplace, not data; comp absent"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Parts",
-  "url": "https://job-boards.greenhouse.io/fleetio/jobs/5309413007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=df0ea546c4d9&co=Fleetio&ti=Staff%20Product%20Manager%2C%20Parts",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=df0ea546c4d9&co=Fleetio&ti=Staff%20Product%20Manager%2C%20Parts",
-  "company_about": "Fleetio is fleet-management software for thousands of organizations; Series D $450M (2025).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -13213,6 +13216,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nelnet&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Coinbase is a remote-first, but not remote-only company.",
+  "blurb": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
+  "bucket": "Remote (US)",
+  "comp": "$207\u2013244K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "consumer support ops, no data axis",
+    "hi"
+   ],
+   [
+    "needs 8+ yrs consumer social care",
+    "hi"
+   ],
+   [
+    "Remote USA, $207-244K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "9e50f1049cc1",
+  "last_seen": "2026-12-03",
+  "location": "Remote - USA",
+  "posted": "2026-11-30T17:40:36-05:00",
+  "role10": 0,
+  "role_pts": -6,
+  "score": 18,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match -6 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
+   "source": "posting",
+   "why": [
+    "consumer support ops, no data axis",
+    "needs 8+ yrs consumer social care",
+    "Remote USA, $207-244K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Social Support ",
+  "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
+  "company_about": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -16018,71 +16086,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=44c6a561d91f&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience",
   "company_about": "LawnStarter is a lawn-care services marketplace (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
- },
- {
-  "about": "Coinbase is a remote-first, but not remote-only company.",
-  "blurb": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "consumer support ops, no data axis",
-    "hi"
-   ],
-   [
-    "needs 8+ yrs consumer social care",
-    "hi"
-   ],
-   [
-    "Remote USA, $207-244K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9e50f1049cc1",
-  "last_seen": "2026-12-03",
-  "location": "Remote - USA",
-  "posted": "2026-11-30T17:40:36-05:00",
-  "role10": 0,
-  "role_pts": -6,
-  "score": 8,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +6 \u00b7 role match -6",
-  "sector": "fintech",
-  "signals": [
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
-   "source": "posting",
-   "why": [
-    "consumer support ops, no data axis",
-    "needs 8+ yrs consumer social care",
-    "Remote USA, $207-244K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Social Support ",
-  "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
-  "company_about": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
   "about": "",
