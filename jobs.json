@@ -136,6 +136,64 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager, ChatGPT Sites",
+  "company": "openai",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
+  "posted": "2026-12-04T21:02:12.834000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$347K \u2013 $445K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "About the Role: We\u2019re looking for a deeply technical Product Manager to lead ChatGPT Sites, a product area focused on helping users create, run, and manage software-powered experiences with ChatGPT. The ideal candidate is a builder: someone with a software \u2026",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "OpenAI",
+  "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "id": "83977631235f",
+  "score": 54,
+  "role10": 2,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 12 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=83977631235f&co=OpenAI&ti=Product%20Manager%2C%20ChatGPT%20Sites",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=83977631235f&co=OpenAI&ti=Product%20Manager%2C%20ChatGPT%20Sites",
+  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are exploring how learning, practice, assessment, and evidence of capability can become part of the product experience for people using ChatGPT, Codex, and other OpenAI \u2026",
   "blurb": "Defines and builds a new 0-to-1 product for in-product AI learning, assessment, and credentials for enterprises.",
   "bucket": "SF / Bay",
@@ -736,6 +794,65 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cambio&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager, Identity and Access Management",
+  "company": "crusoe",
+  "location": "San Francisco, CA - US",
+  "url": "https://jobs.ashbyhq.com/Crusoe/b7c56a8a-2dc0-4614-aa67-b8b3566acdc8",
+  "posted": "2026-12-04T21:00:41.287000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$215\u2013260K",
+  "bucket": "SF / Bay",
+  "sector": "energy",
+  "blurb": "We're looking for problem-solving, opportunity-finding teammates with a sense of urgency, who believe in the scale of our ambition and thrive on a path not fully paved \u2014 people who want to grow their careers alongside a team of experts across energy \u2026",
+  "role_pts": 22,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Crusoe",
+  "about": "Crusoe is on a mission to accelerate the abundance of energy and intelligence .",
+  "signals": [
+   "energy",
+   "compliance",
+   "B2B"
+  ],
+  "id": "6306699c4351",
+  "score": 77,
+  "role10": 4,
+  "tier": "strong",
+  "target": "a",
+  "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 target company +12",
+  "summary": null,
+  "fit_tags": [
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6306699c4351&co=Crusoe&ti=Product%20Manager%2C%20Identity%20and%20Access%20Management",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6306699c4351&co=Crusoe&ti=Product%20Manager%2C%20Identity%20and%20Access%20Management",
+  "company_about": "Crusoe provides next-gen AI infrastructure and cloud compute using an energy-first approach. Deploy AI workloads at scale with reliable performance and 24/7 support.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Crusoe&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the shared AI platform: agent runtime, model lifecycle, platform APIs, safety/compliance, inference reliability.",
   "bucket": "SF / Bay",
@@ -1214,6 +1331,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Customer Care Platform & Data",
+  "company": "lyft",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
+  "posted": "2026-12-04T11:39:01-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$148\u2013180K",
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "We are looking for product managers who bring exceptional creative and analytical skills to drive forward a best in class product. Product management at Lyft leads the integration of engineering, data science, and design to achieve the company's vision for \u2026",
+  "role_pts": 33,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Lyft",
+  "about": "At Lyft, our purpose is to serve and connect.",
+  "signals": [
+   "platform",
+   "data",
+   "data platform",
+   "AI/LLM"
+  ],
+  "id": "e7b5f6a46a34",
+  "score": 67,
+  "role10": 7,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 33 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "platform",
+    "mid"
+   ],
+   [
+    "data",
+    "mid"
+   ],
+   [
+    "data platform",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e7b5f6a46a34&co=Lyft&ti=Senior%20Product%20Manager%2C%20Customer%20Care%20Platform%20%26%20Data",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e7b5f6a46a34&co=Lyft&ti=Senior%20Product%20Manager%2C%20Customer%20Care%20Platform%20%26%20Data",
+  "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the review UX and agentic AI workflows (human-in-loop) for a clinical-document-to-data platform.",
   "bucket": "Remote (US)",
@@ -1554,212 +1735,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Vanta&network=%5B%22S%22%5D"
  },
  {
-  "about": "NerdWallet\u2019s mission is to provide clarity for all of life\u2019s financial decisions.",
-  "blurb": "Owns the ML product roadmap: LTV prediction, lead scoring, and recommendations, reporting to the VP Data & Analytics.",
-  "bucket": "Remote (US)",
-  "comp": "$140K \u2013 $246K",
-  "company": "nerdwallet",
-  "company_display": "Nerdwallet",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T20:30:45.142779+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Data/ML platform PM, Staff level",
-    "hi"
-   ],
-   [
-    "Consumer growth, no regulated axis",
-    "hi"
-   ],
-   [
-    "Remote US; $140-246K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "bfb7d0aa535e",
-  "last_seen": "2026-12-04",
-  "liked": true,
-  "location": "NerdWallet US / Remote",
-  "posted": "2026-11-04T20:21:00.727000+00:00",
-  "role10": 5,
-  "role_pts": 23,
-  "score": 65,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 23 \u00b7 your \ud83d\udc4d +8",
-  "sector": "ai",
-  "signals": [
-   "data",
-   "data platform",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-07T03:20:20.233Z",
-  "summary": {
-   "at": "2026-11-04T22:45:58Z",
-   "company": "NerdWallet, consumer personal-finance site and marketplace.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the ML product roadmap: LTV prediction, lead scoring, and recommendations, reporting to the VP Data & Analytics.",
-   "source": "posting",
-   "why": [
-    "Data/ML platform PM, Staff level",
-    "Consumer growth, no regulated axis",
-    "Remote US; $140-246K"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Staff Data Product Manager (Machine Learning)",
-  "url": "https://jobs.ashbyhq.com/nerdwallet/5c82a235-f685-4b98-9a38-8203122f4b06",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bfb7d0aa535e&co=Nerdwallet&ti=Staff%20Data%20Product%20Manager%20%28Machine%20Learning%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bfb7d0aa535e&co=Nerdwallet&ti=Staff%20Data%20Product%20Manager%20%28Machine%20Learning%29",
-  "company_about": "NerdWallet, consumer personal-finance site and marketplace.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nerdwallet&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Hands-on builds and configures production AI voice agents: prompts, flows, tool calls, transfers.",
-  "bucket": "Remote (US)",
-  "comp": "$110K \u2013 $145K",
-  "company": "hellopatient",
-  "company_display": "Hellopatient",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T02:42:01.890089+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "$110-145K below target",
-    "hi"
-   ],
-   [
-    "Conversation design, not data platform",
-    "hi"
-   ],
-   [
-    "Not senior-scope",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "337753dd0a9a",
-  "last_seen": "2026-12-04",
-  "location": "New York, NY / Remote",
-  "posted": "2026-11-04T21:15:03.757000+00:00",
-  "role10": 6,
-  "role_pts": 32,
-  "score": 64,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 32",
-  "sector": "health",
-  "signals": [
-   "ai",
-   "energy",
-   "compliance",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-05T13:48:03Z",
-   "company": "Hello Patient builds AI voice, SMS and chat agents for healthcare practices.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Hands-on builds and configures production AI voice agents: prompts, flows, tool calls, transfers.",
-   "source": "posting",
-   "why": [
-    "$110-145K below target",
-    "Conversation design, not data platform",
-    "Not senior-scope"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "AI Agent Product Manager, Builder",
-  "url": "https://jobs.ashbyhq.com/hellopatient/aefdc89b-62b1-42dc-9ef5-d22342ca65bf",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=337753dd0a9a&co=Hellopatient&ti=AI%20Agent%20Product%20Manager%2C%20Builder",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=337753dd0a9a&co=Hellopatient&ti=AI%20Agent%20Product%20Manager%2C%20Builder",
-  "company_about": "Hello Patient builds AI voice, SMS and chat agents for healthcare practices.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hellopatient&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Hands-on builds and configures production AI voice agents: prompts, flows, tool calls, transfers.",
-  "bucket": "Remote (US)",
-  "comp": "$110K \u2013 $145K",
-  "company": "hellopatient",
-  "company_display": "Hellopatient",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T02:42:01.890089+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "$110-145K below target",
-    "hi"
-   ],
-   [
-    "Conversation design, not data platform",
-    "hi"
-   ],
-   [
-    "Not senior-scope",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "817d91f0a625",
-  "last_seen": "2026-12-04",
-  "location": "Austin, Texas / Remote",
-  "posted": "2026-11-04T21:14:44.442000+00:00",
-  "role10": 6,
-  "role_pts": 32,
-  "score": 64,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 32",
-  "sector": "health",
-  "signals": [
-   "ai",
-   "energy",
-   "compliance",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-05T13:48:03Z",
-   "company": "Hello Patient builds AI voice, SMS and chat agents for healthcare practices.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Hands-on builds and configures production AI voice agents: prompts, flows, tool calls, transfers.",
-   "source": "posting",
-   "why": [
-    "$110-145K below target",
-    "Conversation design, not data platform",
-    "Not senior-scope"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "AI Agent Product Manager, Builder",
-  "url": "https://jobs.ashbyhq.com/hellopatient/01134b55-bbf6-47e7-8402-0a702aeb9128",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=817d91f0a625&co=Hellopatient&ti=AI%20Agent%20Product%20Manager%2C%20Builder",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=817d91f0a625&co=Hellopatient&ti=AI%20Agent%20Product%20Manager%2C%20Builder",
-  "company_about": "Hello Patient builds AI voice, SMS and chat agents for healthcare practices.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hellopatient&network=%5B%22S%22%5D"
- },
- {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
   "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
   "bucket": "Seattle",
@@ -1898,76 +1873,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7f44cddde90d&co=Brex&ti=Senior%20Product%20Manager%2C%20Expenses",
   "company_about": "Brex: corporate cards and spend-management platform for companies in 200+ markets.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
- },
- {
-  "about": "Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era.",
-  "blurb": "Owns the 0-to-1 roadmap for Auth0 for AI Agents: agent identity, access, and MCP-style standards.",
-  "bucket": "Seattle",
-  "comp": "$169\u2013260K",
-  "company": "okta",
-  "company_display": "Okta",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T20:49:49.338205+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Technical 0-to-1 platform scope",
-    "hi"
-   ],
-   [
-    "Identity/security, no energy axis",
-    "hi"
-   ],
-   [
-    "Seattle/SF OK; $169-260K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "0828e3da8fde",
-  "last_seen": "2026-12-04",
-  "liked": true,
-  "location": "Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",
-  "posted": "2026-11-04T15:39:31-05:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 62,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 16 \u00b7 your \ud83d\udc4d +24",
-  "sector": "devtools",
-  "signals": [
-   "ai",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-06T21:08:22.902Z",
-  "summary": {
-   "at": "2026-11-04T22:45:58Z",
-   "company": "Auth0, Okta's customer identity platform for developers, now building identity and access for AI agents.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the 0-to-1 roadmap for Auth0 for AI Agents: agent identity, access, and MCP-style standards.",
-   "source": "posting",
-   "why": [
-    "Technical 0-to-1 platform scope",
-    "Identity/security, no energy axis",
-    "Seattle/SF OK; $169-260K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, AI Products (Auth0)",
-  "url": "https://www.okta.com/company/careers/opportunity/8351434?gh_jid=8351434",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0828e3da8fde&co=Okta&ti=Senior%20Product%20Manager%2C%20AI%20Products%20%28Auth0%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0828e3da8fde&co=Okta&ti=Senior%20Product%20Manager%2C%20AI%20Products%20%28Auth0%29",
-  "company_about": "Auth0, Okta's customer identity platform for developers, now building identity and access for AI agents.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Okta&network=%5B%22S%22%5D"
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
@@ -2722,140 +2627,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b30bba057e31&co=Acuitymd&ti=Senior%20Data%20Product%20Manager",
   "company_about": "AcuityMD is an AI platform for MedTech commercial teams built on healthcare data; 500+ customers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Acuitymd&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere.",
-  "blurb": "Owns strategy and roadmap for the corporate internal audit line, building AI audit agents for the audit lifecycle.",
-  "bucket": "SF / Bay",
-  "comp": "$200K \u2013 $290K",
-  "company": "fieldguide",
-  "company_display": "Fieldguide",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T20:30:45.142779+00:00",
-  "fit_tags": [
-   [
-    "fit 9/10",
-    "amber"
-   ],
-   [
-    "Audit/SOX/compliance data core",
-    "hi"
-   ],
-   [
-    "Tax and audit background, BDO",
-    "hi"
-   ],
-   [
-    "Remote US/SF; $200-290K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a625c39a4847",
-  "last_seen": "2026-12-04",
-  "location": "San Francisco, CA or Remote (USA) / Remote",
-  "posted": "2026-11-04T16:38:39.231000+00:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 59,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 16 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-04T22:45:58Z",
-   "company": "Fieldguide, growth-stage startup building audit and tax software for CPA firms, backed by Goldman Sachs, Bessemer, 8VC.",
-   "fit": 9,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns strategy and roadmap for the corporate internal audit line, building AI audit agents for the audit lifecycle.",
-   "source": "posting",
-   "why": [
-    "Audit/SOX/compliance data core",
-    "Tax and audit background, BDO",
-    "Remote US/SF; $200-290K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead/Principal/Staff Product Manager, Corporate Internal Audit",
-  "url": "https://jobs.ashbyhq.com/fieldguide/0deffd26-4a15-499b-9912-5969d0884e99",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a625c39a4847&co=Fieldguide&ti=Lead%2FPrincipal%2FStaff%20Product%20Manager%2C%20Corporate%20Internal%20Audit",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a625c39a4847&co=Fieldguide&ti=Lead%2FPrincipal%2FStaff%20Product%20Manager%2C%20Corporate%20Internal%20Audit",
-  "company_about": "Fieldguide, growth-stage startup building audit and tax software for CPA firms, backed by Goldman Sachs, Bessemer, 8VC.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
- },
- {
-  "about": "Fieldguide\u2019s team is inclusive, driven, humble and supportive.",
-  "blurb": "Leads the Tax Agents product: AI agents automating tax practitioners' work.",
-  "bucket": "SF / Bay",
-  "comp": "$205K \u2013 $275K",
-  "company": "fieldguide",
-  "company_display": "Fieldguide",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-25T22:41:18.700319+00:00",
-  "fit_tags": [
-   [
-    "fit 9/10",
-    "amber"
-   ],
-   [
-    "Tax and audit, his BDO/Amazon past",
-    "hi"
-   ],
-   [
-    "AI/LLM with review loops",
-    "hi"
-   ],
-   [
-    "$205-275K, Remote US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c13b1cd639e5",
-  "last_seen": "2026-12-04",
-  "location": "San Francisco, CA or Remote (USA) / Remote",
-  "posted": "2026-11-04T16:36:58.559000+00:00",
-  "role10": 3,
-  "role_pts": 15,
-  "score": 58,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-25T23:47:04Z",
-   "company": "Fieldguide builds AI software for audit, advisory and tax work at large CPA firms; growth-stage.",
-   "fit": 9,
-   "model": "claude-sonnet-5-5",
-   "role": "Leads the Tax Agents product: AI agents automating tax practitioners' work.",
-   "source": "posting",
-   "why": [
-    "Tax and audit, his BDO/Amazon past",
-    "AI/LLM with review loops",
-    "$205-275K, Remote US"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead/Principal Product Manager, Tax Agents",
-  "url": "https://jobs.ashbyhq.com/fieldguide/8f4af483-f70a-4065-8d55-8395e512bc95",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c13b1cd639e5&co=Fieldguide&ti=Lead%2FPrincipal%20Product%20Manager%2C%20Tax%20Agents",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c13b1cd639e5&co=Fieldguide&ti=Lead%2FPrincipal%20Product%20Manager%2C%20Tax%20Agents",
-  "company_about": "Fieldguide builds AI software for audit, advisory and tax work at large CPA firms; growth-stage.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -3803,75 +3574,6 @@
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
   "company_about": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
-  "blurb": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T02:42:01.890089+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Payments funnel, no data-platform axis",
-    "hi"
-   ],
-   [
-    "Remote US, $207-244K",
-    "hi"
-   ],
-   [
-    "Regulated finance, partial fit",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e2db66c68b4c",
-  "last_seen": "2026-12-04",
-  "liked": true,
-  "location": "Remote - USA",
-  "posted": "2026-11-04T15:57:28-05:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 53,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-12-04T03:02:18.870Z",
-  "summary": {
-   "at": "2026-11-05T13:48:03Z",
-   "company": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns how customers add bank accounts, cards and wallets, including multi-provider payment routing.",
-   "source": "posting",
-   "why": [
-    "Payments funnel, no data-platform axis",
-    "Remote US, $207-244K",
-    "Regulated finance, partial fit"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Payments",
-  "url": "https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e2db66c68b4c&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Payments",
-  "company_about": "Coinbase is a crypto exchange and financial platform; remote-first with quarterly in-person meetups.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
@@ -7549,6 +7251,100 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
  },
  {
+  "title": "Forward Deployed Product Manager, Consumer & Retail",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
+  "posted": "2026-12-04T18:32:20+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "3d9ae2365d78",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Forward Deployed Product Manager",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
+  "posted": "2026-12-04T18:32:18+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "9ade2afd8c10",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
   "bucket": "SF / Bay",
@@ -9391,67 +9187,59 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns Nexus strategy, roadmap and current execution: dev experience, connectors, identity, rate limits.",
-  "bucket": "Seattle",
-  "comp": "$160K \u2013 $262.5K",
-  "company": "temporal",
-  "company_display": "Temporal",
-  "company_line": "SEATTLE; durable-execution platform for developers",
+  "title": "Senior Data Product Manager - Spend ",
+  "company": "perk",
+  "location": "Barcelona / Remote",
+  "url": "https://jobs.ashbyhq.com/Perk/99a99fb5-f941-4bce-b113-e05ec008bdcb",
+  "posted": "2026-12-04T15:07:18.333000+00:00",
+  "source": "ashby",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "The Opportunity We're hiring for a Senior Data Product Partner for our Spend area. You'll be the person the business goes to first when it needs data, and the person the data team trusts to bring it well-framed work.",
+  "role_pts": 23,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Perk",
+  "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
+  "signals": [
+   "data",
+   "data platform",
+   "AI/LLM"
+  ],
+  "id": "ababf4d25832",
+  "score": 33,
+  "role10": 5,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 23",
+  "summary": null,
   "fit_tags": [
    [
-    "fit 6/10",
-    "amber"
+    "sector unknown",
+    "dim"
    ],
    [
-    "Staff-level, 8+ yrs, seniority match",
+    "data",
+    "mid"
+   ],
+   [
+    "data platform",
     "hi"
    ],
    [
-    "developer platform, 0-to-1 surface",
-    "hi"
-   ],
-   [
-    "Seattle, $160-262.5K; no energy axis",
-    "hi"
+    "AI/LLM",
+    "mid"
    ]
   ],
-  "hidden": false,
-  "id": "eba67818086f",
-  "last_seen": "2026-12-04",
-  "location": "San Francisco, California / Seattle, Washington / United States (Remote) / New York, New York / Remote",
-  "posted": "2026-11-04T19:48:15.392000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "Temporal, durable workflow orchestration platform; Nexus is its cross-service connectivity layer.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Nexus strategy, roadmap and current execution: dev experience, connectors, identity, rate limits.",
-   "source": "posting",
-   "why": [
-    "Staff-level, 8+ yrs, seniority match",
-    "developer platform, 0-to-1 surface",
-    "Seattle, $160-262.5K; no energy axis"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Staff Product Manager, Nexus",
-  "url": "https://jobs.ashbyhq.com/temporal/73279908-77f8-4488-8151-4c40f49a230d",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eba67818086f&co=Temporal&ti=Staff%20Product%20Manager%2C%20Nexus",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eba67818086f&co=Temporal&ti=Staff%20Product%20Manager%2C%20Nexus",
-  "company_about": "Temporal, durable workflow orchestration platform; Nexus is its cross-service connectivity layer.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
+  "company_about": "Perk offers the freedom travelers want, and the control companies need. Enjoy an industry-leading travel inventory, 24/7 support and easy booking.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
  },
  {
   "about": "At Taskrabbit, we want to transform lives one task at a time.",
@@ -11293,6 +11081,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager",
+  "company": "zscaler",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
+  "posted": "2026-12-04T18:31:27+00:00",
+  "source": "wwr",
+  "company_name": "Zscaler",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "last_seen": "2026-12-04",
+  "company_display": "Zscaler",
+  "about": "",
+  "signals": [],
+  "id": "fc33f3883806",
+  "score": 26,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
+  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14188,7 +14023,7 @@
   "id": "99c73541e238",
   "last_seen": "2026-12-04",
   "location": "Remote",
-  "posted": "2026-12-03T23:34:15-05:00",
+  "posted": "2026-12-04T14:08:42-05:00",
   "role10": 1,
   "role_pts": 3,
   "score": 13,
@@ -14216,7 +14051,7 @@
   "target": null,
   "tier": "other",
   "title": "Senior / Principal Product Manager",
-  "url": "https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4510895009",
+  "url": "https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4534897009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=99c73541e238&co=Prendiodbaprendiobioprocure&ti=Senior%20%2F%20Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=99c73541e238&co=Prendiodbaprendiobioprocure&ti=Senior%20%2F%20Principal%20Product%20Manager",
   "company_about": "Prendio sells procurement software to biotech and life-science labs, covering sourcing of lab supplies, supplier management, and spend visibility. It makes money from SaaS subscriptions. It competes with Coupa and Ariba-style spend tools and lab-specific marketplaces.",
