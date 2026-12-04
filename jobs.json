@@ -136,61 +136,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, ChatGPT Sites",
-  "company": "openai",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
-  "posted": "2026-12-04T21:02:12.834000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$347K \u2013 $445K",
-  "bucket": "SF / Bay",
-  "sector": "ai",
-  "blurb": "About the Role: We\u2019re looking for a deeply technical Product Manager to lead ChatGPT Sites, a product area focused on helping users create, run, and manage software-powered experiences with ChatGPT. The ideal candidate is a builder: someone with a software \u2026",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "OpenAI",
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
+  "blurb": "Owns product strategy and roadmap for ChatGPT Sites: a full-stack surface for building and running software with AI.",
+  "bucket": "SF / Bay",
+  "comp": "$347K \u2013 $445K",
+  "company": "openai",
+  "company_display": "OpenAI",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "needs SWE background, dev tools",
+    "hi"
+   ],
+   [
+    "SF hybrid, 3 days in office",
+    "hi"
+   ],
+   [
+    "$347-445K, above target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "83977631235f",
+  "last_seen": "2026-12-04",
+  "location": "San Francisco",
+  "posted": "2026-12-04T21:02:12.834000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 54,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 12 \u00b7 target company +8",
+  "sector": "ai",
   "signals": [
    "compliance",
    "B2B"
   ],
-  "id": "83977631235f",
-  "score": 54,
-  "role10": 2,
-  "tier": "network",
-  "target": "b",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 12 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "OpenAI builds ChatGPT and AI models; the company is a public benefit corporation.",
+   "context": "OpenAI sells ChatGPT subscriptions and enterprise plans, and API access to its models, to consumers, developers, and enterprises. It competes with Anthropic, Google, and Meta.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product strategy and roadmap for ChatGPT Sites: a full-stack surface for building and running software with AI.",
+   "source": "posting",
+   "why": [
+    "needs SWE background, dev tools",
+    "SF hybrid, 3 days in office",
+    "$347-445K, above target",
+    "no data/regulated axis"
    ]
-  ],
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Product Manager, ChatGPT Sites",
+  "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=83977631235f&co=OpenAI&ti=Product%20Manager%2C%20ChatGPT%20Sites",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=83977631235f&co=OpenAI&ti=Product%20Manager%2C%20ChatGPT%20Sites",
-  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "company_about": "OpenAI sells ChatGPT subscriptions and enterprise plans, and API access to its models, to consumers, developers, and enterprises. It competes with Anthropic, Google, and Meta.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
@@ -794,62 +805,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cambio&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Identity and Access Management",
-  "company": "crusoe",
-  "location": "San Francisco, CA - US",
-  "url": "https://jobs.ashbyhq.com/Crusoe/b7c56a8a-2dc0-4614-aa67-b8b3566acdc8",
-  "posted": "2026-12-04T21:00:41.287000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$215\u2013260K",
-  "bucket": "SF / Bay",
-  "sector": "energy",
-  "blurb": "We're looking for problem-solving, opportunity-finding teammates with a sense of urgency, who believe in the scale of our ambition and thrive on a path not fully paved \u2014 people who want to grow their careers alongside a team of experts across energy \u2026",
-  "role_pts": 22,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Crusoe",
   "about": "Crusoe is on a mission to accelerate the abundance of energy and intelligence .",
+  "blurb": "Owns the roadmap for customer-facing IAM, key management, secrets, audit logging, and identity for AI agents on Crusoe Cloud.",
+  "bucket": "SF / Bay",
+  "comp": "$215\u2013260K",
+  "company": "crusoe",
+  "company_display": "Crusoe",
+  "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Senior/Staff PM, $215-260K",
+    "hi"
+   ],
+   [
+    "audit logging, regulated customers",
+    "hi"
+   ],
+   [
+    "IAM expertise required, not data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6306699c4351",
+  "last_seen": "2026-12-04",
+  "location": "San Francisco, CA - US",
+  "posted": "2026-12-04T21:00:41.287000+00:00",
+  "role10": 4,
+  "role_pts": 22,
+  "score": 77,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 target company +12",
+  "sector": "energy",
   "signals": [
    "energy",
    "compliance",
    "B2B"
   ],
-  "id": "6306699c4351",
-  "score": 77,
-  "role10": 4,
-  "tier": "strong",
-  "target": "a",
-  "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 target company +12",
-  "summary": null,
-  "fit_tags": [
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Crusoe is a vertically integrated AI infrastructure and cloud company with an energy-first approach.",
+   "context": "Crusoe sells GPU cloud (IaaS and Managed AI) to AI labs and regulated enterprises, built on energy it sources, often stranded or excess. It competes with CoreWeave, Lambda, and the hyperscalers.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the roadmap for customer-facing IAM, key management, secrets, audit logging, and identity for AI agents on Crusoe Cloud.",
+   "source": "posting",
+   "why": [
+    "Senior/Staff PM, $215-260K",
+    "audit logging, regulated customers",
+    "IAM expertise required, not data",
+    "in-office SF 4-5 days"
    ]
-  ],
+  },
+  "target": "a",
+  "tier": "strong",
+  "title": "Product Manager, Identity and Access Management",
+  "url": "https://jobs.ashbyhq.com/Crusoe/b7c56a8a-2dc0-4614-aa67-b8b3566acdc8",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6306699c4351&co=Crusoe&ti=Product%20Manager%2C%20Identity%20and%20Access%20Management",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6306699c4351&co=Crusoe&ti=Product%20Manager%2C%20Identity%20and%20Access%20Management",
-  "company_about": "Crusoe provides next-gen AI infrastructure and cloud compute using an energy-first approach. Deploy AI workloads at scale with reliable performance and 24/7 support.",
+  "company_about": "Crusoe sells GPU cloud (IaaS and Managed AI) to AI labs and regulated enterprises, built on energy it sources, often stranded or excess. It competes with CoreWeave, Lambda, and the hyperscalers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Crusoe&network=%5B%22S%22%5D"
  },
  {
@@ -1331,67 +1353,77 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Customer Care Platform & Data",
-  "company": "lyft",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
-  "posted": "2026-12-04T11:39:01-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$148\u2013180K",
-  "bucket": "SF / Bay",
-  "sector": "",
-  "blurb": "We are looking for product managers who bring exceptional creative and analytical skills to drive forward a best in class product. Product management at Lyft leads the integration of engineering, data science, and design to achieve the company's vision for \u2026",
-  "role_pts": 33,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Lyft",
   "about": "At Lyft, our purpose is to serve and connect.",
+  "blurb": "Owns the vision and roadmap for Lyft's support-agent platform, AI copilots, and the care and safety data behind external reporting.",
+  "bucket": "SF / Bay",
+  "comp": "$148\u2013180K",
+  "company": "lyft",
+  "company_display": "Lyft",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "data integrity, external reporting",
+    "hi"
+   ],
+   [
+    "platform + AI/LLM scope",
+    "hi"
+   ],
+   [
+    "posting says Toronto; listed SF",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e7b5f6a46a34",
+  "last_seen": "2026-12-04",
+  "location": "San Francisco, CA",
+  "posted": "2026-12-04T11:39:01-05:00",
+  "role10": 7,
+  "role_pts": 33,
+  "score": 67,
+  "score_why": "unknown sector 10 \u00b7 role match 33 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
   "signals": [
    "platform",
    "data",
    "data platform",
    "AI/LLM"
   ],
-  "id": "e7b5f6a46a34",
-  "score": 67,
-  "role10": 7,
-  "tier": "strong",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 33 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "platform",
-    "mid"
-   ],
-   [
-    "data",
-    "mid"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Lyft is a rideshare and bikes/scooters transportation network, per its posting.",
+   "context": "Lyft runs a two-sided rideshare marketplace, plus bikes and scooters, and earns a commission on rides. Riders and drivers are the users. It competes mainly with Uber.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the vision and roadmap for Lyft's support-agent platform, AI copilots, and the care and safety data behind external reporting.",
+   "source": "posting",
+   "why": [
+    "data integrity, external reporting",
+    "platform + AI/LLM scope",
+    "posting says Toronto; listed SF",
+    "$148-180K below target"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Senior Product Manager, Customer Care Platform & Data",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-04T22:36:24.308Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e7b5f6a46a34&co=Lyft&ti=Senior%20Product%20Manager%2C%20Customer%20Care%20Platform%20%26%20Data",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e7b5f6a46a34&co=Lyft&ti=Senior%20Product%20Manager%2C%20Customer%20Care%20Platform%20%26%20Data",
-  "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
+  "company_about": "Lyft runs a two-sided rideshare marketplace, plus bikes and scooters, and earns a commission on rides. Riders and drivers are the users. It competes mainly with Uber.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
@@ -5935,6 +5967,79 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Kiavi&network=%5B%22S%22%5D"
  },
  {
+  "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
+  "blurb": "Data product partner for Spend: shapes the data roadmap, defines metrics, and routes work to data crafts. A partner role, not a classic PM.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "perk",
+  "company_display": "Perk",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "data trust/definitions fit",
+    "hi"
+   ],
+   [
+    "fintech data, no energy/public good",
+    "hi"
+   ],
+   [
+    "Barcelona/Remote, US unclear",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "ababf4d25832",
+  "last_seen": "2026-12-04",
+  "location": "Barcelona / Remote",
+  "posted": "2026-12-04T15:07:18.333000+00:00",
+  "role10": 5,
+  "role_pts": 23,
+  "score": 41,
+  "score_why": "unknown sector 10 \u00b7 role match 23 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "data",
+   "data platform",
+   "AI/LLM"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Perk is a travel and spend management platform with 1,800+ people and 12,000+ customers.",
+   "context": "Perk sells travel booking and expense management with corporate cards to businesses, on subscription plus travel and card revenue. It competes with Navan, Expensify, Ramp, and Brex.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Data product partner for Spend: shapes the data roadmap, defines metrics, and routes work to data crafts. A partner role, not a classic PM.",
+   "source": "posting",
+   "why": [
+    "data trust/definitions fit",
+    "fintech data, no energy/public good",
+    "Barcelona/Remote, US unclear",
+    "not a core PM title"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Data Product Manager - Spend ",
+  "url": "https://jobs.ashbyhq.com/Perk/99a99fb5-f941-4bce-b113-e05ec008bdcb",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-04T22:36:24.726Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
+  "company_about": "Perk sells travel booking and expense management with corporate cards to businesses, on subscription plus travel and card revenue. It competes with Navan, Expensify, Ramp, and Brex.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Leads product strategy and delivery for test automation and CI/CD tooling for Dept of Education FSA.",
   "bucket": "Remote (US)",
@@ -6197,6 +6302,63 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=50e98d9d5dd6&co=Eliseai&ti=Senior%20Product%20Manager%20%7C%20Housing",
   "company_about": "EliseAI builds AI agents for housing and healthcare operations; raised $350M at a $4B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Eliseai&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "blurb": "Role We are looking for a Principal Product Manager to join our team. This is a Remote role, reporting to the Sr.",
+  "bucket": "Remote (US)",
+  "comp": "$172\u2013245K",
+  "company": "zscaler",
+  "company_display": "Zscaler",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-03T01:43:18.186129+00:00",
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "78f2ceb9fe73",
+  "last_seen": "2026-12-04",
+  "liked": true,
+  "location": "Remote - USA",
+  "posted": "2026-11-06T13:57:42-05:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 41,
+  "score_why": "unknown sector 10 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-11-25T23:44:53.590Z",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278545007",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78f2ceb9fe73&co=Zscaler&ti=Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78f2ceb9fe73&co=Zscaler&ti=Principal%20Product%20Manager",
+  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
   "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
@@ -7251,98 +7413,202 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
  },
  {
-  "title": "Forward Deployed Product Manager, Consumer & Retail",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
-  "posted": "2026-12-04T18:32:20+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Glean",
   "about": "",
-  "signals": [],
-  "id": "3d9ae2365d78",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
+  "blurb": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
   "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "consumer/retail, no domain axis",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "target company, remote",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "posting text unavailable",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "3d9ae2365d78",
+  "last_seen": "2026-12-04",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-04T18:32:20+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
+   "source": "fallback",
+   "why": [
+    "consumer/retail, no domain axis",
+    "target company, remote",
+    "posting text unavailable"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Consumer & Retail",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
-  "company_about": "",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
-  "title": "Forward Deployed Product Manager",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
-  "posted": "2026-12-04T18:32:18+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Glean",
   "about": "",
-  "signals": [],
-  "id": "9ade2afd8c10",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
+  "blurb": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
   "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "no domain axis visible",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "target company, remote",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "posting text unavailable",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "9ade2afd8c10",
+  "last_seen": "2026-12-04",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-04T18:32:18+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
+   "source": "fallback",
+   "why": [
+    "no domain axis visible",
+    "target company, remote",
+    "posting text unavailable"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
-  "company_about": "",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Principal PM role; posting text unavailable, scope unknown.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "zscaler",
+  "company_display": "Zscaler",
+  "company_line": null,
+  "company_name": "Zscaler",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "security, no energy/data axis",
+    "hi"
+   ],
+   [
+    "posting text unavailable",
+    "hi"
+   ],
+   [
+    "Principal seniority, remote",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "fc33f3883806",
+  "last_seen": "2026-12-04",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-04T18:31:27+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Zscaler is a public zero-trust cloud security company (posting text unavailable).",
+   "context": "Zscaler sells cloud-delivered zero-trust network security (secure web gateway, private access) to large enterprises on subscription. It competes with Palo Alto Networks, Cloudflare, and Netskope.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Principal PM role; posting text unavailable, scope unknown.",
+   "source": "fallback",
+   "why": [
+    "security, no energy/data axis",
+    "posting text unavailable",
+    "Principal seniority, remote"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-04T22:36:25.750Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
+  "company_about": "Zscaler sells cloud-delivered zero-trust network security (secure web gateway, private access) to large enterprises on subscription. It competes with Palo Alto Networks, Cloudflare, and Netskope.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8717,7 +8983,7 @@
   "tier": "other",
   "title": "Sr. Product Manager - Cloud Workload Protection (Hybrid)",
   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Sr-Product-Manager--Hybrid-_R28828",
-  "verified_at": "2026-12-04T14:46:31.762561+00:00",
+  "verified_at": "2026-12-04T23:46:26.965812+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=610dda19083b&co=Crowdstrike&ti=Sr.%20Product%20Manager%20-%20Cloud%20Workload%20Protection%20%28Hybrid%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=610dda19083b&co=Crowdstrike&ti=Sr.%20Product%20Manager%20-%20Cloud%20Workload%20Protection%20%28Hybrid%29",
   "company_about": "CrowdStrike sells cloud-delivered endpoint and cloud security software (unclear on stage; large public company).",
@@ -8850,7 +9116,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/Senior-Product-Manager_2029791-1",
-  "verified_at": "2026-12-04T14:46:31.762561+00:00",
+  "verified_at": "2026-12-04T23:46:26.965812+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e21591e7eba4&co=Cisco&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e21591e7eba4&co=Cisco&ti=Senior%20Product%20Manager",
   "company_about": "Cisco: large networking and security vendor (unclear which team posted this role)",
@@ -9187,61 +9453,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Data Product Manager - Spend ",
-  "company": "perk",
-  "location": "Barcelona / Remote",
-  "url": "https://jobs.ashbyhq.com/Perk/99a99fb5-f941-4bce-b113-e05ec008bdcb",
-  "posted": "2026-12-04T15:07:18.333000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "The Opportunity We're hiring for a Senior Data Product Partner for our Spend area. You'll be the person the business goes to first when it needs data, and the person the data team trusts to bring it well-framed work.",
-  "role_pts": 23,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Perk",
-  "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
-  "signals": [
-   "data",
-   "data platform",
-   "AI/LLM"
-  ],
-  "id": "ababf4d25832",
-  "score": 33,
-  "role10": 5,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 23",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "data",
-    "mid"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
-  "company_about": "Perk offers the freedom travelers want, and the control companies need. Enjoy an industry-leading travel inventory, 24/7 support and easy booking.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
- },
- {
   "about": "At Taskrabbit, we want to transform lives one task at a time.",
   "blurb": "Owns the global commerce platform: client payments, Tasker payouts, processing cost, compliance.",
   "bucket": "SF / Bay",
@@ -9377,63 +9588,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clera&network=%5B%22S%22%5D"
  },
  {
-  "about": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "blurb": "Role We are looking for a Principal Product Manager to join our team. This is a Remote role, reporting to the Sr.",
-  "bucket": "Remote (US)",
-  "comp": "$172\u2013245K",
-  "company": "zscaler",
-  "company_display": "Zscaler",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-03T01:43:18.186129+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "78f2ceb9fe73",
-  "last_seen": "2026-12-04",
-  "liked": true,
-  "location": "Remote - USA",
-  "posted": "2026-11-06T13:57:42-05:00",
-  "role10": 1,
-  "role_pts": 7,
-  "score": 33,
-  "score_why": "unknown sector 10 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-25T23:44:53.590Z",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278545007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78f2ceb9fe73&co=Zscaler&ti=Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78f2ceb9fe73&co=Zscaler&ti=Principal%20Product%20Manager",
-  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns Thatch for Brokers: quoting, client management, attribution, commissions and payouts.",
   "bucket": "SF / Bay",
@@ -9442,7 +9596,7 @@
   "company_display": "Thatch",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-04T11:11:48.903173+00:00",
   "fit_tags": [
    [
@@ -11081,53 +11235,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
- },
- {
-  "title": "Principal Product Manager",
-  "company": "zscaler",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
-  "posted": "2026-12-04T18:31:27+00:00",
-  "source": "wwr",
-  "company_name": "Zscaler",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "last_seen": "2026-12-04",
-  "company_display": "Zscaler",
-  "about": "",
-  "signals": [],
-  "id": "fc33f3883806",
-  "score": 26,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
-  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -13999,7 +14106,7 @@
   "company_display": "Prendiodbaprendiobioprocure",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-04T11:11:48.903173+00:00",
   "fit_tags": [
    [
