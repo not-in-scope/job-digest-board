@@ -665,6 +665,108 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager - Fraud",
+  "company": "mercury",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T18:33:54+00:00",
+  "source": "wwr",
+  "company_name": "Mercury",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Mercury",
+  "about": "",
+  "signals": [],
+  "id": "605222a37157",
+  "score": 34,
+  "role10": 0,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Steve Wu is Product Lead; banking with real product craft",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=605222a37157&co=Mercury&ti=Senior%20Product%20Manager%20-%20Fraud",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=605222a37157&co=Mercury&ti=Senior%20Product%20Manager%20-%20Fraud",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Mercury&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager - Business Lending",
+  "company": "mercury",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T06:04:02+00:00",
+  "source": "wwr",
+  "company_name": "Mercury",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Mercury",
+  "about": "",
+  "signals": [],
+  "id": "d1b8cd6aade5",
+  "score": 34,
+  "role10": 0,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Steve Wu is Product Lead; banking with real product craft",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d1b8cd6aade5&co=Mercury&ti=Senior%20Product%20Manager%20-%20Business%20Lending",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d1b8cd6aade5&co=Mercury&ti=Senior%20Product%20Manager%20-%20Business%20Lending",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Mercury&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Leads strategy for the Data Catalog and asset management: lineage, observability, auditing, and governance metadata.",
   "bucket": "Seattle",
@@ -2933,72 +3035,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dave&network=%5B%22S%22%5D"
  },
  {
-  "about": "At Vanta, our mission is to help businesses earn and prove trust.",
-  "blurb": "Owns org units: the enterprise object model, permissions, roll-up reporting, and agent-first workflows.",
-  "bucket": "Remote (US)",
-  "comp": "$207K \u2013 $244K",
-  "company": "vanta",
-  "company_display": "Vanta",
-  "company_line": "Compliance automation; his Amazon ops-risk-compliance PM maps directly (Lenny 100)",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T20:46:43.495484+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Compliance data platform, audit trails",
-    "hi"
-   ],
-   [
-    "Remote US, $207-244K",
-    "hi"
-   ],
-   [
-    "Wants LLM evals; he has LLM pipelines",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "169de665ec24",
-  "last_seen": "2026-12-05",
-  "location": "Remote U.S. / Remote",
-  "posted": "2026-11-05T18:42:13.290000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 55,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 target company +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-05T22:46:15Z",
-   "company": "Vanta sells compliance automation software that helps companies prove security and regulatory compliance.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns org units: the enterprise object model, permissions, roll-up reporting, and agent-first workflows.",
-   "source": "posting",
-   "why": [
-    "Compliance data platform, audit trails",
-    "Remote US, $207-244K",
-    "Wants LLM evals; he has LLM pipelines"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Senior Product Manager, Organizational Units",
-  "url": "https://jobs.ashbyhq.com/vanta/82dd0fed-120e-4983-a1ae-676ae355cea8",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=169de665ec24&co=Vanta&ti=Senior%20Product%20Manager%2C%20Organizational%20Units",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=169de665ec24&co=Vanta&ti=Senior%20Product%20Manager%2C%20Organizational%20Units",
-  "company_about": "Vanta sells compliance automation software that helps companies prove security and regulatory compliance.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Vanta&network=%5B%22S%22%5D"
- },
- {
   "about": "Our mission is to make excellent healthcare affordable and attainable for everyone.",
   "blurb": "Owns provider profile and ad products from MVP to commercial, incl. HIPAA and price transparency.",
   "bucket": "Remote (US)",
@@ -3099,6 +3135,7 @@
   "hidden": false,
   "id": "c6cf1d9bbce5",
   "last_seen": "2026-12-05",
+  "liked": true,
   "location": "USA - Remote",
   "posted": "2026-12-05T03:46:48.025923+00:00",
   "role10": 4,
@@ -3111,6 +3148,8 @@
    "platform"
   ],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-05T10:09:42.151Z",
   "summary": {
    "at": "2026-12-05T14:46:23Z",
    "company": "Workiva sells a cloud platform for financial reporting, audit and sustainability disclosure, used by much of the Fortune 1000.",
@@ -3130,9 +3169,6 @@
   "tier": "good",
   "title": "Principal AI Platform Product Manager",
   "url": "https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-05T10:09:42.151Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "company_about": "Workiva sells SaaS that finance, audit and sustainability teams use to prepare SEC filings, ESG reports and controls evidence. Revenue is subscriptions. It competes with Donnelley Financial, Diligent and OneStream, and on ESG with Persefoni and Watershed.",
@@ -5972,6 +6008,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Chainguard&network=%5B%22S%22%5D"
  },
  {
+  "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
+  "blurb": "Owns roadmap and commercialization of the Altera genomic profiling product line.",
+  "bucket": "Remote (US)",
+  "comp": "$151\u2013186K",
+  "company": "natera",
+  "company_display": "Natera",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-27T18:52:03.542011+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Lab/diagnostic product, not data platform",
+    "hi"
+   ],
+   [
+    "Life-science background expected",
+    "hi"
+   ],
+   [
+    "$151-186K, below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "26f3676c2cf5",
+  "last_seen": "2026-12-05",
+  "location": "US Remote",
+  "posted": "2026-12-04T16:39:04-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 41,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "sector": "health",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-27T22:46:22Z",
+   "company": "Natera is a genomic testing company; this role covers its Altera oncology profiling line.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap and commercialization of the Altera genomic profiling product line.",
+   "source": "posting",
+   "why": [
+    "Lab/diagnostic product, not data platform",
+    "Life-science background expected",
+    "$151-186K, below target"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Sr Product Manager",
+  "url": "https://job-boards.greenhouse.io/natera/jobs/6225774004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=26f3676c2cf5&co=Natera&ti=Sr%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=26f3676c2cf5&co=Natera&ti=Sr%20Product%20Manager",
+  "company_about": "Natera is a genomic testing company; this role covers its Altera oncology profiling line.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Natera&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
   "blurb": "Data product partner for Spend: shapes the data roadmap, defines metrics, and routes work to data crafts. A partner role, not a classic PM.",
   "bucket": "Remote (US)",
@@ -6431,71 +6532,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
  },
  {
-  "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
-  "blurb": "Owns roadmap and commercialization of the Altera genomic profiling product line.",
-  "bucket": "Remote (US)",
-  "comp": "$151\u2013186K",
-  "company": "natera",
-  "company_display": "Natera",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-27T18:52:03.542011+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Lab/diagnostic product, not data platform",
-    "hi"
-   ],
-   [
-    "Life-science background expected",
-    "hi"
-   ],
-   [
-    "$151-186K, below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "26f3676c2cf5",
-  "last_seen": "2026-12-05",
-  "location": "US Remote",
-  "posted": "2026-11-05T18:51:48-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 41,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "health",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-27T22:46:22Z",
-   "company": "Natera is a genomic testing company; this role covers its Altera oncology profiling line.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap and commercialization of the Altera genomic profiling product line.",
-   "source": "posting",
-   "why": [
-    "Lab/diagnostic product, not data platform",
-    "Life-science background expected",
-    "$151-186K, below target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr Product Manager",
-  "url": "https://job-boards.greenhouse.io/natera/jobs/6250660004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=26f3676c2cf5&co=Natera&ti=Sr%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=26f3676c2cf5&co=Natera&ti=Sr%20Product%20Manager",
-  "company_about": "Natera is a genomic testing company; this role covers its Altera oncology profiling line.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Natera&network=%5B%22S%22%5D"
- },
- {
   "about": "At Snowflake, we are powering the era of the agentic enterprise.",
   "blurb": "Owns the SPCS compute roadmap: instances (CPU/ARM/GPU), storage, GA launch bar, and unit economics.",
   "bucket": "Seattle",
@@ -6695,6 +6731,110 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4734664f7756&co=Reddit&ti=Senior%20Product%20Manager%2C%20Finance%20Technology%20%28Procure-to-Pay%20%26%20Record-to-Report%29",
   "company_about": "Reddit is a social platform with ~130M daily users; this is its Finance Applications team.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager",
+  "company": "mavenclinic",
+  "location": "San Francisco, CA; Remote, US",
+  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002",
+  "posted": "2026-12-05T13:48:25-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "health",
+  "blurb": "Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) \u2026",
+  "role_pts": 6,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Maven Clinic",
+  "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
+  "signals": [
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "248f9183d1bc",
+  "score": 38,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 6",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=248f9183d1bc&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=248f9183d1bc&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
+  "company_about": "Thank you for your interest in Maven Clinic!",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager, AI Platform",
+  "company": "raydar",
+  "location": "San Francisco, California, United States",
+  "url": "https://apply.workable.com/j/9D581EED90",
+  "posted": "2026-12-05T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Raydar",
+  "about": "",
+  "signals": [
+   "ai",
+   "platform"
+  ],
+  "id": "02735e8a9ca4",
+  "score": 38,
+  "role10": 4,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "platform",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=02735e8a9ca4&co=Raydar&ti=Principal%20Product%20Manager%2C%20AI%20Platform",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=02735e8a9ca4&co=Raydar&ti=Principal%20Product%20Manager%2C%20AI%20Platform",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -7416,6 +7556,241 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Public Sector",
+  "company": "anthropic",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T18:33:54+00:00",
+  "source": "wwr",
+  "company_name": "Anthropic",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Anthropic",
+  "about": "",
+  "signals": [],
+  "id": "d1dec079beeb",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
+  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Forward Deployed Product Manager, Manufacturing",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T18:33:38+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "6a6c17704c8d",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Forward Deployed Product Manager, Life Sciences",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T18:33:38+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "d35560ceb48d",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Forward Deployed Product Manager, Healthcare",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T06:03:01+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "19493cd11bae",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Forward Deployed Product Manager, Financial Services",
+  "company": "glean",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T06:02:56+00:00",
+  "source": "wwr",
+  "company_name": "Glean",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Glean",
+  "about": "",
+  "signals": [],
+  "id": "d16a0f2b75c9",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9917,73 +10292,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Valon&network=%5B%22S%22%5D"
  },
  {
-  "about": "We\u2019re Changing the PropTech Industry We\u2019re a profitable, growth-stage company building industry-leading martech and data products for the PropTech space.",
-  "blurb": "Leads a 0-to-1 AI-native product line: model placement, eval frameworks, guardrails, and data foundation.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "apartmentiq",
-  "company_display": "Apartmentiq",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T20:46:43.495484+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "0-to-1, evals, data foundation",
-    "hi"
-   ],
-   [
-    "Remote; Staff level, 8+ yrs",
-    "hi"
-   ],
-   [
-    "PropTech, no energy axis; no comp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "230afd57572e",
-  "last_seen": "2026-12-05",
-  "location": "Remote",
-  "posted": "2026-11-05T09:59:09-05:00",
-  "role10": 4,
-  "role_pts": 22,
-  "score": 32,
-  "score_why": "unknown sector 10 \u00b7 role match 22",
-  "sector": "",
-  "signals": [
-   "energy",
-   "data platform",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-05T22:46:15Z",
-   "company": "ApartmentIQ is a profitable ~100-person PropTech data platform covering 40M multifamily units; raised $30MM+.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Leads a 0-to-1 AI-native product line: model placement, eval frameworks, guardrails, and data foundation.",
-   "source": "posting",
-   "why": [
-    "0-to-1, evals, data foundation",
-    "Remote; Staff level, 8+ yrs",
-    "PropTech, no energy axis; no comp"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Agentic Workflows",
-  "url": "https://job-boards.greenhouse.io/apartmentiq/jobs/8355574",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=230afd57572e&co=Apartmentiq&ti=Staff%20Product%20Manager%2C%20Agentic%20Workflows",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=230afd57572e&co=Apartmentiq&ti=Staff%20Product%20Manager%2C%20Agentic%20Workflows",
-  "company_about": "ApartmentIQ is a profitable ~100-person PropTech data platform covering 40M multifamily units; raised $30MM+.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Apartmentiq&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
   "bucket": "Remote (US)",
@@ -10970,74 +11278,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5b501dd6e1f5&co=Pointclickcare&ti=Senior%20Product%20Manager%20%E2%80%93%20Agentic%20Platform",
   "company_about": "PointClickCare is a privately held health tech company serving 30,000+ long-term care providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM for international platform and globalization (title only).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "clio",
-  "company_display": "Clio",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T20:46:43.495484+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Platform PM, but localization focus",
-    "hi"
-   ],
-   [
-    "Remote NY/NJ/PA; no stated comp",
-    "hi"
-   ],
-   [
-    "Legal SaaS, no data or energy axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c151d677fe68",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "New York / Remote - PA / Remote - NJ / Remote - NY, USA",
-  "posted": "2026-11-05T20:48:34.705632+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 28,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "platform"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-12-01T15:58:57.869046+00:00",
-  "summary": {
-   "at": "2026-11-05T22:46:15Z",
-   "company": "Clio makes legal practice management software; the posting text was unavailable.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM for international platform and globalization (title only).",
-   "source": "fallback",
-   "why": [
-    "Platform PM, but localization focus",
-    "Remote NY/NJ/PA; no stated comp",
-    "Legal SaaS, no data or energy axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager,  International Platform and Globalization",
-  "url": "https://clio.wd3.myworkdayjobs.com/en-US/cliocareersite/job/New-York/Senior-Product-Manager---International-Platform-and-Globalization_REQ-5610",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c151d677fe68&co=Clio&ti=Senior%20Product%20Manager%2C%20%20International%20Platform%20and%20Globalization",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c151d677fe68&co=Clio&ti=Senior%20Product%20Manager%2C%20%20International%20Platform%20and%20Globalization",
-  "company_about": "Clio makes legal practice management software; the posting text was unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Clio&network=%5B%22S%22%5D"
  },
  {
   "about": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees \u2026",
@@ -13643,69 +13883,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns the rebuild of revenue cycle foundations: financial record, census, payer management, transactions.",
-  "bucket": "Remote (US)",
-  "comp": "$156\u2013195K",
-  "company": "pointclickcare",
-  "company_display": "Pointclickcare",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-05T20:46:43.495484+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Ledger/transaction rebuild, like EAC",
-    "hi"
-   ],
-   [
-    "Needs 10+ yrs and health tech",
-    "hi"
-   ],
-   [
-    "Remote US, $156-195K is low",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "160e91cf584d",
-  "last_seen": "2026-12-05",
-  "location": "Remote, USA",
-  "posted": "2026-11-05T18:26:37.033000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-11-05T22:46:15Z",
-   "company": "PointClickCare is a privately held health tech firm with an EHR platform for senior care, 30,000+ provider orgs.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the rebuild of revenue cycle foundations: financial record, census, payer management, transactions.",
-   "source": "posting",
-   "why": [
-    "Ledger/transaction rebuild, like EAC",
-    "Needs 10+ yrs and health tech",
-    "Remote US, $156-195K is low"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Revenue Cycle Management",
-  "url": "https://jobs.lever.co/pointclickcare/c28f5039-42db-48e6-b421-7600b4811895",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=160e91cf584d&co=Pointclickcare&ti=Principal%20Product%20Manager%2C%20Revenue%20Cycle%20Management",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=160e91cf584d&co=Pointclickcare&ti=Principal%20Product%20Manager%2C%20Revenue%20Cycle%20Management",
-  "company_about": "PointClickCare is a privately held health tech firm with an EHR platform for senior care, 30,000+ provider orgs.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Owns product performance measurement and experimentation for professional trading features.",
   "bucket": "SF / Bay",
   "comp": null,
@@ -14410,6 +14587,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager- Clinical Intelligence",
+  "company": "reveleer",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-05T16:20:06+00:00",
+  "source": "wwr",
+  "company_name": "Reveleer",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "last_seen": "2026-12-05",
+  "company_display": "Reveleer",
+  "about": "",
+  "signals": [],
+  "id": "083056e676eb",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=083056e676eb&co=Reveleer&ti=Senior%20Product%20Manager-%20Clinical%20Intelligence",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=083056e676eb&co=Reveleer&ti=Senior%20Product%20Manager-%20Clinical%20Intelligence",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Reveleer&network=%5B%22S%22%5D"
  },
  {
   "about": "",
