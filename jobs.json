@@ -665,105 +665,133 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager - Fraud",
-  "company": "mercury",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T18:33:54+00:00",
-  "source": "wwr",
-  "company_name": "Mercury",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Mercury",
   "about": "",
-  "signals": [],
-  "id": "605222a37157",
-  "score": 34,
-  "role10": 0,
-  "tier": "network",
-  "target": "b",
+  "blurb": "Owns fraud tooling: holds, limits, locks and closures that protect customers without adding friction.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "mercury",
+  "company_display": "Mercury",
   "company_line": "Steve Wu is Product Lead; banking with real product craft",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "Mercury",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Regulated financial data",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "Risk/compliance-adjacent",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+    "No climate or public-good tie",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "605222a37157",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T18:33:54+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Mercury is a fintech offering business banking to startups.",
+   "context": "Mercury sells business banking and finance software to startups, with accounts held at partner banks; revenue is mostly interchange and deposit income. It competes with SVB/First Citizens, Brex, Ramp and Relay.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns fraud tooling: holds, limits, locks and closures that protect customers without adding friction.",
+   "source": "fallback",
+   "why": [
+    "Regulated financial data",
+    "Risk/compliance-adjacent",
+    "No climate or public-good tie"
+   ]
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Senior Product Manager - Fraud",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=605222a37157&co=Mercury&ti=Senior%20Product%20Manager%20-%20Fraud",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=605222a37157&co=Mercury&ti=Senior%20Product%20Manager%20-%20Fraud",
-  "company_about": "",
+  "company_about": "Mercury sells business banking and finance software to startups, with accounts held at partner banks; revenue is mostly interchange and deposit income. It competes with SVB/First Citizens, Brex, Ramp and Relay.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mercury&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager - Business Lending",
-  "company": "mercury",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T06:04:02+00:00",
-  "source": "wwr",
-  "company_name": "Mercury",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Mercury",
   "about": "",
-  "signals": [],
-  "id": "d1b8cd6aade5",
-  "score": 34,
-  "role10": 0,
-  "tier": "network",
-  "target": "b",
+  "blurb": "Owns Mercury's business lending product line.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "mercury",
+  "company_display": "Mercury",
   "company_line": "Steve Wu is Product Lead; banking with real product craft",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "Mercury",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
   "fit_tags": [
    [
-    "datainfra",
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Credit product, not data platform",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "No energy/climate axis",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+    "Regulated but consumer-finance flavor",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "d1b8cd6aade5",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T06:04:02+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Mercury is a fintech offering business banking to startups.",
+   "context": "Mercury sells business banking and finance software to startups, with accounts held at partner banks; revenue is mostly interchange and deposit income. It competes with SVB/First Citizens, Brex, Ramp and Relay.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Mercury's business lending product line.",
+   "source": "fallback",
+   "why": [
+    "Credit product, not data platform",
+    "No energy/climate axis",
+    "Regulated but consumer-finance flavor"
+   ]
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Senior Product Manager - Business Lending",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d1b8cd6aade5&co=Mercury&ti=Senior%20Product%20Manager%20-%20Business%20Lending",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d1b8cd6aade5&co=Mercury&ti=Senior%20Product%20Manager%20-%20Business%20Lending",
-  "company_about": "",
+  "company_about": "Mercury sells business banking and finance software to startups, with accounts held at partner banks; revenue is mostly interchange and deposit income. It competes with SVB/First Citizens, Brex, Ramp and Relay.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mercury&network=%5B%22S%22%5D"
  },
  {
@@ -3035,75 +3063,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dave&network=%5B%22S%22%5D"
  },
  {
-  "about": "Our mission is to make excellent healthcare affordable and attainable for everyone.",
-  "blurb": "Owns provider profile and ad products from MVP to commercial, incl. HIPAA and price transparency.",
-  "bucket": "Remote (US)",
-  "comp": "$200\u2013220K",
-  "company": "sidecarhealth",
-  "company_display": "Sidecarhealth",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-06T02:45:03.573524+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Adtech/marketplace, not data platform",
-    "hi"
-   ],
-   [
-    "Regulated health data, 0-to-1",
-    "hi"
-   ],
-   [
-    "CA/WA/OR only; $200-220K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "d13bd3fbbf6a",
-  "last_seen": "2026-12-05",
-  "liked": true,
-  "location": "Remote",
-  "posted": "2026-11-05T17:07:57-05:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 55,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-06T03:50:45.546Z",
-  "summary": {
-   "at": "2026-11-06T13:46:37Z",
-   "company": "Health insurer with transparent pricing for members; building a provider marketplace platform.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns provider profile and ad products from MVP to commercial, incl. HIPAA and price transparency.",
-   "source": "posting",
-   "why": [
-    "Adtech/marketplace, not data platform",
-    "Regulated health data, 0-to-1",
-    "CA/WA/OR only; $200-220K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Lead Product Manager, Marketplace AdTech",
-  "url": "https://job-boards.greenhouse.io/sidecarhealth/jobs/6240909004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d13bd3fbbf6a&co=Sidecarhealth&ti=Lead%20Product%20Manager%2C%20Marketplace%20AdTech",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d13bd3fbbf6a&co=Sidecarhealth&ti=Lead%20Product%20Manager%2C%20Marketplace%20AdTech",
-  "company_about": "Health insurer with transparent pricing for members; building a provider marketplace platform.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sidecarhealth&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns shared AI platform primitives (retrieval, agent runtime, LLM gateway, evals, audit trail) that Workiva's AI products are built on.",
   "bucket": "Remote (US)",
@@ -3112,7 +3071,7 @@
   "company_display": "Workiva",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
@@ -3657,7 +3616,7 @@
   "company_display": "Branch Energy",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
@@ -3920,6 +3879,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Snowflake, we are powering the era of the agentic enterprise.",
+  "blurb": "Owns the full lifecycle roadmap for database and SaaS connectors that replicate data into Snowflake.",
+  "bucket": "Seattle",
+  "comp": "$236K \u2013 $339.2K",
+  "company": "snowflake",
+  "company_display": "Snowflake",
+  "company_line": "Data cloud; open PM roles in dev platform/Snowpark match his data-infra background",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-13T20:37:15.708985+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Data platform, ingestion like ADELIA",
+    "hi"
+   ],
+   [
+    "Bellevue, $236K-$339K base",
+    "hi"
+   ],
+   [
+    "Senior PM, no energy/compliance axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "754210118d03",
+  "last_seen": "2026-11-24",
+  "location": "US-WA-Bellevue",
+  "posted": "2026-11-13T18:02:57.656000+00:00",
+  "role10": 3,
+  "role_pts": 16,
+  "score": 52,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 16 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "data platform",
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-13T23:46:56Z",
+   "company": "Snowflake: cloud data platform; Openflow is its managed data integration service built on Apache NiFi.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the full lifecycle roadmap for database and SaaS connectors that replicate data into Snowflake.",
+   "source": "posting",
+   "why": [
+    "Data platform, ingestion like ADELIA",
+    "Bellevue, $236K-$339K base",
+    "Senior PM, no energy/compliance axis"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Senior Product Manager - Openflow",
+  "url": "https://jobs.ashbyhq.com/snowflake/61d48d79-aeb8-45fb-806a-5b6e9f625de7",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=754210118d03&co=Snowflake&ti=Senior%20Product%20Manager%20-%20Openflow",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=754210118d03&co=Snowflake&ti=Senior%20Product%20Manager%20-%20Openflow",
+  "company_about": "Snowflake: cloud data platform; Openflow is its managed data integration service built on Apache NiFi.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Ibotta is seeking a Senior Product Manager, Market Insights to join our team and contribute to our mission to Make Every Purchase Rewarding.",
   "blurb": "Owns market-insights products that size sales opportunities for sellers from shopper and retail data.",
   "bucket": "Remote (US)",
@@ -4122,73 +4148,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93046cafedb1&co=Betterhelpcom&ti=Principal%20Product%20Manager%2C%20Network%20Economics",
   "company_about": "Online therapy service matching clients with licensed therapists across US states and insurance plans.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Betterhelpcom&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Snowflake, we are powering the era of the agentic enterprise.",
-  "blurb": "Owns the full lifecycle roadmap for database and SaaS connectors that replicate data into Snowflake.",
-  "bucket": "Seattle",
-  "comp": "$236K \u2013 $339.2K",
-  "company": "snowflake",
-  "company_display": "Snowflake",
-  "company_line": "Data cloud; open PM roles in dev platform/Snowpark match his data-infra background",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-13T20:37:15.708985+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data platform, ingestion like ADELIA",
-    "hi"
-   ],
-   [
-    "Bellevue, $236K-$339K base",
-    "hi"
-   ],
-   [
-    "Senior PM, no energy/compliance axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "754210118d03",
-  "last_seen": "2026-11-24",
-  "location": "US-WA-Bellevue",
-  "posted": "2026-11-13T18:02:57.656000+00:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 50,
-  "score_why": "datainfra sector 26 \u00b7 role match 16 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [
-   "data platform",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-13T23:46:56Z",
-   "company": "Snowflake: cloud data platform; Openflow is its managed data integration service built on Apache NiFi.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the full lifecycle roadmap for database and SaaS connectors that replicate data into Snowflake.",
-   "source": "posting",
-   "why": [
-    "Data platform, ingestion like ADELIA",
-    "Bellevue, $236K-$339K base",
-    "Senior PM, no energy/compliance axis"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Senior Product Manager - Openflow",
-  "url": "https://jobs.ashbyhq.com/snowflake/61d48d79-aeb8-45fb-806a-5b6e9f625de7",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=754210118d03&co=Snowflake&ti=Senior%20Product%20Manager%20-%20Openflow",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=754210118d03&co=Snowflake&ti=Senior%20Product%20Manager%20-%20Openflow",
-  "company_about": "Snowflake: cloud data platform; Openflow is its managed data integration service built on Apache NiFi.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
  },
  {
   "about": "We are always looking for people who will bring something new to the table!",
@@ -4594,6 +4553,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
+  "bucket": "SF / Bay",
+  "comp": "$160K \u2013 $262.5K",
+  "company": "temporal",
+  "company_display": "Temporal",
+  "company_line": "SEATTLE; durable-execution platform for developers",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "audit trail and policy governance",
+    "hi"
+   ],
+   [
+    "developer platform, Staff level",
+    "hi"
+   ],
+   [
+    "SF or Remote, $160-262K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "13b9c0f38157",
+  "last_seen": "2026-12-05",
+  "location": "San Francisco, California / Remote",
+  "posted": "2026-12-01T02:18:53.708000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 48,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 12 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
+   "source": "posting",
+   "why": [
+    "audit trail and policy governance",
+    "developer platform, Staff level",
+    "SF or Remote, $160-262K"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Staff Product Manager, Agent Actions & Policy",
+  "url": "https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
+  "company_about": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We\u2019re a leader in analytics with over 29,000 customers and $277M invested from prominent investors: like Andreessen-Horowitz, Sequoia, YC, and, most recently, Bain Capital.",
   "blurb": "Owns AI infrastructure: MCP stack, context engine, evals framework, prompt infra, AI compliance.",
   "bucket": "SF / Bay",
@@ -4795,6 +4820,72 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4ae24fcdbdd3&co=LangChain&ti=Product%20Manager%2C%20Monetization%20",
   "company_about": "LangChain, maker of open-source agent tooling and the LangSmith platform; $460M raised, $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=LangChain&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered \u2026",
+  "blurb": "Owns Astro Private Cloud: managed Airflow inside regulated customers' locked-down or air-gapped infra.",
+  "bucket": "SF / Bay",
+  "comp": "$230\u2013300K",
+  "company": "astronomer",
+  "company_display": "Astronomer",
+  "company_line": "Airflow orchestration \u2014 the pipes he built at Amazon",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-14T02:38:11.503281+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Data platform, regulated customers",
+    "hi"
+   ],
+   [
+    "Staff level, $230-300K",
+    "hi"
+   ],
+   [
+    "SF hybrid or Remote; infra-heavy",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "09c25e0a7f7a",
+  "last_seen": "2026-12-05",
+  "location": "San Francisco or New York (Hybrid) / Remote",
+  "posted": "2026-11-13T20:53:59.170000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 48,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 12 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-14T14:46:12Z",
+   "company": "Astronomer makes Astro, managed Apache Airflow data orchestration used by 900+ enterprises.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Astro Private Cloud: managed Airflow inside regulated customers' locked-down or air-gapped infra.",
+   "source": "posting",
+   "why": [
+    "Data platform, regulated customers",
+    "Staff level, $230-300K",
+    "SF hybrid or Remote; infra-heavy"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Staff Product Manager",
+  "url": "https://jobs.ashbyhq.com/astronomer/132a4732-ee65-4879-a445-98407aa26870",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=09c25e0a7f7a&co=Astronomer&ti=Staff%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=09c25e0a7f7a&co=Astronomer&ti=Staff%20Product%20Manager",
+  "company_about": "Astronomer makes Astro, managed Apache Airflow data orchestration used by 900+ enterprises.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Astronomer&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -5147,7 +5238,7 @@
   "company_display": "Branch Energy",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
@@ -5204,138 +5295,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
   "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
-  "bucket": "SF / Bay",
-  "comp": "$160K \u2013 $262.5K",
-  "company": "temporal",
-  "company_display": "Temporal",
-  "company_line": "SEATTLE; durable-execution platform for developers",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "audit trail and policy governance",
-    "hi"
-   ],
-   [
-    "developer platform, Staff level",
-    "hi"
-   ],
-   [
-    "SF or Remote, $160-262K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "13b9c0f38157",
-  "last_seen": "2026-12-05",
-  "location": "San Francisco, California / Remote",
-  "posted": "2026-12-01T02:18:53.708000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 46,
-  "score_why": "datainfra sector 26 \u00b7 role match 12 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Defines allow/deny/approval policy controls and audit evidence for actions AI agents take.",
-   "source": "posting",
-   "why": [
-    "audit trail and policy governance",
-    "developer platform, Staff level",
-    "SF or Remote, $160-262K"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Staff Product Manager, Agent Actions & Policy",
-  "url": "https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
-  "company_about": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
- },
- {
-  "about": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered \u2026",
-  "blurb": "Owns Astro Private Cloud: managed Airflow inside regulated customers' locked-down or air-gapped infra.",
-  "bucket": "SF / Bay",
-  "comp": "$230\u2013300K",
-  "company": "astronomer",
-  "company_display": "Astronomer",
-  "company_line": "Airflow orchestration \u2014 the pipes he built at Amazon",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-14T02:38:11.503281+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data platform, regulated customers",
-    "hi"
-   ],
-   [
-    "Staff level, $230-300K",
-    "hi"
-   ],
-   [
-    "SF hybrid or Remote; infra-heavy",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "09c25e0a7f7a",
-  "last_seen": "2026-12-05",
-  "location": "San Francisco or New York (Hybrid) / Remote",
-  "posted": "2026-11-13T20:53:59.170000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 46,
-  "score_why": "datainfra sector 26 \u00b7 role match 12 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-14T14:46:12Z",
-   "company": "Astronomer makes Astro, managed Apache Airflow data orchestration used by 900+ enterprises.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Astro Private Cloud: managed Airflow inside regulated customers' locked-down or air-gapped infra.",
-   "source": "posting",
-   "why": [
-    "Data platform, regulated customers",
-    "Staff level, $230-300K",
-    "SF hybrid or Remote; infra-heavy"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Staff Product Manager",
-  "url": "https://jobs.ashbyhq.com/astronomer/132a4732-ee65-4879-a445-98407aa26870",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=09c25e0a7f7a&co=Astronomer&ti=Staff%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=09c25e0a7f7a&co=Astronomer&ti=Staff%20Product%20Manager",
-  "company_about": "Astronomer makes Astro, managed Apache Airflow data orchestration used by 900+ enterprises.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Astronomer&network=%5B%22S%22%5D"
  },
  {
   "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
@@ -5535,6 +5494,399 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
   "company_about": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Customer-embedded PM shaping Glean deployments for manufacturing accounts.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Forward-deployed, customer-facing",
+    "hi"
+   ],
+   [
+    "Remote: 'anywhere', US unclear",
+    "hi"
+   ],
+   [
+    "No energy/grid axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6a6c17704c8d",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T18:33:38+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Glean is a Work AI platform: enterprise search, assistant and agents.",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Customer-embedded PM shaping Glean deployments for manufacturing accounts.",
+   "source": "fallback",
+   "why": [
+    "Forward-deployed, customer-facing",
+    "Remote: 'anywhere', US unclear",
+    "No energy/grid axis"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Manufacturing",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Customer-embedded PM shaping Glean deployments for life-sciences accounts.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Forward-deployed, customer-facing",
+    "hi"
+   ],
+   [
+    "Remote: 'anywhere', US unclear",
+    "hi"
+   ],
+   [
+    "No energy/grid axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "d35560ceb48d",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T18:33:38+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Glean is a Work AI platform: enterprise search, assistant and agents.",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Customer-embedded PM shaping Glean deployments for life-sciences accounts.",
+   "source": "fallback",
+   "why": [
+    "Forward-deployed, customer-facing",
+    "Remote: 'anywhere', US unclear",
+    "No energy/grid axis"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Life Sciences",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Customer-embedded PM shaping Glean deployments for healthcare accounts.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Forward-deployed, customer-facing",
+    "hi"
+   ],
+   [
+    "Remote: 'anywhere', US unclear",
+    "hi"
+   ],
+   [
+    "No energy/grid axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "19493cd11bae",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T06:03:01+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Glean is a Work AI platform: enterprise search, assistant and agents.",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Customer-embedded PM shaping Glean deployments for healthcare accounts.",
+   "source": "fallback",
+   "why": [
+    "Forward-deployed, customer-facing",
+    "Remote: 'anywhere', US unclear",
+    "No energy/grid axis"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Healthcare",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Customer-embedded PM shaping Glean deployments for financial-services accounts.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Forward-deployed, customer-facing",
+    "hi"
+   ],
+   [
+    "Regulated-industry customers",
+    "hi"
+   ],
+   [
+    "Remote: 'anywhere', US unclear",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "d16a0f2b75c9",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T06:02:56+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Glean is a Work AI platform: enterprise search, assistant and agents.",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Customer-embedded PM shaping Glean deployments for financial-services accounts.",
+   "source": "fallback",
+   "why": [
+    "Forward-deployed, customer-facing",
+    "Regulated-industry customers",
+    "Remote: 'anywhere', US unclear"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Financial Services",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-05T22:27:05.264Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) to large companies on per-seat SaaS contracts. It competes with Microsoft Copilot, Google Gemini Enterprise and Moveworks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "consumer/retail, no domain axis",
+    "hi"
+   ],
+   [
+    "target company, remote",
+    "hi"
+   ],
+   [
+    "posting text unavailable",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "3d9ae2365d78",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-04T18:32:20+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
+   "source": "fallback",
+   "why": [
+    "consumer/retail, no domain axis",
+    "target company, remote",
+    "posting text unavailable"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager, Consumer & Retail",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "glean",
+  "company_display": "Glean",
+  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
+  "company_name": "Glean",
+  "emailed": true,
+  "first_seen": "2026-12-04T21:34:54.312260+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "no domain axis visible",
+    "hi"
+   ],
+   [
+    "target company, remote",
+    "hi"
+   ],
+   [
+    "posting text unavailable",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "9ade2afd8c10",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-04T18:32:18+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 44,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-04T23:46:14Z",
+   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
+   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
+   "source": "fallback",
+   "why": [
+    "no domain axis visible",
+    "target company, remote",
+    "posting text unavailable"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Forward Deployed Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
+  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -6008,6 +6360,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Chainguard&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Snowflake, we are powering the era of the agentic enterprise.",
+  "blurb": "Owns the SPCS compute roadmap: instances (CPU/ARM/GPU), storage, GA launch bar, and unit economics.",
+  "bucket": "Seattle",
+  "comp": "$200K \u2013 $287.5K",
+  "company": "snowflake",
+  "company_display": "Snowflake",
+  "company_line": "Data cloud; open PM roles in dev platform/Snowpark match his data-infra background",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-08T01:44:06.343461+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Data platform, 0-to-1 scope fit",
+    "hi"
+   ],
+   [
+    "Infra/container depth he lacks",
+    "hi"
+   ],
+   [
+    "Bellevue/remote hybrid; $200-287K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7331775c40ce",
+  "last_seen": "2026-12-05",
+  "location": "US-CA-Menlo Park / US-WA-Bellevue / Remote",
+  "posted": "2026-11-07T19:41:13.774000+00:00",
+  "role10": 1,
+  "role_pts": 6,
+  "score": 42,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 6 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-08T13:45:48Z",
+   "company": "Snowflake, the cloud data platform; this team runs Snowpark Container Services, its container compute layer.",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the SPCS compute roadmap: instances (CPU/ARM/GPU), storage, GA launch bar, and unit economics.",
+   "source": "posting",
+   "why": [
+    "Data platform, 0-to-1 scope fit",
+    "Infra/container depth he lacks",
+    "Bellevue/remote hybrid; $200-287K"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Senior Product Manager: Extensible Compute",
+  "url": "https://jobs.ashbyhq.com/snowflake/ba140960-361c-4357-8a8e-e4825f0d200b",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7331775c40ce&co=Snowflake&ti=Senior%20Product%20Manager%3A%20Extensible%20Compute",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7331775c40ce&co=Snowflake&ti=Senior%20Product%20Manager%3A%20Extensible%20Compute",
+  "company_about": "Snowflake, the cloud data platform; this team runs Snowpark Container Services, its container compute layer.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
   "blurb": "Owns roadmap and commercialization of the Altera genomic profiling product line.",
   "bucket": "Remote (US)",
@@ -6467,137 +6885,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
-  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "blurb": "Owns the patient iOS/Android app and web portal as home base, incl. first Android app.",
-  "bucket": "Remote (US)",
-  "comp": "$221K \u2013 $331.5K",
-  "company": "headway",
-  "company_display": "Headway",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-06T02:45:03.573524+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Consumer app UX, no data axis",
-    "hi"
-   ],
-   [
-    "Health-access mission",
-    "hi"
-   ],
-   [
-    "$221-331K, Remote US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "06f16771f6fe",
-  "last_seen": "2026-12-02",
-  "location": "Remote",
-  "posted": "2026-11-05T23:37:54.013000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 41,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "health",
-  "signals": [
-   "compliance"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-06T13:46:37Z",
-   "company": "Series D mental health platform ($325M+ raised); insurance billing for 90K+ providers, 2.6M patients.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the patient iOS/Android app and web portal as home base, incl. first Android app.",
-   "source": "posting",
-   "why": [
-    "Consumer app UX, no data axis",
-    "Health-access mission",
-    "$221-331K, Remote US"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior / Staff Product Manager, Patient Home Experience",
-  "url": "https://jobs.ashbyhq.com/headway/32fb366c-463d-4541-b8ba-3e79c637caf9",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=06f16771f6fe&co=Headway&ti=Senior%20%2F%20Staff%20Product%20Manager%2C%20Patient%20Home%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=06f16771f6fe&co=Headway&ti=Senior%20%2F%20Staff%20Product%20Manager%2C%20Patient%20Home%20Experience",
-  "company_about": "Series D mental health platform ($325M+ raised); insurance billing for 90K+ providers, 2.6M patients.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Snowflake, we are powering the era of the agentic enterprise.",
-  "blurb": "Owns the SPCS compute roadmap: instances (CPU/ARM/GPU), storage, GA launch bar, and unit economics.",
-  "bucket": "Seattle",
-  "comp": "$200K \u2013 $287.5K",
-  "company": "snowflake",
-  "company_display": "Snowflake",
-  "company_line": "Data cloud; open PM roles in dev platform/Snowpark match his data-infra background",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-08T01:44:06.343461+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Data platform, 0-to-1 scope fit",
-    "hi"
-   ],
-   [
-    "Infra/container depth he lacks",
-    "hi"
-   ],
-   [
-    "Bellevue/remote hybrid; $200-287K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7331775c40ce",
-  "last_seen": "2026-12-05",
-  "location": "US-CA-Menlo Park / US-WA-Bellevue / Remote",
-  "posted": "2026-11-07T19:41:13.774000+00:00",
-  "role10": 1,
-  "role_pts": 6,
-  "score": 40,
-  "score_why": "datainfra sector 26 \u00b7 role match 6 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-08T13:45:48Z",
-   "company": "Snowflake, the cloud data platform; this team runs Snowpark Container Services, its container compute layer.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the SPCS compute roadmap: instances (CPU/ARM/GPU), storage, GA launch bar, and unit economics.",
-   "source": "posting",
-   "why": [
-    "Data platform, 0-to-1 scope fit",
-    "Infra/container depth he lacks",
-    "Bellevue/remote hybrid; $200-287K"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Senior Product Manager: Extensible Compute",
-  "url": "https://jobs.ashbyhq.com/snowflake/ba140960-361c-4357-8a8e-e4825f0d200b",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7331775c40ce&co=Snowflake&ti=Senior%20Product%20Manager%3A%20Extensible%20Compute",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7331775c40ce&co=Snowflake&ti=Senior%20Product%20Manager%3A%20Extensible%20Compute",
-  "company_about": "Snowflake, the cloud data platform; this team runs Snowpark Container Services, its container compute layer.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Snowflake&network=%5B%22S%22%5D"
- },
- {
   "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
   "blurb": "Owns product for Astra OS, covering supply chain data visibility and workflow automation for hospitals.",
   "bucket": "Remote (US)",
@@ -6664,6 +6951,136 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8af2aeeec287&co=Clarium&ti=Senior%20Product%20Manager",
   "company_about": "Hospitals and health systems pay subscriptions for supply chain visibility and automation. Customers named include Yale New Haven, Stanford and Kaiser. It competes with Workday and Oracle supply modules and Vizient-style tooling.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clarium&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
+  "blurb": "Owns roadmap for governing, deploying and observing enterprise AI agents in Hex's analytics platform.",
+  "bucket": "SF / Bay",
+  "comp": "$189K \u2013 $300K",
+  "company": "hex",
+  "company_display": "Hex",
+  "company_line": "Analytics workspace; Lenny-100 product bar + data tooling",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-12T21:01:32.506190+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Data platform + governance fit",
+    "hi"
+   ],
+   [
+    "Remote OK; $189-300K top of target",
+    "hi"
+   ],
+   [
+    "Agent identity/access depth needed",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "40a6020d801f",
+  "last_seen": "2026-12-05",
+  "location": "New York / San Francisco / Remote",
+  "posted": "2026-11-12T18:49:05.941000+00:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 39,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 3 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-12T23:46:26Z",
+   "company": "Hex is a data and analytics platform with AI agents; has raised over $100M.",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap for governing, deploying and observing enterprise AI agents in Hex's analytics platform.",
+   "source": "posting",
+   "why": [
+    "Data platform + governance fit",
+    "Remote OK; $189-300K top of target",
+    "Agent identity/access depth needed"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Product Manager, Agent Governance ",
+  "url": "https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=40a6020d801f&co=Hex&ti=Product%20Manager%2C%20Agent%20Governance%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=40a6020d801f&co=Hex&ti=Product%20Manager%2C%20Agent%20Governance%20",
+  "company_about": "Hex is a data and analytics platform with AI agents; has raised over $100M.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents \u2026",
+  "blurb": "Owns the Application Observability product: traces, profiles, and AI-first investigation workflows.",
+  "bucket": "Remote (US)",
+  "comp": "$167\u2013201K",
+  "company": "grafanalabs",
+  "company_display": "Grafana Labs",
+  "company_line": "Observability data; remote-first; US Staff PM roles appearing",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-09T23:06:48.720267+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Dev-tools observability, no domain",
+    "hi"
+   ],
+   [
+    "Technical platform PM, Remote US",
+    "hi"
+   ],
+   [
+    "$167-201K, near target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f9c98fd622bf",
+  "last_seen": "2026-12-05",
+  "location": "United States (Remote)",
+  "posted": "2026-11-09T15:40:41-05:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 39,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 3 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-11-09T23:46:58Z",
+   "company": "Grafana Labs makes Grafana Cloud, an observability platform; fully remote, well-funded.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Application Observability product: traces, profiles, and AI-first investigation workflows.",
+   "source": "posting",
+   "why": [
+    "Dev-tools observability, no domain",
+    "Technical platform PM, Remote US",
+    "$167-201K, near target"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Senior Product Manager, App o11y | US | Remote",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253290004",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f9c98fd622bf&co=Grafana%20Labs&ti=Senior%20Product%20Manager%2C%20App%20o11y%20%7C%20US%20%7C%20Remote",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f9c98fd622bf&co=Grafana%20Labs&ti=Senior%20Product%20Manager%2C%20App%20o11y%20%7C%20US%20%7C%20Remote",
+  "company_about": "Grafana Labs makes Grafana Cloud, an observability platform; fully remote, well-funded.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Grafana+Labs&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -6733,107 +7150,139 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager",
-  "company": "mavenclinic",
-  "location": "San Francisco, CA; Remote, US",
-  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002",
-  "posted": "2026-12-05T13:48:25-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": null,
-  "bucket": "SF / Bay",
-  "sector": "health",
-  "blurb": "Learn more at mavenclinic.com An award-winning culture working towards an important mission \u2013 Maven Clinic is a recipient of over 30 workplace and innovation awards, including: TIME 100 Most Influential Companies (2023, 2026) Fortune Change the World (2024) \u2026",
-  "role_pts": 6,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Maven Clinic",
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
+  "blurb": "Owns consumer-side weight, hormone and GLP-1 care journeys end to end, execution-heavy.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "mavenclinic",
+  "company_display": "Maven Clinic",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer health, no data axis",
+    "hi"
+   ],
+   [
+    "Remote US",
+    "hi"
+   ],
+   [
+    "Execution-heavy, healthcare depth",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "248f9183d1bc",
+  "last_seen": "2026-12-05",
+  "location": "San Francisco, CA; Remote, US",
+  "posted": "2026-12-05T13:48:25-05:00",
+  "role10": 1,
+  "role_pts": 6,
+  "score": 38,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 6",
+  "sector": "health",
   "signals": [
    "B2B",
    "0\u21921"
   ],
-  "id": "248f9183d1bc",
-  "score": 38,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 6",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Maven Clinic is a virtual women's and family health clinic, raised $425M+, serves 2,300+ employers.",
+   "context": "Maven sells women's and family health programs to employers and health plans, and direct-to-consumer virtual care. Revenue is per-member employer contracts plus consumer payments. It competes with Progyny, Carrot Fertility and Kindbody.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns consumer-side weight, hormone and GLP-1 care journeys end to end, execution-heavy.",
+   "source": "posting",
+   "why": [
+    "Consumer health, no data axis",
+    "Remote US",
+    "Execution-heavy, healthcare depth"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager",
+  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=248f9183d1bc&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=248f9183d1bc&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
-  "company_about": "Thank you for your interest in Maven Clinic!",
+  "company_about": "Maven sells women's and family health programs to employers and health plans, and direct-to-consumer virtual care. Revenue is per-member employer contracts plus consumer payments. It competes with Progyny, Carrot Fertility and Kindbody.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal Product Manager, AI Platform",
-  "company": "raydar",
-  "location": "San Francisco, California, United States",
-  "url": "https://apply.workable.com/j/9D581EED90",
-  "posted": "2026-12-05T00:00:00+00:00",
-  "source": "workable",
-  "company_name": "",
-  "comp": null,
-  "bucket": "SF / Bay",
-  "sector": "",
-  "blurb": "",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Raydar",
   "about": "",
+  "blurb": "Principal-level PM for an AI platform; scope not visible.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "raydar",
+  "company_display": "Raydar",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Posting unreadable",
+    "hi"
+   ],
+   [
+    "SF only, no remote",
+    "hi"
+   ],
+   [
+    "Principal title matches seniority",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "02735e8a9ca4",
+  "last_seen": "2026-12-05",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-05T00:00:00+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 38,
+  "score_why": "unknown sector 10 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
   "signals": [
    "ai",
    "platform"
   ],
-  "id": "02735e8a9ca4",
-  "score": 38,
-  "role10": 4,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "platform",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "workable",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Raydar; posting text unavailable, so what it does is unclear (unclear)",
+   "context": "Posting text could not be retrieved and the company has no homepage on file, so product, buyers and competitors are unknown (unclear).",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Principal-level PM for an AI platform; scope not visible.",
+   "source": "fallback",
+   "why": [
+    "Posting unreadable",
+    "SF only, no remote",
+    "Principal title matches seniority"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal Product Manager, AI Platform",
+  "url": "https://apply.workable.com/j/9D581EED90",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=02735e8a9ca4&co=Raydar&ti=Principal%20Product%20Manager%2C%20AI%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=02735e8a9ca4&co=Raydar&ti=Principal%20Product%20Manager%2C%20AI%20Platform",
-  "company_about": "",
+  "company_about": "Posting text could not be retrieved and the company has no homepage on file, so product, buyers and competitors are unknown (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
  },
  {
@@ -7164,134 +7613,323 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Illumina&network=%5B%22S%22%5D"
  },
  {
-  "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
-  "blurb": "Owns roadmap for governing, deploying and observing enterprise AI agents in Hex's analytics platform.",
+  "about": "",
+  "blurb": "PM for Anthropic's products serving government and public-sector customers.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "anthropic",
+  "company_display": "Anthropic",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "company_name": "Anthropic",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Public-sector mission angle",
+    "hi"
+   ],
+   [
+    "Compliance-heavy buyers",
+    "hi"
+   ],
+   [
+    "Remote scope unclear",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "d1dec079beeb",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-05T18:33:54+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Anthropic is an AI safety and research company that builds the Claude models.",
+   "context": "Anthropic sells Claude through API usage fees and subscriptions to developers, enterprises and governments. It competes with OpenAI, Google DeepMind and Meta. Public Sector sells to government agencies.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "PM for Anthropic's products serving government and public-sector customers.",
+   "source": "fallback",
+   "why": [
+    "Public-sector mission angle",
+    "Compliance-heavy buyers",
+    "Remote scope unclear"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Product Manager, Public Sector",
+  "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
+  "company_about": "Anthropic sells Claude through API usage fees and subscriptions to developers, enterprises and governments. It competes with OpenAI, Google DeepMind and Meta. Public Sector sells to government agencies.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
   "bucket": "SF / Bay",
-  "comp": "$189K \u2013 $300K",
+  "comp": "$160K \u2013 $262.5K",
+  "company": "temporal",
+  "company_display": "Temporal",
+  "company_line": "SEATTLE; durable-execution platform for developers",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-02T11:56:49.032131+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Platform PM, 0-to-1 AI infra",
+    "hi"
+   ],
+   [
+    "Remote or SF, $160-262K",
+    "hi"
+   ],
+   [
+    "No energy or regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "20b3a747aa11",
+  "last_seen": "2026-12-05",
+  "location": "San Francisco, California / Remote",
+  "posted": "2026-12-01T17:19:58.847000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-02T14:47:52Z",
+   "company": "Temporal makes an open-source durable-execution platform for building reliable distributed apps.",
+   "context": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
+   "source": "posting",
+   "why": [
+    "Platform PM, 0-to-1 AI infra",
+    "Remote or SF, $160-262K",
+    "No energy or regulated data"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Staff Product Manager, Model Routing & Inference",
+  "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
+  "company_about": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
+  "blurb": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
+  "bucket": "SF / Bay",
+  "comp": "$177K \u2013 $236.5K",
   "company": "hex",
   "company_display": "Hex",
   "company_line": "Analytics workspace; Lenny-100 product bar + data tooling",
   "company_name": "",
   "emailed": true,
-  "first_seen": "2026-11-12T21:01:32.506190+00:00",
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "fit 7/10",
+    "fit 6/10",
     "amber"
    ],
    [
-    "Data platform + governance fit",
+    "data platform plus AI agents",
     "hi"
    ],
    [
-    "Remote OK; $189-300K top of target",
+    "wants agentic/dev-tool experience",
     "hi"
    ],
    [
-    "Agent identity/access depth needed",
+    "Remote, $177-236K, small team",
     "hi"
    ]
   ],
   "hidden": false,
-  "id": "40a6020d801f",
+  "id": "f3a80dd82d7f",
   "last_seen": "2026-12-05",
-  "location": "New York / San Francisco / Remote",
-  "posted": "2026-11-12T18:49:05.941000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 37,
-  "score_why": "datainfra sector 26 \u00b7 role match 3 \u00b7 target company +8",
+  "location": "San Francisco / New York / Remote",
+  "posted": "2026-11-30T21:15:37.373000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
   "sector": "datainfra",
-  "signals": [
-   "B2B"
-  ],
+  "signals": [],
   "source": "ashby",
   "summary": {
-   "at": "2026-11-12T23:46:26Z",
-   "company": "Hex is a data and analytics platform with AI agents; has raised over $100M.",
-   "fit": 7,
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
+   "fit": 6,
    "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap for governing, deploying and observing enterprise AI agents in Hex's analytics platform.",
+   "role": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
    "source": "posting",
    "why": [
-    "Data platform + governance fit",
-    "Remote OK; $189-300K top of target",
-    "Agent identity/access depth needed"
+    "data platform plus AI agents",
+    "wants agentic/dev-tool experience",
+    "Remote, $177-236K, small team"
    ]
   },
   "target": "b",
   "tier": "other",
-  "title": "Product Manager, Agent Governance ",
-  "url": "https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=40a6020d801f&co=Hex&ti=Product%20Manager%2C%20Agent%20Governance%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=40a6020d801f&co=Hex&ti=Product%20Manager%2C%20Agent%20Governance%20",
-  "company_about": "Hex is a data and analytics platform with AI agents; has raised over $100M.",
+  "title": "Product Manager, Agent Product",
+  "url": "https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
+  "company_about": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
  },
  {
-  "about": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents \u2026",
-  "blurb": "Owns the Application Observability product: traces, profiles, and AI-first investigation workflows.",
+  "about": "",
+  "blurb": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
   "bucket": "Remote (US)",
-  "comp": "$167\u2013201K",
-  "company": "grafanalabs",
-  "company_display": "Grafana Labs",
-  "company_line": "Observability data; remote-first; US Staff PM roles appearing",
-  "company_name": "",
+  "comp": null,
+  "company": "fivetran",
+  "company_display": "Fivetran",
+  "company_line": "Data pipeline category leader",
+  "company_name": "Fivetran",
   "emailed": true,
-  "first_seen": "2026-11-09T23:06:48.720267+00:00",
+  "first_seen": "2026-12-01T04:05:33.989901+00:00",
   "fit_tags": [
    [
-    "fit 4/10",
+    "fit 6/10",
     "amber"
    ],
    [
-    "Dev-tools observability, no domain",
+    "core data platform, Staff level",
     "hi"
    ],
    [
-    "Technical platform PM, Remote US",
+    "needs CDC/replication depth",
     "hi"
    ],
    [
-    "$167-201K, near target",
+    "Remote, $244-305K",
     "hi"
    ]
   ],
   "hidden": false,
-  "id": "f9c98fd622bf",
+  "id": "b23612d41236",
   "last_seen": "2026-12-05",
-  "location": "United States (Remote)",
-  "posted": "2026-11-09T15:40:41-05:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 37,
-  "score_why": "datainfra sector 26 \u00b7 role match 3 \u00b7 target company +8",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-11-30T18:32:07+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
   "sector": "datainfra",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
+  "signals": [],
+  "source": "wwr",
   "summary": {
-   "at": "2026-11-09T23:46:58Z",
-   "company": "Grafana Labs makes Grafana Cloud, an observability platform; fully remote, well-funded.",
-   "fit": 4,
+   "at": "2026-12-01T14:47:34Z",
+   "company": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
+   "fit": 6,
    "model": "claude-sonnet-5-5",
-   "role": "Owns the Application Observability product: traces, profiles, and AI-first investigation workflows.",
+   "role": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
    "source": "posting",
    "why": [
-    "Dev-tools observability, no domain",
-    "Technical platform PM, Remote US",
-    "$167-201K, near target"
+    "core data platform, Staff level",
+    "needs CDC/replication depth",
+    "Remote, $244-305K"
    ]
   },
   "target": "b",
   "tier": "other",
-  "title": "Senior Product Manager, App o11y | US | Remote",
-  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253290004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f9c98fd622bf&co=Grafana%20Labs&ti=Senior%20Product%20Manager%2C%20App%20o11y%20%7C%20US%20%7C%20Remote",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f9c98fd622bf&co=Grafana%20Labs&ti=Senior%20Product%20Manager%2C%20App%20o11y%20%7C%20US%20%7C%20Remote",
-  "company_about": "Grafana Labs makes Grafana Cloud, an observability platform; fully remote, well-funded.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Grafana+Labs&network=%5B%22S%22%5D"
+  "title": "Staff Product Manager, Databases",
+  "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
+  "company_about": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns the dbt platform orchestration roadmap: scheduling, triggers, run reliability, monitoring.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "fivetran",
+  "company_display": "Fivetran",
+  "company_line": "Data pipeline category leader",
+  "company_name": "Fivetran",
+  "emailed": true,
+  "first_seen": "2026-11-29T21:26:02.857765+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "data platform, strong domain fit",
+    "hi"
+   ],
+   [
+    "Denver hybrid, not remote",
+    "hi"
+   ],
+   [
+    "no energy/regulated axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6985634fe7f4",
+  "last_seen": "2026-12-05",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-11-29T06:02:32+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-11-29T23:47:07+00:00",
+   "company": "Fivetran (merging with dbt Labs) sells data movement and transformation infrastructure to thousands of organizations.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the dbt platform orchestration roadmap: scheduling, triggers, run reliability, monitoring.",
+   "source": "posting",
+   "why": [
+    "data platform, strong domain fit",
+    "Denver hybrid, not remote",
+    "no energy/regulated axis"
+   ]
+  },
+  "target": "b",
+  "tier": "other",
+  "title": "Senior Product Manager, Orchestration",
+  "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
+  "company_about": "Fivetran (merging with dbt Labs) sells data movement and transformation infrastructure to thousands of organizations.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -7558,371 +8196,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Public Sector",
-  "company": "anthropic",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T18:33:54+00:00",
-  "source": "wwr",
-  "company_name": "Anthropic",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Anthropic",
-  "about": "",
-  "signals": [],
-  "id": "d1dec079beeb",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d1dec079beeb&co=Anthropic&ti=Product%20Manager%2C%20Public%20Sector",
-  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
- },
- {
-  "title": "Forward Deployed Product Manager, Manufacturing",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T18:33:38+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Glean",
-  "about": "",
-  "signals": [],
-  "id": "6a6c17704c8d",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6a6c17704c8d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Manufacturing",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
-  "title": "Forward Deployed Product Manager, Life Sciences",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T18:33:38+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Glean",
-  "about": "",
-  "signals": [],
-  "id": "d35560ceb48d",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d35560ceb48d&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Life%20Sciences",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
-  "title": "Forward Deployed Product Manager, Healthcare",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T06:03:01+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Glean",
-  "about": "",
-  "signals": [],
-  "id": "19493cd11bae",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=19493cd11bae&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Healthcare",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
-  "title": "Forward Deployed Product Manager, Financial Services",
-  "company": "glean",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T06:02:56+00:00",
-  "source": "wwr",
-  "company_name": "Glean",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Glean",
-  "about": "",
-  "signals": [],
-  "id": "d16a0f2b75c9",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d16a0f2b75c9&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Financial%20Services",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "glean",
-  "company_display": "Glean",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "company_name": "Glean",
-  "emailed": true,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "consumer/retail, no domain axis",
-    "hi"
-   ],
-   [
-    "target company, remote",
-    "hi"
-   ],
-   [
-    "posting text unavailable",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "3d9ae2365d78",
-  "last_seen": "2026-12-05",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-04T18:32:20+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-04T23:46:14Z",
-   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
-   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
-   "context_source": "knowledge",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Forward Deployed PM for consumer and retail; the posting text was unavailable.",
-   "source": "fallback",
-   "why": [
-    "consumer/retail, no domain axis",
-    "target company, remote",
-    "posting text unavailable"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Forward Deployed Product Manager, Consumer & Retail",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3d9ae2365d78&co=Glean&ti=Forward%20Deployed%20Product%20Manager%2C%20Consumer%20%26%20Retail",
-  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "glean",
-  "company_display": "Glean",
-  "company_line": "Enterprise AI search \u2014 data-heavy PM work (Lenny 100)",
-  "company_name": "Glean",
-  "emailed": true,
-  "first_seen": "2026-12-04T21:34:54.312260+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "no domain axis visible",
-    "hi"
-   ],
-   [
-    "target company, remote",
-    "hi"
-   ],
-   [
-    "posting text unavailable",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9ade2afd8c10",
-  "last_seen": "2026-12-05",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-04T18:32:18+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-04T23:46:14Z",
-   "company": "Glean is an enterprise AI search and assistant company (posting text unavailable).",
-   "context": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
-   "context_source": "knowledge",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Forward Deployed PM; the posting text was unavailable, so scope is unknown.",
-   "source": "fallback",
-   "why": [
-    "no domain axis visible",
-    "target company, remote",
-    "posting text unavailable"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Forward Deployed Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ade2afd8c10&co=Glean&ti=Forward%20Deployed%20Product%20Manager",
-  "company_about": "Glean sells an enterprise Work AI platform (search, assistant, agents) over 100+ SaaS connectors, to large companies on enterprise contracts. It competes with Microsoft Copilot, Google Gemini Enterprise, and ChatGPT Enterprise.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Principal PM role; posting text unavailable, scope unknown.",
   "bucket": "Remote (US)",
@@ -7992,71 +8265,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
-  "bucket": "SF / Bay",
-  "comp": "$160K \u2013 $262.5K",
-  "company": "temporal",
-  "company_display": "Temporal",
-  "company_line": "SEATTLE; durable-execution platform for developers",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Platform PM, 0-to-1 AI infra",
-    "hi"
-   ],
-   [
-    "Remote or SF, $160-262K",
-    "hi"
-   ],
-   [
-    "No energy or regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "20b3a747aa11",
-  "last_seen": "2026-12-05",
-  "location": "San Francisco, California / Remote",
-  "posted": "2026-12-01T17:19:58.847000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-02T14:47:52Z",
-   "company": "Temporal makes an open-source durable-execution platform for building reliable distributed apps.",
-   "context": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
-   "context_source": "posting",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
-   "source": "posting",
-   "why": [
-    "Platform PM, 0-to-1 AI infra",
-    "Remote or SF, $160-262K",
-    "No energy or regulated data"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Staff Product Manager, Model Routing & Inference",
-  "url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=20b3a747aa11&co=Temporal&ti=Staff%20Product%20Manager%2C%20Model%20Routing%20%26%20Inference",
-  "company_about": "Temporal sells Temporal Cloud usage to engineering teams and offers a free open-source core. It competes with AWS Step Functions, Azure Durable Functions and workflow engines like Airflow.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Appears to lead a consumer digital health and benefits experience.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -8120,132 +8328,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "company_about": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Wexinc&network=%5B%22S%22%5D"
- },
- {
-  "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
-  "blurb": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
-  "bucket": "SF / Bay",
-  "comp": "$177K \u2013 $236.5K",
-  "company": "hex",
-  "company_display": "Hex",
-  "company_line": "Analytics workspace; Lenny-100 product bar + data tooling",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "data platform plus AI agents",
-    "hi"
-   ],
-   [
-    "wants agentic/dev-tool experience",
-    "hi"
-   ],
-   [
-    "Remote, $177-236K, small team",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f3a80dd82d7f",
-  "last_seen": "2026-12-05",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-30T21:15:37.373000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
-   "source": "posting",
-   "why": [
-    "data platform plus AI agents",
-    "wants agentic/dev-tool experience",
-    "Remote, $177-236K, small team"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Product Manager, Agent Product",
-  "url": "https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
-  "company_about": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "fivetran",
-  "company_display": "Fivetran",
-  "company_line": "Data pipeline category leader",
-  "company_name": "Fivetran",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "core data platform, Staff level",
-    "hi"
-   ],
-   [
-    "needs CDC/replication depth",
-    "hi"
-   ],
-   [
-    "Remote, $244-305K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b23612d41236",
-  "last_seen": "2026-12-05",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-30T18:32:07+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the roadmap for database source/destination connectors and the shared replication engine.",
-   "source": "posting",
-   "why": [
-    "core data platform, Staff level",
-    "needs CDC/replication depth",
-    "Remote, $244-305K"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Staff Product Manager, Databases",
-  "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b23612d41236&co=Fivetran&ti=Staff%20Product%20Manager%2C%20Databases",
-  "company_about": "Fivetran sells automated data movement: 700+ connectors into warehouses for analytics and AI.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
  },
  {
   "about": "Coinbase is a remote-first, but not remote-only company.",
@@ -8314,69 +8396,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
   "company_about": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns the dbt platform orchestration roadmap: scheduling, triggers, run reliability, monitoring.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "fivetran",
-  "company_display": "Fivetran",
-  "company_line": "Data pipeline category leader",
-  "company_name": "Fivetran",
-  "emailed": true,
-  "first_seen": "2026-11-29T21:26:02.857765+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "data platform, strong domain fit",
-    "hi"
-   ],
-   [
-    "Denver hybrid, not remote",
-    "hi"
-   ],
-   [
-    "no energy/regulated axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "6985634fe7f4",
-  "last_seen": "2026-12-05",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-29T06:02:32+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "datainfra sector 26 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-29T23:47:07+00:00",
-   "company": "Fivetran (merging with dbt Labs) sells data movement and transformation infrastructure to thousands of organizations.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the dbt platform orchestration roadmap: scheduling, triggers, run reliability, monitoring.",
-   "source": "posting",
-   "why": [
-    "data platform, strong domain fit",
-    "Denver hybrid, not remote",
-    "no energy/regulated axis"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Senior Product Manager, Orchestration",
-  "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6985634fe7f4&co=Fivetran&ti=Senior%20Product%20Manager%2C%20Orchestration",
-  "company_about": "Fivetran (merging with dbt Labs) sells data movement and transformation infrastructure to thousands of organizations.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fivetran&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9697,72 +9716,6 @@
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=deebfee2897c&co=Zillow&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=deebfee2897c&co=Zillow&ti=Senior%20Product%20Manager",
   "company_about": "Zillow, online real estate marketplace (posting text unavailable).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Principal PM for rental listings; posting text unavailable.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "zillow",
-  "company_display": "Zillow",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Remote US, principal level",
-    "hi"
-   ],
-   [
-    "Consumer listings, no data axis",
-    "hi"
-   ],
-   [
-    "No mission or regulated angle",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "843674f6793c",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "Remote-USA",
-  "posted": "2026-11-05T21:35:45.625525+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-18T22:36:12.473Z",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "Zillow is an online real estate marketplace company.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for rental listings; posting text unavailable.",
-   "source": "fallback",
-   "why": [
-    "Remote US, principal level",
-    "Consumer listings, no data axis",
-    "No mission or regulated angle"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Rental Listings",
-  "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Rental-Listings_P751113-1",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=843674f6793c&co=Zillow&ti=Principal%20Product%20Manager%2C%20Rental%20Listings",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=843674f6793c&co=Zillow&ti=Principal%20Product%20Manager%2C%20Rental%20Listings",
-  "company_about": "Zillow is an online real estate marketplace company.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
  },
  {
@@ -11280,6 +11233,69 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
  },
  {
+  "about": "We are building a modern, end-to-end logistics infrastructure designed entirely for the ever-evolving needs of ecommerce brands and everyday consumers.",
+  "blurb": "Owns tech for warehouse ops: WMS, package problem-solve, sortation, dispatch and labor planning.",
+  "bucket": "Remote (US)",
+  "comp": "$145K \u2013 $170K",
+  "company": "veho-tech-inc",
+  "company_display": "Veho-Tech-Inc",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-18T21:31:46.026983+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Logistics ops, no data axis",
+    "hi"
+   ],
+   [
+    "$145-170K, below target",
+    "hi"
+   ],
+   [
+    "Remote option, senior level",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7be19e66edc2",
+  "last_seen": "2026-12-05",
+  "location": "New York City Office / Philadelphia / Remote",
+  "posted": "2026-11-18T21:28:59.520000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 28,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-18T23:47:18Z",
+   "company": "Veho is an ecommerce last-mile delivery company with a vertically integrated network.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns tech for warehouse ops: WMS, package problem-solve, sortation, dispatch and labor planning.",
+   "source": "posting",
+   "why": [
+    "Logistics ops, no data axis",
+    "$145-170K, below target",
+    "Remote option, senior level"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Under The Roof Tech",
+  "url": "https://jobs.ashbyhq.com/veho-tech-inc/84162a31-2a6a-4dd7-a917-db489524c102",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7be19e66edc2&co=Veho-Tech-Inc&ti=Senior%20Product%20Manager%20-%20Under%20The%20Roof%20Tech",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7be19e66edc2&co=Veho-Tech-Inc&ti=Senior%20Product%20Manager%20-%20Under%20The%20Roof%20Tech",
+  "company_about": "Veho is an ecommerce last-mile delivery company with a vertically integrated network.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Veho-Tech-Inc&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees \u2026",
   "blurb": "Principal PM for Toast Catering & Events product adoption and depth.",
   "bucket": "Remote (US)",
@@ -11733,69 +11749,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a20ff95a75d3&co=Jobgether&ti=Staff%20Product%20Manager%2C%20Fintech%20-%20Remote%20%28San%20Francisco%20Bay%20Area%29",
   "company_about": "Jobgether posts on behalf of an unnamed partner; fintech for a global contractor workforce (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
- },
- {
-  "about": "We are building a modern, end-to-end logistics infrastructure designed entirely for the ever-evolving needs of ecommerce brands and everyday consumers.",
-  "blurb": "Owns tech for warehouse ops: WMS, package problem-solve, sortation, dispatch and labor planning.",
-  "bucket": "Remote (US)",
-  "comp": "$145K \u2013 $170K",
-  "company": "veho-tech-inc",
-  "company_display": "Veho-Tech-Inc",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Logistics ops, no data axis",
-    "hi"
-   ],
-   [
-    "$145-170K, below target",
-    "hi"
-   ],
-   [
-    "Remote option, senior level",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7be19e66edc2",
-  "last_seen": "2026-12-05",
-  "location": "New York City Office / Philadelphia / Remote",
-  "posted": "2026-11-18T21:28:59.520000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "datainfra sector 26 \u00b7 role match 0",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "Veho is an ecommerce last-mile delivery company with a vertically integrated network.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns tech for warehouse ops: WMS, package problem-solve, sortation, dispatch and labor planning.",
-   "source": "posting",
-   "why": [
-    "Logistics ops, no data axis",
-    "$145-170K, below target",
-    "Remote option, senior level"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager - Under The Roof Tech",
-  "url": "https://jobs.ashbyhq.com/veho-tech-inc/84162a31-2a6a-4dd7-a917-db489524c102",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7be19e66edc2&co=Veho-Tech-Inc&ti=Senior%20Product%20Manager%20-%20Under%20The%20Roof%20Tech",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7be19e66edc2&co=Veho-Tech-Inc&ti=Senior%20Product%20Manager%20-%20Under%20The%20Roof%20Tech",
-  "company_about": "Veho is an ecommerce last-mile delivery company with a vertically integrated network.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Veho-Tech-Inc&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14589,46 +14542,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager- Clinical Intelligence",
-  "company": "reveleer",
-  "location": "Remote (USA Only)",
-  "url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-05T16:20:06+00:00",
-  "source": "wwr",
-  "company_name": "Reveleer",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-05T21:26:20.759059+00:00",
-  "last_seen": "2026-12-05",
-  "company_display": "Reveleer",
   "about": "",
-  "signals": [],
-  "id": "083056e676eb",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "PM for HIE data, AI suspecting and care-gap management in a clinical-data platform.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "reveleer",
+  "company_display": "Reveleer",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "Reveleer",
+  "emailed": true,
+  "first_seen": "2026-12-05T21:26:20.759059+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 6/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Regulated health data, AI",
+    "hi"
+   ],
+   [
+    "Remote US",
+    "hi"
+   ],
+   [
+    "No energy/climate angle",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "083056e676eb",
+  "last_seen": "2026-12-05",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-05T16:20:06+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-05T23:46:33Z",
+   "company": "Reveleer sells a platform for health-plan risk adjustment, quality and clinical intelligence.",
+   "context": "Reveleer sells risk adjustment, quality improvement and member-management software to health plans and providers, on software and services contracts. It competes with Optum, Inovalon and Cotiviti.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "PM for HIE data, AI suspecting and care-gap management in a clinical-data platform.",
+   "source": "fallback",
+   "why": [
+    "Regulated health data, AI",
+    "Remote US",
+    "No energy/climate angle"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager- Clinical Intelligence",
+  "url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=083056e676eb&co=Reveleer&ti=Senior%20Product%20Manager-%20Clinical%20Intelligence",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=083056e676eb&co=Reveleer&ti=Senior%20Product%20Manager-%20Clinical%20Intelligence",
-  "company_about": "",
+  "company_about": "Reveleer sells risk adjustment, quality improvement and member-management software to health plans and providers, on software and services contracts. It competes with Optum, Inovalon and Cotiviti.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reveleer&network=%5B%22S%22%5D"
  },
  {
