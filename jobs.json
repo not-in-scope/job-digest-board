@@ -3069,7 +3069,7 @@
  },
  {
   "about": "",
-  "blurb": "R12835",
+  "blurb": "Owns shared AI platform primitives (retrieval, agent runtime, LLM gateway, evals, audit trail) that Workiva's AI products are built on.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "workiva",
@@ -3080,19 +3080,19 @@
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 9/10",
+    "amber"
    ],
    [
-    "ai",
-    "mid"
+    "Audit-grade AI trust platform",
+    "hi"
    ],
    [
-    "platform",
-    "mid"
+    "Regulated finance/ESG data",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Principal, remote US; LLM pipelines",
     "hi"
    ]
   ],
@@ -3111,14 +3111,31 @@
    "platform"
   ],
   "source": "workday",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-05T14:46:23Z",
+   "company": "Workiva sells a cloud platform for financial reporting, audit and sustainability disclosure, used by much of the Fortune 1000.",
+   "context": "Workiva sells SaaS that finance, audit and sustainability teams use to prepare SEC filings, ESG reports and controls evidence. Revenue is subscriptions. It competes with Donnelley Financial, Diligent and OneStream, and on ESG with Persefoni and Watershed.",
+   "context_source": "knowledge",
+   "fit": 9,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns shared AI platform primitives (retrieval, agent runtime, LLM gateway, evals, audit trail) that Workiva's AI products are built on.",
+   "source": "posting",
+   "why": [
+    "Audit-grade AI trust platform",
+    "Regulated finance/ESG data",
+    "Principal, remote US; LLM pipelines"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Principal AI Platform Product Manager",
   "url": "https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-05T10:09:42.151Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
-  "company_about": "",
+  "company_about": "Workiva sells SaaS that finance, audit and sustainability teams use to prepare SEC filings, ESG reports and controls evidence. Revenue is subscriptions. It competes with Donnelley Financial, Diligent and OneStream, and on ESG with Persefoni and Watershed.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Workiva&network=%5B%22S%22%5D"
  },
  {
@@ -3597,7 +3614,7 @@
  },
  {
   "about": "We\u2019re committed to building and delivering more inclusive, transparent, and frictionless financial products.",
-  "blurb": "About the role: Own the strategy and roadmap for Branch\u2019s tax products. Your goal is a compliant, end-to-end 1099 filing solution that works for organizations however they integrate, whether through API, Branch-hosted apps, or a hybrid.",
+  "blurb": "Owns the 1099 filing product end to end: W-9 and TIN checks, direct IRS filing, worker tax forms and the annual tax-season cycle.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "branch",
@@ -3608,11 +3625,19 @@
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
-    "energy",
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Tax/IRS compliance data fits",
     "hi"
    ],
    [
-    "compliance",
+    "Tax background is rare asset",
+    "hi"
+   ],
+   [
+    "Remote US; comp not stated",
     "hi"
    ]
   ],
@@ -3630,14 +3655,28 @@
    "compliance"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-05T14:46:23Z",
+   "company": "Branch is a fintech that lets employers pay W-2 and 1099 workers with cashless tips, reimbursements and earned wage access.",
+   "context": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
+   "context_source": "homepage",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the 1099 filing product end to end: W-9 and TIN checks, direct IRS filing, worker tax forms and the annual tax-season cycle.",
+   "source": "posting",
+   "why": [
+    "Tax/IRS compliance data fits",
+    "Tax background is rare asset",
+    "Remote US; comp not stated"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Senior Product Manager (Tax)",
   "url": "https://job-boards.greenhouse.io/branch/jobs/8225846003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3a7528d5e062&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28Tax%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3a7528d5e062&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28Tax%29",
-  "company_about": "Easily pay W-2 and 1099 workers: offer cashless tips, reimbursements, paycard alternative, earned wage access\u2014all from one platform. No pre-funding needed.",
+  "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
  },
  {
@@ -5065,7 +5104,7 @@
  },
  {
   "about": "We\u2019re committed to building and delivering more inclusive, transparent, and frictionless financial products.",
-  "blurb": "About the role: Branch is hiring a Senior Product Manager to own Pay Admin, the platform organizations use to configure, monitor, and manage worker payments, along with the internal tools our teams use to support it. You\u2019ll set the vision for the admin \u2026",
+  "blurb": "Owns the Pay Admin platform employers use to configure and monitor payments, plus its reporting, notifications and support tooling.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "branch",
@@ -5076,12 +5115,20 @@
   "first_seen": "2026-12-05T03:46:22.373125+00:00",
   "fit_tags": [
    [
-    "energy",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Internal/admin tooling PM",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
+    "Needs 8+ yrs fintech PM",
+    "hi"
+   ],
+   [
+    "Remote US; comp not stated",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -5098,14 +5145,28 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-05T14:46:23Z",
+   "company": "Branch is a fintech that lets employers pay W-2 and 1099 workers with cashless tips, reimbursements and earned wage access.",
+   "context": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
+   "context_source": "homepage",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Pay Admin platform employers use to configure and monitor payments, plus its reporting, notifications and support tooling.",
+   "source": "posting",
+   "why": [
+    "Internal/admin tooling PM",
+    "Needs 8+ yrs fintech PM",
+    "Remote US; comp not stated"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Senior Product Manager (PayAdmin)",
   "url": "https://job-boards.greenhouse.io/branch/jobs/8225841003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
-  "company_about": "Easily pay W-2 and 1099 workers: offer cashless tips, reimbursements, paycard alternative, earned wage access\u2014all from one platform. No pre-funding needed.",
+  "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
  },
  {
