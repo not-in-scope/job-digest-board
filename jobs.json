@@ -1557,74 +1557,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns the review UX and agentic AI workflows (human-in-loop) for a clinical-document-to-data platform.",
-  "bucket": "Remote (US)",
-  "comp": "$166\u2013207K",
-  "company": "natera",
-  "company_display": "Natera",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-07T02:15:59.660059+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "LLM pipeline, human-in-loop match",
-    "hi"
-   ],
-   [
-    "Regulated, auditable data",
-    "hi"
-   ],
-   [
-    "$166-207K, Remote US; below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "d2d0a1b74223",
-  "last_seen": "2026-11-30",
-  "location": "US Remote",
-  "posted": "2026-11-06T17:31:00-05:00",
-  "role10": 6,
-  "role_pts": 32,
-  "score": 67,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 32",
-  "sector": "compliance",
-  "signals": [
-   "data",
-   "compliance",
-   "data platform",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-07T13:46:52Z",
-   "company": "Natera is a genetic testing company; its ClinicalAI team turns clinical documents into structured data.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the review UX and agentic AI workflows (human-in-loop) for a clinical-document-to-data platform.",
-   "source": "posting",
-   "why": [
-    "LLM pipeline, human-in-loop match",
-    "Regulated, auditable data",
-    "$166-207K, Remote US; below target"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Senior Product Manager, ClinicalAI Real-World Data (RWD)",
-  "url": "https://job-boards.greenhouse.io/natera/jobs/6239213004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d2d0a1b74223&co=Natera&ti=Senior%20Product%20Manager%2C%20ClinicalAI%20Real-World%20Data%20%28RWD%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d2d0a1b74223&co=Natera&ti=Senior%20Product%20Manager%2C%20ClinicalAI%20Real-World%20Data%20%28RWD%29",
-  "company_about": "Natera is a genetic testing company; its ClinicalAI team turns clinical documents into structured data.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Natera&network=%5B%22S%22%5D"
- },
- {
   "about": "Coinbase is a remote-first, but not remote-only company.",
   "blurb": "Owns workforce management system for agentic and human support capacity, plus audited partner billing.",
   "bucket": "Remote (US)",
@@ -2178,75 +2110,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "company_about": "Workiva sells SaaS that finance, audit and sustainability teams use to prepare SEC filings, ESG reports and controls evidence. Revenue is subscriptions. It competes with Donnelley Financial, Diligent and OneStream, and on ESG with Persefoni and Watershed.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Workiva&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Coinbase , we are uncompromising on our mission to increase economic freedom.",
-  "blurb": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-07T02:15:59.660059+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Regulated compliance data platform",
-    "hi"
-   ],
-   [
-    "Platform/API PM, Remote US",
-    "hi"
-   ],
-   [
-    "$207-244K; needs fintech compliance exp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "16ccb5c99921",
-  "last_seen": "2026-12-06",
-  "liked": true,
-  "location": "Remote - USA",
-  "posted": "2026-11-06T17:01:40-05:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 53,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
-  "sector": "fintech",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-12-04T03:02:17.441Z",
-  "summary": {
-   "at": "2026-11-07T13:46:52Z",
-   "company": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Travel Rule platform, APIs and consumer flows, and grows the TRUST network.",
-   "source": "posting",
-   "why": [
-    "Regulated compliance data platform",
-    "Platform/API PM, Remote US",
-    "$207-244K; needs fintech compliance exp"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Senior Product Manager",
-  "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16ccb5c99921&co=Coinbase&ti=Senior%20Product%20Manager",
-  "company_about": "Coinbase is a crypto exchange; it runs TRUST, a Travel Rule network of 200+ member VASPs.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
   "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
@@ -6171,6 +6034,71 @@
  },
  {
   "about": "",
+  "blurb": "Owns ClickStack areas end to end: alerting, anomaly detection, onboarding and telemetry integrations.",
+  "bucket": "Remote (US)",
+  "comp": "$190\u2013265K",
+  "company": "clickhouse",
+  "company_display": "ClickHouse",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "company_name": "ClickHouse",
+  "emailed": true,
+  "first_seen": "2026-12-06T21:26:36.537509+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Data infrastructure product",
+    "hi"
+   ],
+   [
+    "Principal level, Remote US, $190-265K",
+    "hi"
+   ],
+   [
+    "Observability, not energy/compliance",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "60a641e17901",
+  "last_seen": "2026-12-06",
+  "location": "Remote (US Only)",
+  "posted": "2026-12-05T05:40:03+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 36,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [],
+  "source": "remoteok",
+  "summary": {
+   "at": "2026-12-06T23:46:13Z",
+   "company": "ClickHouse makes an open-source columnar database for real-time analytics; ClickStack is its observability product.",
+   "context": "ClickHouse sells a fast analytical database and managed cloud to engineering and data teams, earning revenue from cloud usage. ClickStack targets observability, competing with Datadog, Grafana and Elastic.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns ClickStack areas end to end: alerting, anomaly detection, onboarding and telemetry integrations.",
+   "source": "posting",
+   "why": [
+    "Data infrastructure product",
+    "Principal level, Remote US, $190-265K",
+    "Observability, not energy/compliance"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Principal Product Manager - ClickStack",
+  "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=60a641e17901&co=ClickHouse&ti=Principal%20Product%20Manager%20-%20ClickStack",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=60a641e17901&co=ClickHouse&ti=Principal%20Product%20Manager%20-%20ClickStack",
+  "company_about": "ClickHouse sells a fast analytical database and managed cloud to engineering and data teams, earning revenue from cloud usage. ClickStack targets observability, competing with Datadog, Grafana and Elastic.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns developer experience for model routing: provider selection, fallback, retry and capacity policies.",
   "bucket": "SF / Bay",
   "comp": "$160K \u2013 $262.5K",
@@ -9836,53 +9764,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nvidia&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal Product Manager - ClickStack",
-  "company": "clickhouse",
-  "location": "Remote (US Only)",
-  "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
-  "posted": "2026-12-05T05:40:03+00:00",
-  "source": "remoteok",
-  "company_name": "ClickHouse",
-  "comp": "$190\u2013265K",
-  "bucket": "Remote (US)",
-  "sector": "datainfra",
-  "blurb": "programming",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-06T21:26:36.537509+00:00",
-  "last_seen": "2026-12-06",
-  "company_display": "ClickHouse",
-  "about": "",
-  "signals": [],
-  "id": "60a641e17901",
-  "score": 36,
-  "role10": 0,
-  "tier": "other",
-  "target": "b",
-  "company_line": "Fastest-growing OLAP engine; technical PM surface",
-  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=60a641e17901&co=ClickHouse&ti=Principal%20Product%20Manager%20-%20ClickStack",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=60a641e17901&co=ClickHouse&ti=Principal%20Product%20Manager%20-%20ClickStack",
-  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Senior PM on the customer journey and engagement platform; marketing-tech scope likely.",
   "bucket": "Remote (US)",
@@ -10082,50 +9963,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Capgroup&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal, Product Manager ( L5)",
-  "company": "twilio",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-06T18:34:36+00:00",
-  "source": "wwr",
-  "company_name": "Twilio",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-06T21:26:36.537509+00:00",
-  "last_seen": "2026-12-06",
-  "company_display": "Twilio",
   "about": "",
-  "signals": [],
-  "id": "7c58e28a5c2e",
-  "score": 34,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Leads Horizon 3 innovation in Twilio's emerging tech team: scouting, prototyping and de-risking new product concepts.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "twilio",
+  "company_display": "Twilio",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
+  "company_name": "Twilio",
+  "emailed": true,
+  "first_seen": "2026-12-06T21:26:36.537509+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Speculative R&D, no data platform",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Principal level, remote-first",
+    "hi"
+   ],
+   [
+    "Comp not stated",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "7c58e28a5c2e",
+  "last_seen": "2026-12-06",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-06T18:34:36+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-06T23:46:13Z",
+   "company": "Twilio provides communications APIs for SMS, voice, email and identity to developers and businesses.",
+   "context": "Twilio sells usage-priced communications APIs and customer engagement software to developers and enterprises. Competes with Vonage, Sinch, Bandwidth and MessageBird.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads Horizon 3 innovation in Twilio's emerging tech team: scouting, prototyping and de-risking new product concepts.",
+   "source": "posting",
+   "why": [
+    "Speculative R&D, no data platform",
+    "Principal level, remote-first",
+    "Comp not stated"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal, Product Manager ( L5)",
+  "url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-06T22:27:21.730Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7c58e28a5c2e&co=Twilio&ti=Principal%2C%20Product%20Manager%20%28%20L5%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7c58e28a5c2e&co=Twilio&ti=Principal%2C%20Product%20Manager%20%28%20L5%29",
-  "company_about": "Build amazing customer experiences on the Twilio platform with APIs for SMS, RCS, voice, and email, plus conversational AI for smarter engagement, and identity verification for \u2026",
+  "company_about": "Twilio sells usage-priced communications APIs and customer engagement software to developers and enterprises. Competes with Vonage, Sinch, Bandwidth and MessageBird.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Twilio&network=%5B%22S%22%5D"
  },
  {
@@ -11974,72 +11876,6 @@
   "url": "https://boards.greenhouse.io/faire/jobs/8934080002?gh_jid=8934080002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8a2388199104&co=Faire&ti=Staff%20Product%20Manager%2C%20Retailer%20%26%20App%20Experience%20",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8a2388199104&co=Faire&ti=Staff%20Product%20Manager%2C%20Retailer%20%26%20App%20Experience%20",
-  "company_about": "Faire is a wholesale marketplace connecting independent retailers with brands.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Faire&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
-  "blurb": "Owns brand-success nudges, targeting and growth hub to drive brand adoption of programs.",
-  "bucket": "SF / Bay",
-  "comp": "$220\u2013302K",
-  "company": "faire",
-  "company_display": "Faire",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-07T02:15:59.660059+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Marketplace growth, no data axis",
-    "hi"
-   ],
-   [
-    "NYC/SF only, not remote",
-    "hi"
-   ],
-   [
-    "$220-302K, Staff level",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9441658adaa0",
-  "last_seen": "2026-12-06",
-  "location": "New York City, NY; San Francisco, CA",
-  "posted": "2026-11-06T17:58:10-05:00",
-  "role10": 3,
-  "role_pts": 14,
-  "score": 30,
-  "score_why": "marketplace sector 14 \u00b7 sector feedback +2 \u00b7 role match 14",
-  "sector": "marketplace",
-  "signals": [
-   "energy",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-07T13:46:52Z",
-   "company": "Faire is a wholesale marketplace connecting independent retailers with brands.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns brand-success nudges, targeting and growth hub to drive brand adoption of programs.",
-   "source": "posting",
-   "why": [
-    "Marketplace growth, no data axis",
-    "NYC/SF only, not remote",
-    "$220-302K, Staff level"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Brand Success",
-  "url": "https://boards.greenhouse.io/faire/jobs/8934059002?gh_jid=8934059002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9441658adaa0&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20Success",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9441658adaa0&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20Success",
   "company_about": "Faire is a wholesale marketplace connecting independent retailers with brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Faire&network=%5B%22S%22%5D"
  },
@@ -14662,46 +14498,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager",
-  "company": "maven-clinic",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-06T06:02:17+00:00",
-  "source": "wwr",
-  "company_name": "Maven Clinic",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-06T21:26:36.537509+00:00",
-  "last_seen": "2026-12-06",
-  "company_display": "Maven Clinic",
   "about": "",
-  "signals": [],
-  "id": "4f9c10f5427a",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns end-to-end product for Maven's consumer women's health line covering weight, hormones and GLP-1 care.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "maven-clinic",
+  "company_display": "Maven Clinic",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "Maven Clinic",
+  "emailed": true,
+  "first_seen": "2026-12-06T21:26:36.537509+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Consumer healthcare, no data axis",
+    "hi"
+   ],
+   [
+    "Needs deep healthcare experience",
+    "hi"
+   ],
+   [
+    "Remote, comp not stated",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "4f9c10f5427a",
+  "last_seen": "2026-12-06",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-06T06:02:17+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-06T23:46:13Z",
+   "company": "Maven Clinic is a virtual women's and family health clinic; has raised $425M+ and serves 2,300+ employers and health plans.",
+   "context": "Maven sells women's and family health programs to employers and health plans, who pay per-member, plus a direct-to-consumer care line. Competes with Progyny, Carrot Fertility and Included Health.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns end-to-end product for Maven's consumer women's health line covering weight, hormones and GLP-1 care.",
+   "source": "posting",
+   "why": [
+    "Consumer healthcare, no data axis",
+    "Needs deep healthcare experience",
+    "Remote, comp not stated"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4f9c10f5427a&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4f9c10f5427a&co=Maven%20Clinic&ti=Senior%20Product%20Manager",
-  "company_about": "",
+  "company_about": "Maven sells women's and family health programs to employers and health plans, who pay per-member, plus a direct-to-consumer care line. Competes with Progyny, Carrot Fertility and Included Health.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
  },
  {
