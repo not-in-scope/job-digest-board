@@ -13898,7 +13898,7 @@
  },
  {
   "about": "Bobyard\u2019s AI takes a contractor from a set of plans to a bid in minutes instead of weeks.",
-  "blurb": "About Bobyard Construction is a multi-trillion-dollar industry facing a shortage of roughly 349,000 workers \u2014 and it still estimates by hand. Contractors spend weeks measuring and counting materials off drawings, and that caps how many jobs they can bid.",
+  "blurb": "Sets direction for the core takeoff platform and new 0-to-1 products as a senior IC; mentors PMs.",
   "bucket": "SF / Bay",
   "comp": "$170K \u2013 $190K",
   "company": "bobyard",
@@ -13909,12 +13909,20 @@
   "first_seen": "2026-12-07T03:45:01.343909+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "B2B",
-    "mid"
+    "0-to-1 and staff-level scope",
+    "hi"
+   ],
+   [
+    "Construction, no data/energy axis",
+    "hi"
+   ],
+   [
+    "In-person SF; $170-190K",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -13931,14 +13939,28 @@
    "B2B"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-07T14:46:46Z",
+   "company": "Bobyard builds AI construction takeoff and estimating software for trade contractors; Series A ($35M).",
+   "context": "Bobyard sells AI takeoff software that reads construction drawings and aerial imagery to produce quantities and bids for trade contractors. Contractors pay for software; it competes with Togal.AI, STACK and manual estimating tools. (Funding and ARR not stated beyond the posting.)",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Sets direction for the core takeoff platform and new 0-to-1 products as a senior IC; mentors PMs.",
+   "source": "posting",
+   "why": [
+    "0-to-1 and staff-level scope",
+    "Construction, no data/energy axis",
+    "In-person SF; $170-190K"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager",
   "url": "https://jobs.ashbyhq.com/bobyard/5e635c75-9555-4fad-9e80-14293ef417a4",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c4661ba40a9d&co=Bobyard&ti=Staff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c4661ba40a9d&co=Bobyard&ti=Staff%20Product%20Manager",
-  "company_about": "Construction takeoff software for trade contractors. Bobyard\u2019s AI reads drawings and aerial imagery, you review every quantity, and it rolls into an estimate.",
+  "company_about": "Bobyard sells AI takeoff software that reads construction drawings and aerial imagery to produce quantities and bids for trade contractors. Contractors pay for software; it competes with Togal.AI, STACK and manual estimating tools. (Funding and ARR not stated beyond the posting.)",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bobyard&network=%5B%22S%22%5D"
  },
  {
