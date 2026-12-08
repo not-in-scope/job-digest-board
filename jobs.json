@@ -2181,7 +2181,7 @@
  },
  {
   "about": "Our mission is to provide institutional-grade, blockchain-enabled investment products and services.",
-  "blurb": "About the role Ondo offers one of the broadest sets of tokenized assets anywhere: US stocks and ETFs, yield-bearing cash, perpetual futures, portfolios and private markets. Today, each product has its own integration.",
+  "blurb": "Owns the platform and API product that exposes Ondo's tokenized assets to partners and developers.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "ondofinance",
@@ -2192,19 +2192,19 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Staff-level platform/API scope",
     "hi"
    ],
    [
-    "platform",
-    "mid"
+    "Remote US",
+    "hi"
    ],
    [
-    "api",
-    "mid"
-   ],
-   [
-    "compliance",
+    "Crypto, no energy or audit axis",
     "hi"
    ]
   ],
@@ -2224,14 +2224,28 @@
    "compliance"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Ondo Finance builds tokenized real-world-asset products and blockchain infrastructure; fully remote across the US.",
+   "context": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the platform and API product that exposes Ondo's tokenized assets to partners and developers.",
+   "source": "posting",
+   "why": [
+    "Staff-level platform/API scope",
+    "Remote US",
+    "Crypto, no energy or audit axis"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Staff Product Manager, Platform & API",
   "url": "https://job-boards.greenhouse.io/ondofinance/jobs/4480440009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=49ceddd32c4f&co=Ondofinance&ti=Staff%20Product%20Manager%2C%20Platform%20%26%20API",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=49ceddd32c4f&co=Ondofinance&ti=Staff%20Product%20Manager%2C%20Platform%20%26%20API",
-  "company_about": "Our mission is to provide institutional-grade, blockchain-enabled investment products and services.",
+  "company_about": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ondofinance&network=%5B%22S%22%5D"
  },
  {
@@ -3595,7 +3609,7 @@
  },
  {
   "about": "",
-  "blurb": "About the role Every new Claude model has to land well for the developers and companies building on the Claude API, and on the cloud platforms that serve it. The model has to be available where customers already work, the features around it have to behave the \u2026",
+  "blurb": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
   "bucket": "SF / Bay",
   "comp": "$305\u2013385K",
   "company": "anthropic",
@@ -3606,16 +3620,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "ai",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "SF-based, platform PM",
     "hi"
    ],
    [
-    "platform",
-    "mid"
+    "$305-385K",
+    "hi"
    ],
    [
-    "\u25ce target company",
-    "amber"
+    "Developer platform, no domain data",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -3632,14 +3650,28 @@
    "platform"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Anthropic is an AI safety and research company that sells Claude through its API and cloud platforms.",
+   "context": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
+   "source": "posting",
+   "why": [
+    "SF-based, platform PM",
+    "$305-385K",
+    "Developer platform, no domain data"
+   ]
+  },
   "target": "b",
   "tier": "good",
   "title": "Product Manager, Platform Intelligence",
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
-  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "company_about": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
  },
  {
@@ -11519,7 +11551,7 @@
  },
  {
   "about": "Our mission is to provide institutional-grade, blockchain-enabled investment products and services.",
-  "blurb": "About the role We are looking for a Senior Product Manager to lead product strategy and execution across our blockchain infrastructure and ecosystem, with an immediate focus on launching and scaling Ondo Network, our purpose-built financial infrastructure \u2026",
+  "blurb": "Owns roadmap for Ondo Network infrastructure: bridging, cross-chain settlement, intents, and solvers.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "ondofinance",
@@ -11530,15 +11562,19 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "infrastructure",
-    "mid"
+    "Deep crypto infra knowledge needed",
+    "hi"
    ],
    [
-    "compliance",
+    "Remote US",
+    "hi"
+   ],
+   [
+    "No energy, climate, or compliance fit",
     "hi"
    ]
   ],
@@ -11557,14 +11593,28 @@
    "compliance"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Ondo Finance builds tokenized real-world-asset products and blockchain infrastructure; fully remote across the US.",
+   "context": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap for Ondo Network infrastructure: bridging, cross-chain settlement, intents, and solvers.",
+   "source": "posting",
+   "why": [
+    "Deep crypto infra knowledge needed",
+    "Remote US",
+    "No energy, climate, or compliance fit"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Infrastructure & Ecosystem",
   "url": "https://job-boards.greenhouse.io/ondofinance/jobs/4415581009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f1dd224f8ab8&co=Ondofinance&ti=Senior%20Product%20Manager%2C%20Infrastructure%20%26%20Ecosystem",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f1dd224f8ab8&co=Ondofinance&ti=Senior%20Product%20Manager%2C%20Infrastructure%20%26%20Ecosystem",
-  "company_about": "Our mission is to provide institutional-grade, blockchain-enabled investment products and services.",
+  "company_about": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ondofinance&network=%5B%22S%22%5D"
  },
  {
@@ -14188,7 +14238,7 @@
  },
  {
   "about": "",
-  "blurb": "As a Senior Product Manager, you will lead cross-functional teams of content writers, designers, interaction developers, learning scientists, and marketers to dream up, design, and deliver transformative classroom experiences. The Senior Product Manager for \u2026",
+  "blurb": "Owns the digital product for the grades 6-12 core math curriculum, working with curriculum and engineering teams.",
   "bucket": "Remote (US)",
   "comp": "$150K \u2013 $170K",
   "company": "amplify",
@@ -14199,12 +14249,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Education content product",
+    "hi"
+   ],
+   [
+    "Remote US, $150-170K",
+    "hi"
+   ],
+   [
+    "Edtech, no data platform scope",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14219,19 +14277,33 @@
   "sector": "",
   "signals": [],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Amplify makes K-12 curriculum and assessment software, serving 18 million students and teachers.",
+   "context": "Amplify sells core and supplemental ELA, math, and science curriculum plus assessments to US school districts, earning subscription and license revenue. Competes with Savvas, McGraw Hill, and Curriculum Associates.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the digital product for the grades 6-12 core math curriculum, working with curriculum and engineering teams.",
+   "source": "posting",
+   "why": [
+    "Education content product",
+    "Remote US, $150-170K",
+    "Edtech, no data platform scope"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, 6-12 Core Math",
   "url": "https://jobs.ashbyhq.com/amplify/c2767311-6869-45be-9c8d-fd72dfc6a78c",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5101f5fbb7bc&co=Amplify&ti=Senior%20Product%20Manager%2C%206-12%20Core%20Math",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5101f5fbb7bc&co=Amplify&ti=Senior%20Product%20Manager%2C%206-12%20Core%20Math",
-  "company_about": "Amplify partners with K\u201312 teachers to make learning rigorous and riveting for every student. Learn more about our curriculums & assessments.",
+  "company_about": "Amplify sells core and supplemental ELA, math, and science curriculum plus assessments to US school districts, earning subscription and license revenue. Competes with Savvas, McGraw Hill, and Curriculum Associates.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Amplify&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission at \u014cURA is to empower every person to own their inner potential.",
-  "blurb": "We're looking for a Senior Product Manager, Movement & Physical Health to help shape how Oura members understand their daily movement and physical health. You'll set direction for how members see their activity, recognize their progress, and connect movement \u2026",
+  "blurb": "Owns how members see daily movement and physical health metrics in the Oura app.",
   "bucket": "Remote (US)",
   "comp": "$148\u2013205K",
   "company": "oura",
@@ -14242,12 +14314,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Consumer wellness app",
+    "hi"
+   ],
+   [
+    "Remote US, $148-205K",
+    "hi"
+   ],
+   [
+    "Hardware-first, no data platform",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14262,19 +14342,33 @@
   "sector": "",
   "signals": [],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Oura makes the Oura Ring, a wearable that tracks sleep, activity, and readiness.",
+   "context": "Oura sells smart rings plus a membership subscription to consumers, and also to employers and the military. Competes with Whoop, Apple Watch, and Samsung Galaxy Ring.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns how members see daily movement and physical health metrics in the Oura app.",
+   "source": "posting",
+   "why": [
+    "Consumer wellness app",
+    "Remote US, $148-205K",
+    "Hardware-first, no data platform"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Movement & Physical Health",
   "url": "https://job-boards.greenhouse.io/oura/jobs/4533446009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ef777e436c4c&co=Oura&ti=Senior%20Product%20Manager%2C%20Movement%20%26%20Physical%20Health",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef777e436c4c&co=Oura&ti=Senior%20Product%20Manager%2C%20Movement%20%26%20Physical%20Health",
-  "company_about": "Enhance your health journey with Oura. The Oura Ring provides round-the-clock insights into sleep, fitness, and stress for wellness. Now HSA/FSA eligible.",
+  "company_about": "Oura sells smart rings plus a membership subscription to consumers, and also to employers and the military. Competes with Whoop, Apple Watch, and Samsung Galaxy Ring.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Oura&network=%5B%22S%22%5D"
  },
  {
   "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
-  "blurb": "We\u2019re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours.",
+  "blurb": "Owns the ads bidding product that gives brands control over spend and placement on Faire.",
   "bucket": "SF / Bay",
   "comp": null,
   "company": "faire",
@@ -14285,12 +14379,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "marketplace",
-    "mid"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "Ads bidding, no data axis",
+    "hi"
+   ],
+   [
+    "NYC or SF only, not remote",
+    "hi"
+   ],
+   [
+    "Staff level but wrong domain",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14307,19 +14409,33 @@
    "AI/LLM"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Faire is a wholesale marketplace connecting independent retailers with brands.",
+   "context": "Faire sells wholesale marketplace access to brands and retailers, earning commission and ad revenue. Competes with Amazon Business, Alibaba, and traditional trade shows.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the ads bidding product that gives brands control over spend and placement on Faire.",
+   "source": "posting",
+   "why": [
+    "Ads bidding, no data axis",
+    "NYC or SF only, not remote",
+    "Staff level but wrong domain"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager, Ads Bidding",
   "url": "https://boards.greenhouse.io/faire/jobs/8974053002?gh_jid=8974053002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cc82d2b80ed5&co=Faire&ti=Staff%20Product%20Manager%2C%20Ads%20Bidding",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cc82d2b80ed5&co=Faire&ti=Staff%20Product%20Manager%2C%20Ads%20Bidding",
-  "company_about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
+  "company_about": "Faire sells wholesale marketplace access to brands and retailers, earning commission and ad revenue. Competes with Amazon Business, Alibaba, and traditional trade shows.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Faire&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Presumably owns payments flows for loan funding and repayment; posting text unavailable.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "upstart",
@@ -14330,12 +14446,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Posting unreadable",
+    "hi"
+   ],
+   [
+    "Payments, not target domain",
+    "hi"
+   ],
+   [
+    "Location 'anywhere in the world'",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14350,19 +14474,33 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Upstart is an AI lending marketplace; this role is on payments (title only).",
+   "context": "Upstart runs an AI lending marketplace where banks and credit unions originate loans it underwrites with ML. It earns referral and platform fees per loan. Competes with SoFi, LendingClub, and traditional FICO-based underwriting.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Presumably owns payments flows for loan funding and repayment; posting text unavailable.",
+   "source": "fallback",
+   "why": [
+    "Posting unreadable",
+    "Payments, not target domain",
+    "Location 'anywhere in the world'"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Payments",
   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cd78dd7f252e&co=Upstart&ti=Senior%20Product%20Manager%2C%20Payments",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cd78dd7f252e&co=Upstart&ti=Senior%20Product%20Manager%2C%20Payments",
-  "company_about": "Explore lending solutions through Upstart, including personal loans, debt consolidation, short-term relief, Cash Line, and HELOC. Check your rate today!",
+  "company_about": "Upstart runs an AI lending marketplace where banks and credit unions originate loans it underwrites with ML. It earns referral and platform fees per loan. Competes with SoFi, LendingClub, and traditional FICO-based underwriting.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Upstart&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Unknown; the posting text could not be retrieved, so scope is unclear.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "upstart",
@@ -14373,12 +14511,20 @@
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Posting unreadable",
+    "hi"
+   ],
+   [
+    "'Anywhere in the World' location",
+    "hi"
+   ],
+   [
+    "Fintech lending, no data axis",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14393,14 +14539,28 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Upstart is an AI lending marketplace (details of this role are unavailable).",
+   "context": "Upstart runs an AI lending marketplace where banks and credit unions originate loans it underwrites with ML. It earns referral and platform fees per loan. Competes with SoFi, LendingClub, and traditional FICO-based underwriting.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Unknown; the posting text could not be retrieved, so scope is unclear.",
+   "source": "fallback",
+   "why": [
+    "Posting unreadable",
+    "'Anywhere in the World' location",
+    "Fintech lending, no data axis"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3b55842c2e0a&co=Upstart&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3b55842c2e0a&co=Upstart&ti=Senior%20Product%20Manager",
-  "company_about": "Explore lending solutions through Upstart, including personal loans, debt consolidation, short-term relief, Cash Line, and HELOC. Check your rate today!",
+  "company_about": "Upstart runs an AI lending marketplace where banks and credit unions originate loans it underwrites with ML. It earns referral and platform fees per loan. Competes with SoFi, LendingClub, and traditional FICO-based underwriting.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Upstart&network=%5B%22S%22%5D"
  },
  {
