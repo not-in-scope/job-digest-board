@@ -1279,7 +1279,7 @@
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "How you'll make impact As Staff Product Manager, Embedded Finance, you\u2019ll lead Airwallex\u2019s embedded finance products, helping platforms, SaaS companies, and marketplaces offer financial services to their end users. Own product strategy, solution design \u2026",
+  "blurb": "Leads embedded finance APIs (payments, card issuing, BaaS, FX) for platforms; also mentors PMs.",
   "bucket": "SF / Bay",
   "comp": "$190K \u2013 $270K",
   "company": "airwallex",
@@ -1290,19 +1290,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "API platform, regulated money",
     "hi"
    ],
    [
-    "energy",
+    "fintech not climate/data",
     "hi"
    ],
    [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
+    "SF onsite; wants people lead",
     "hi"
    ]
   ],
@@ -1321,14 +1321,28 @@
    "compliance"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Global fintech offering business accounts, payments, cards and FX; 85+ licenses, ~2,700 people, co-HQ SF/Singapore.",
+   "context": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads embedded finance APIs (payments, card issuing, BaaS, FX) for platforms; also mentors PMs.",
+   "source": "posting",
+   "why": [
+    "API platform, regulated money",
+    "fintech not climate/data",
+    "SF onsite; wants people lead"
+   ]
+  },
   "target": null,
   "tier": "strong",
   "title": "Staff Product Manager, Embedded Finance",
   "url": "https://jobs.ashbyhq.com/airwallex/d18f4a94-34a8-4548-b3e4-85589f2c620d",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9b16a76431f4&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Embedded%20Finance",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9b16a76431f4&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Embedded%20Finance",
-  "company_about": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+  "company_about": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
@@ -2235,7 +2249,7 @@
  },
  {
   "about": "",
-  "blurb": "You will: - Define and execute the product strategy and roadmap for LiveRamp\u2019s Data Marketplace, aligned to company objectives and customer needs. - Lead product discovery to identify opportunities that improve data quality, discoverability, packaging \u2026",
+  "blurb": "Owns the strategy for LiveRamp's Data Marketplace: data quality, discoverability, packaging and monetization.",
   "bucket": "SF / Bay",
   "comp": "$174\u2013256K",
   "company": "liveramp-inc",
@@ -2246,23 +2260,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "data marketplace, privacy governance",
     "hi"
    ],
    [
-    "compliance",
+    "principal level, senior match",
     "hi"
    ],
    [
-    "data platform",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "SF office; adtech not mission",
     "hi"
    ]
   ],
@@ -2282,14 +2292,28 @@
    "B2B"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Data collaboration platform for brands, retailers, financial and healthcare firms; HQ in San Francisco.",
+   "context": "LiveRamp sells identity resolution and clean-room data collaboration software to marketers and data owners. Revenue is subscriptions plus marketplace fees. Competes with Snowflake clean rooms, Experian and The Trade Desk's UID2.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the strategy for LiveRamp's Data Marketplace: data quality, discoverability, packaging and monetization.",
+   "source": "posting",
+   "why": [
+    "data marketplace, privacy governance",
+    "principal level, senior match",
+    "SF office; adtech not mission"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Sr. Principal Product Manager, Marketplace",
   "url": "https://jobs.ashbyhq.com/liveramp-inc/2dd2c6b7-9d93-4b6e-be56-0142f139ea36",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5d5b5d5923e9&co=Liveramp-Inc&ti=Sr.%20Principal%20Product%20Manager%2C%20Marketplace",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5d5b5d5923e9&co=Liveramp-Inc&ti=Sr.%20Principal%20Product%20Manager%2C%20Marketplace",
-  "company_about": "Market at the speed of AI with credibility & control. LiveRamp helps you fuel AI\u2011powered marketing that drives better performance \u2013 grounded in trust.",
+  "company_about": "LiveRamp sells identity resolution and clean-room data collaboration software to marketers and data owners. Revenue is subscriptions plus marketplace fees. Competes with Snowflake clean rooms, Experian and The Trade Desk's UID2.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Liveramp-Inc&network=%5B%22S%22%5D"
  },
  {
@@ -2498,7 +2522,7 @@
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "How you'll make impact You'll own the vision, strategy, and roadmap for Airwallex's corporate site, improving organic traffic, lead generation, conversion, and product sign-ups. You'll lead a cross-functional team across Product, Design, Data, Engineering \u2026",
+  "blurb": "Owns strategy and experimentation for Airwallex's corporate website: traffic, lead gen, sign-up conversion.",
   "bucket": "SF / Bay",
   "comp": "$190K \u2013 $270K",
   "company": "airwallex",
@@ -2509,19 +2533,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "growth/marketing site, no data axis",
     "hi"
    ],
    [
-    "energy",
+    "SF 3 days/wk onsite",
     "hi"
    ],
    [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
+    "staff level but wrong domain",
     "hi"
    ]
   ],
@@ -2540,14 +2564,28 @@
    "compliance"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Global fintech offering business accounts, payments, cards and FX; 85+ licenses, ~2,700 people, co-HQ SF/Singapore.",
+   "context": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns strategy and experimentation for Airwallex's corporate website: traffic, lead gen, sign-up conversion.",
+   "source": "posting",
+   "why": [
+    "growth/marketing site, no data axis",
+    "SF 3 days/wk onsite",
+    "staff level but wrong domain"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Staff Product Manager, Growth (Corporate Site)",
   "url": "https://jobs.ashbyhq.com/airwallex/3aeb4a81-9dcd-4e32-811c-97c2812241e6",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fbc0ce46de40&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Corporate%20Site%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fbc0ce46de40&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Corporate%20Site%29",
-  "company_about": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+  "company_about": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
@@ -4114,7 +4152,7 @@
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "How you'll make impact You\u2019ll lead the creation of a new AI-native product for T:0 , helping define how agentic finance can move beyond software and tooling into finance work itself. You\u2019ll take the product from 0 to 1, shaping the strategy, user experience \u2026",
+  "blurb": "Takes a new AI-native agentic finance product (T:0) from 0 to 1: strategy, UX, solution design, delivery.",
   "bucket": "SF / Bay",
   "comp": "$190K \u2013 $270K",
   "company": "airwallex",
@@ -4125,27 +4163,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 6/10",
+    "amber"
    ],
    [
-    "energy",
+    "0-to-1 AI product, strong skill fit",
     "hi"
    ],
    [
-    "compliance",
+    "finance/regulated adjacency",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "SF 3 days/wk; no mission angle",
     "hi"
    ]
   ],
@@ -4166,19 +4196,33 @@
    "0\u21921"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Global fintech offering business accounts, payments, cards and FX; 85+ licenses, ~2,700 people, co-HQ SF/Singapore.",
+   "context": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Takes a new AI-native agentic finance product (T:0) from 0 to 1: strategy, UX, solution design, delivery.",
+   "source": "posting",
+   "why": [
+    "0-to-1 AI product, strong skill fit",
+    "finance/regulated adjacency",
+    "SF 3 days/wk; no mission angle"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Staff Product Manager, T:0 (Agentic Finance)",
   "url": "https://jobs.ashbyhq.com/airwallex/9f8b52f7-cad6-40d1-9f98-2f2ed0cb3905",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9effecb09d62&co=Airwallex&ti=Staff%20Product%20Manager%2C%20T%3A0%20%28Agentic%20Finance%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9effecb09d62&co=Airwallex&ti=Staff%20Product%20Manager%2C%20T%3A0%20%28Agentic%20Finance%29",
-  "company_about": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+  "company_about": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re responsible for ensuring that Microsoft AI\u2019s models, knowledge grounding systems and user applications are useful, trusted and safe across diverse health journeys.",
-  "blurb": "Across all our hires, it\u2019s important for colleagues to share our enthusiasm about the role of technology and AI in health and healthcare, but also appreciate the challenges and risks of delivering effective solutions in a complex and safety-critical space. \u2026",
+  "blurb": "Owns a 0-to-1 product area on grounding, ranking and provenance of medical evidence for AI answers.",
   "bucket": "Seattle",
   "comp": "$143\u2013304K",
   "company": "microsoftcorporation",
@@ -4189,20 +4233,20 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "0-to-1, provenance/audit-grade data",
     "hi"
    ],
    [
-    "compliance",
+    "Redmond or NYC; Amazon-scale pay",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
+    "AI health, safety-critical",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -4221,14 +4265,28 @@
    "0\u21921"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Microsoft AI's Health team building medical AI models and grounded clinical knowledge products.",
+   "context": "Microsoft AI builds consumer and enterprise AI products and models; Health focuses on trusted medical knowledge. Microsoft monetizes via cloud, software and subscriptions. Competes with Google, OpenAI and Epic-adjacent vendors.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns a 0-to-1 product area on grounding, ranking and provenance of medical evidence for AI answers.",
+   "source": "posting",
+   "why": [
+    "0-to-1, provenance/audit-grade data",
+    "Redmond or NYC; Amazon-scale pay",
+    "AI health, safety-critical"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Principal Product Manager - Health ",
   "url": "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4542791009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=416cb9ec5557&co=Microsoftcorporation&ti=Principal%20Product%20Manager%20-%20Health%20",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=416cb9ec5557&co=Microsoftcorporation&ti=Principal%20Product%20Manager%20-%20Health%20",
-  "company_about": "Do what you love. Create the future you want. Explore the career options that Microsoft has to offer Stage.",
+  "company_about": "Microsoft AI builds consumer and enterprise AI products and models; Health focuses on trusted medical knowledge. Microsoft monetizes via cloud, software and subscriptions. Competes with Google, OpenAI and Epic-adjacent vendors.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Microsoftcorporation&network=%5B%22S%22%5D"
  },
  {
@@ -4369,7 +4427,7 @@
  },
  {
   "about": "",
-  "blurb": "You\u2019ll own the product work for investigative intelligence, starting with a specific workflow. You\u2019ll work directly with customers to see where cases stall, then recommend what TRM should collect, license, or make easier to find in the data it already has.",
+  "blurb": "Owns investigative intelligence data products: what to collect or license, coverage, quality and investigator workflows.",
   "bucket": "Remote (US)",
   "comp": "$200\u2013250K",
   "company": "trm-labs",
@@ -4380,23 +4438,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 7/10",
+    "amber"
    ],
    [
-    "data",
-    "mid"
+    "data product, quality/provenance",
+    "hi"
    ],
    [
-    "integrations",
-    "mid"
+    "compliance/public-safety mission",
+    "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "lead level; US remote",
     "hi"
    ]
   ],
@@ -4416,14 +4470,28 @@
    "AI/LLM"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Blockchain intelligence platform helping government and private agencies investigate illicit crypto activity.",
+   "context": "TRM Labs sells AI-powered blockchain analytics and investigative intelligence to law enforcement, regulators and financial institutions, via subscription. Competes with Chainalysis and Elliptic.",
+   "context_source": "homepage",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns investigative intelligence data products: what to collect or license, coverage, quality and investigator workflows.",
+   "source": "posting",
+   "why": [
+    "data product, quality/provenance",
+    "compliance/public-safety mission",
+    "lead level; US remote"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Lead Product Manager, Data Product & Integrations",
   "url": "https://jobs.ashbyhq.com/trm-labs/1e08664e-0a83-4c14-8674-d195d15559ec",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3e953ef7251a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Data%20Product%20%26%20Integrations",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3e953ef7251a&co=Trm-Labs&ti=Lead%20Product%20Manager%2C%20Data%20Product%20%26%20Integrations",
-  "company_about": "Uncover illicit activity and disrupt threats with TRM. Bring AI and all-source intelligence into every investigation.",
+  "company_about": "TRM Labs sells AI-powered blockchain analytics and investigative intelligence to law enforcement, regulators and financial institutions, via subscription. Competes with Chainalysis and Elliptic.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
  },
  {
@@ -5094,6 +5162,7 @@
   "tier": "good",
   "title": "Senior Product Manager, AI Physics",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Product-Manager--AI-Physics_JR2021069",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=71c2326c1f6a&co=Nvidia&ti=Senior%20Product%20Manager%2C%20AI%20Physics",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=71c2326c1f6a&co=Nvidia&ti=Senior%20Product%20Manager%2C%20AI%20Physics",
   "company_about": "Nvidia is a chip and AI computing company.",
@@ -5647,7 +5716,7 @@
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Per the title, owns data product and integrations; the listing was blocked, so detail is thin.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "trm-labs",
@@ -5658,19 +5727,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 6/10",
+    "amber"
    ],
    [
-    "data",
-    "mid"
+    "data product + integrations",
+    "hi"
    ],
    [
-    "integrations",
-    "mid"
+    "compliance/investigations domain",
+    "hi"
    ],
    [
-    "you liked similar",
+    "US remote; unverified",
     "hi"
    ]
   ],
@@ -5689,14 +5758,28 @@
    "integrations"
   ],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Blockchain intelligence platform helping government and private agencies investigate illicit crypto activity.",
+   "context": "TRM Labs sells AI-powered blockchain analytics and investigative intelligence to law enforcement, regulators and financial institutions, via subscription. Competes with Chainalysis and Elliptic.",
+   "context_source": "homepage",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Per the title, owns data product and integrations; the listing was blocked, so detail is thin.",
+   "source": "fallback",
+   "why": [
+    "data product + integrations",
+    "compliance/investigations domain",
+    "US remote; unverified"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Senior Product Manager, Data Product & Integrations",
   "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ff55b67daf11&co=TRM%20Labs&ti=Senior%20Product%20Manager%2C%20Data%20Product%20%26%20Integrations",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ff55b67daf11&co=TRM%20Labs&ti=Senior%20Product%20Manager%2C%20Data%20Product%20%26%20Integrations",
-  "company_about": "Uncover illicit activity and disrupt threats with TRM. Bring AI and all-source intelligence into every investigation.",
+  "company_about": "TRM Labs sells AI-powered blockchain analytics and investigative intelligence to law enforcement, regulators and financial institutions, via subscription. Competes with Chainalysis and Elliptic.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TRM+Labs&network=%5B%22S%22%5D"
  },
  {
@@ -5964,6 +6047,141 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
   "company_about": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns care-operations products: clinician workforce tools, clinical loop closure, coding, billing and revenue cycle.",
+  "bucket": "Remote (US)",
+  "comp": "$175K \u2013 $220K",
+  "company": "sprinter-health",
+  "company_display": "Sprinter-Health",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-09T00:16:13.078855+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "health access mission",
+    "hi"
+   ],
+   [
+    "revenue-cycle/audit-ish data work",
+    "hi"
+   ],
+   [
+    "senior level; remote OK",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "806b6f2a5ac0",
+  "last_seen": "2026-12-09",
+  "location": "Menlo Park, CA / Remote",
+  "posted": "2026-12-08T19:03:21.859000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 44,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "sector": "compliance",
+  "signals": [
+   "compliance"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Hybrid in-home and virtual care company; 2M+ patients, 22 states, $125M+ raised from a16z, General Catalyst, GV, Accel.",
+   "context": "Sprinter sells in-home preventive care visits to health plans, who pay to reach member populations. Revenue comes from health-plan contracts and billed visits. Competes with Signify Health and Matrix Medical Network.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns care-operations products: clinician workforce tools, clinical loop closure, coding, billing and revenue cycle.",
+   "source": "posting",
+   "why": [
+    "health access mission",
+    "revenue-cycle/audit-ish data work",
+    "senior level; remote OK"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Care Operations",
+  "url": "https://jobs.ashbyhq.com/sprinter-health/000246bf-5c28-4d66-b1a5-e14ecb1eccbe",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=806b6f2a5ac0&co=Sprinter-Health&ti=Senior%20Product%20Manager%2C%20Care%20Operations",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=806b6f2a5ac0&co=Sprinter-Health&ti=Senior%20Product%20Manager%2C%20Care%20Operations",
+  "company_about": "Sprinter sells in-home preventive care visits to health plans, who pay to reach member populations. Revenue comes from health-plan contracts and billed visits. Competes with Signify Health and Matrix Medical Network.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sprinter-Health&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns the marketplace matching clinical supply to health-plan and patient demand across 22+ states.",
+  "bucket": "SF / Bay",
+  "comp": "$180K \u2013 $240K",
+  "company": "sprinter-health",
+  "company_display": "Sprinter-Health",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-09T00:16:13.078855+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "health access mission",
+    "hi"
+   ],
+   [
+    "marketplace/ops, little data-platform",
+    "hi"
+   ],
+   [
+    "SF/remote; staff level",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "cc01e4fa4ced",
+  "last_seen": "2026-12-09",
+  "location": "San Francisco, CA / Remote",
+  "posted": "2026-12-08T18:56:52.191000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 44,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12",
+  "sector": "health",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Hybrid in-home and virtual care company; 2M+ patients, 22 states, $125M+ raised from a16z, General Catalyst, GV, Accel.",
+   "context": "Sprinter sells in-home preventive care visits to health plans, who pay to reach member populations. Revenue comes from health-plan contracts and billed visits. Competes with Signify Health and Matrix Medical Network.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the marketplace matching clinical supply to health-plan and patient demand across 22+ states.",
+   "source": "posting",
+   "why": [
+    "health access mission",
+    "marketplace/ops, little data-platform",
+    "SF/remote; staff level"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Marketplace",
+  "url": "https://jobs.ashbyhq.com/sprinter-health/25ec645b-2b21-4675-adf0-b15bbab5fd16",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cc01e4fa4ced&co=Sprinter-Health&ti=Staff%20Product%20Manager%2C%20Marketplace",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cc01e4fa4ced&co=Sprinter-Health&ti=Staff%20Product%20Manager%2C%20Marketplace",
+  "company_about": "Sprinter sells in-home preventive care visits to health plans, who pay to reach member populations. Revenue comes from health-plan contracts and billed visits. Competes with Signify Health and Matrix Medical Network.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sprinter-Health&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -6947,6 +7165,7 @@
   "tier": "good",
   "title": "Sr. Product Manager - Visa Spend Clarity",
   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---San-Francisco-CA/Sr-Product-Manager---Visa-Spend-Clarity_REF090435W",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=694df7d33410&co=Visa&ti=Sr.%20Product%20Manager%20-%20Visa%20Spend%20Clarity",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=694df7d33410&co=Visa&ti=Sr.%20Product%20Manager%20-%20Visa%20Spend%20Clarity",
   "company_about": "Visa: global payments network; Spend Clarity is a spend-data product (posting text unavailable).",
@@ -7573,7 +7792,7 @@
   ],
   "hidden": false,
   "id": "6ec2a317c317",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "liked": true,
   "location": "US Remote",
   "posted": "2026-12-01T04:07:15.579600+00:00",
@@ -7603,6 +7822,7 @@
   "tier": "good",
   "title": "Staff Product Manager, Accounting",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "company_about": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
@@ -8323,6 +8543,7 @@
   "tier": "good",
   "title": "Sr Product Manager I (Financial Crime and AML)",
   "url": "https://relx.wd3.myworkdayjobs.com/en-US/risksolutions/job/Alpharetta-GA/Sr-Product-Manager-I_R118376",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6e9eea253cfe&co=Relx&ti=Sr%20Product%20Manager%20I%20%28Financial%20Crime%20and%20AML%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6e9eea253cfe&co=Relx&ti=Sr%20Product%20Manager%20I%20%28Financial%20Crime%20and%20AML%29",
   "company_about": "Relx (LexisNexis Risk Solutions): risk and compliance data provider (inferred from the title; unclear).",
@@ -8390,6 +8611,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5b0cbbf224e5&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
   "company_about": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "pinterest",
+  "company_display": "Pinterest",
+  "company_line": null,
+  "company_name": "Pinterest",
+  "emailed": false,
+  "first_seen": "2026-12-09T00:16:13.078855+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "privacy/compliance data fit",
+    "hi"
+   ],
+   [
+    "consumer ad platform",
+    "hi"
+   ],
+   [
+    "remote listing, unverified",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "b03f449ed654",
+  "last_seen": "2026-12-09",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-08T18:30:58+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Social image-discovery platform with a large consumer ad business (Pinterest).",
+   "context": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
+   "source": "fallback",
+   "why": [
+    "privacy/compliance data fit",
+    "consumer ad platform",
+    "remote listing, unverified"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Privacy",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
+  "company_about": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8777,7 +9063,7 @@
  },
  {
   "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
-  "blurb": "About the Role We're seeking a Staff Product Manager to lead product for Rula's employer channel, building experiences that help employers bring mental health care to their people and help employees actually use it. Employers pay for care and shape the \u2026",
+  "blurb": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
   "bucket": "Remote (US)",
   "comp": "$218.4K \u2013 $273K",
   "company": "rula",
@@ -8788,16 +9074,20 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "health",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "mental-health access mission",
     "hi"
    ],
    [
-    "compliance",
+    "B2B2C, little data platform",
     "hi"
    ],
    [
-    "0\u21921",
-    "mid"
+    "remote US; staff level",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -8815,110 +9105,29 @@
    "0\u21921"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Online therapy provider with insurance-covered care and an employer benefits channel.",
+   "context": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
+   "source": "posting",
+   "why": [
+    "mental-health access mission",
+    "B2B2C, little data platform",
+    "remote US; staff level"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager, Employer",
   "url": "https://jobs.ashbyhq.com/rula/7f644581-7871-4f30-b795-6f656d7f6192",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
-  "company_about": "Affordable online therapy where you are, on your schedule. Easily find a therapist covered by your insurance.",
+  "company_about": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "About The Role: We're building the AI and clinical services stack to make preventive, connected healthcare accessible for everyone in the US. We deliver hybrid care (in-home + virtual) powered by an AI platform that serves millions of patients across 25+ \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$175K \u2013 $220K",
-  "company": "sprinter-health",
-  "company_display": "Sprinter-Health",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-09T00:16:13.078855+00:00",
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "806b6f2a5ac0",
-  "last_seen": "2026-12-09",
-  "location": "Menlo Park, CA / Remote",
-  "posted": "2026-12-08T19:03:21.859000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 44,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "compliance",
-  "signals": [
-   "compliance"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Care Operations",
-  "url": "https://jobs.ashbyhq.com/sprinter-health/000246bf-5c28-4d66-b1a5-e14ecb1eccbe",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=806b6f2a5ac0&co=Sprinter-Health&ti=Senior%20Product%20Manager%2C%20Care%20Operations",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=806b6f2a5ac0&co=Sprinter-Health&ti=Senior%20Product%20Manager%2C%20Care%20Operations",
-  "company_about": "Sprinter Health combines technology and a full-stack medical practice to reimagine care at home. We partner with healthcare organizations to drive engagement with preventive care \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sprinter-Health&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "About The Role: We're building the AI and clinical services stack to make preventive, connected healthcare accessible for everyone in the US. We deliver hybrid care (in-home + virtual) powered by an AI platform that unlocks the seemingly impossible: broad \u2026",
-  "bucket": "SF / Bay",
-  "comp": "$180K \u2013 $240K",
-  "company": "sprinter-health",
-  "company_display": "Sprinter-Health",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-09T00:16:13.078855+00:00",
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "cc01e4fa4ced",
-  "last_seen": "2026-12-09",
-  "location": "San Francisco, CA / Remote",
-  "posted": "2026-12-08T18:56:52.191000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 44,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12",
-  "sector": "health",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Marketplace",
-  "url": "https://jobs.ashbyhq.com/sprinter-health/25ec645b-2b21-4675-adf0-b15bbab5fd16",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cc01e4fa4ced&co=Sprinter-Health&ti=Staff%20Product%20Manager%2C%20Marketplace",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cc01e4fa4ced&co=Sprinter-Health&ti=Staff%20Product%20Manager%2C%20Marketplace",
-  "company_about": "Sprinter Health combines technology and a full-stack medical practice to reimagine care at home. We partner with healthcare organizations to drive engagement with preventive care \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Sprinter-Health&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -10173,6 +10382,7 @@
   "tier": "other",
   "title": "Principal Product Manager",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Principal-Product-Manager_JR2030140",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8beae0d7c4bd&co=Nvidia&ti=Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8beae0d7c4bd&co=Nvidia&ti=Principal%20Product%20Manager",
   "company_about": "Nvidia, Redmond WA; posting text unavailable so the product area is unclear.",
@@ -10304,6 +10514,7 @@
   "tier": "other",
   "title": "Principal Technical Product Manager - User Terminal",
   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Principal-Technical-Product-Manager---User-Terminal_R75993-1",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
   "company_about": "Blue Origin builds rockets and space systems.",
@@ -10340,7 +10551,7 @@
   ],
   "hidden": false,
   "id": "88d073bc48cb",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "liked": true,
   "location": "Los Angeles / New York / San Francisco",
   "posted": "2026-11-12T03:17:40.595870+00:00",
@@ -10372,6 +10583,7 @@
   "tier": "other",
   "title": "Principal Product Manager - Investment Analytics (Fixed Income)",
   "url": "https://capgroup.wd1.myworkdayjobs.com/en-US/capitalgroupcareers/job/Los-Angeles/Principal-Product-Manager---Investment-Analytics--Fixed-Income-_JR7221-1",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=88d073bc48cb&co=Capgroup&ti=Principal%20Product%20Manager%20-%20Investment%20Analytics%20%28Fixed%20Income%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=88d073bc48cb&co=Capgroup&ti=Principal%20Product%20Manager%20-%20Investment%20Analytics%20%28Fixed%20Income%29",
   "company_about": "Capital Group (Capital Research & Mgmt) is an investment manager; posting text was unavailable (unclear).",
@@ -10379,7 +10591,7 @@
  },
  {
   "about": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.",
-  "blurb": "We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in de\ufb01ning the future of our industry-leading technology.",
+  "blurb": "Owns agentic activation: AI agents driving audiences, ads, email and workflows across customers' GTM channels.",
   "bucket": "Remote (US)",
   "comp": "$175\u2013257K",
   "company": "6sense",
@@ -10390,16 +10602,20 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "devtools",
-    "mid"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "compliance",
+    "B2B martech, no energy/compliance",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
+    "agentic AI is a plus",
+    "hi"
+   ],
+   [
+    "US remote, IC staff role",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -10417,14 +10633,28 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "B2B revenue-intelligence platform using AI to predict buyer intent and run account-based marketing and agentic GTM.",
+   "context": "6sense sells intent-data and predictive-analytics SaaS to B2B marketing and sales teams, plus AI agents and ad/email activation. Revenue is enterprise subscriptions. Competes with Demandbase, ZoomInfo and HubSpot.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns agentic activation: AI agents driving audiences, ads, email and workflows across customers' GTM channels.",
+   "source": "posting",
+   "why": [
+    "B2B martech, no energy/compliance",
+    "agentic AI is a plus",
+    "US remote, IC staff role"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager - Agentic Activation",
   "url": "https://boards.greenhouse.io/6sense/jobs/8444277?gh_jid=8444277",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9866f46209df&co=6Sense&ti=Staff%20Product%20Manager%20-%20Agentic%20Activation",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9866f46209df&co=6Sense&ti=Staff%20Product%20Manager%20-%20Agentic%20Activation",
-  "company_about": "We want 6sense to be the best stop and the next stop of your career!",
+  "company_about": "6sense sells intent-data and predictive-analytics SaaS to B2B marketing and sales teams, plus AI agents and ad/email activation. Revenue is enterprise subscriptions. Competes with Demandbase, ZoomInfo and HubSpot.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=6Sense&network=%5B%22S%22%5D"
  },
  {
@@ -10624,6 +10854,7 @@
   "tier": "other",
   "title": "Lead Product Manager (Digital Health & Benefits Experience)",
   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Lead-Product-Manager--Digital-Health---Benefits-Experience-_R23288",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "company_about": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
@@ -10824,6 +11055,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -11023,6 +11255,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager",
   "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Nationwide/Lead-Digital-Product-Manager_R-437938-1",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
   "company_about": "Humana (Workday listing, Remote Nationwide); health insurer; posting text unavailable.",
@@ -11289,6 +11522,7 @@
   "tier": "other",
   "title": "Senior Product Manager \u2013 Global Authentication Product Solutioning",
   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---San-Francisco-CA/Senior-Product-Manager---Global-Authentication-Product-Solutioning_REF090217W",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6bab7cd07687&co=Visa&ti=Senior%20Product%20Manager%20%E2%80%93%20Global%20Authentication%20Product%20Solutioning",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6bab7cd07687&co=Visa&ti=Senior%20Product%20Manager%20%E2%80%93%20Global%20Authentication%20Product%20Solutioning",
   "company_about": "Visa is a global payments network connecting consumers, merchants, banks and governments in 200+ countries.",
@@ -12715,7 +12949,7 @@
   ],
   "hidden": false,
   "id": "837ead202d4a",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "liked": true,
   "location": "San Francisco",
   "posted": "2026-11-17T21:56:12.208102+00:00",
@@ -12745,6 +12979,7 @@
   "tier": "other",
   "title": "Lead Product Manager, Host",
   "url": "https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/San-Francisco/Lead-Product-Manager--Host_R-102683",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=837ead202d4a&co=Turo&ti=Lead%20Product%20Manager%2C%20Host",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=837ead202d4a&co=Turo&ti=Lead%20Product%20Manager%2C%20Host",
   "company_about": "Turo, a peer-to-peer car rental marketplace.",
@@ -12781,7 +13016,7 @@
   ],
   "hidden": false,
   "id": "9731b7a10f62",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "liked": true,
   "location": "US Remote",
   "posted": "2026-11-12T21:05:31.334911+00:00",
@@ -12811,6 +13046,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Voice & Telephony",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Voice---Telephony_JR116471",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9731b7a10f62&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Voice%20%26%20Telephony",
   "company_about": "ServiceTitan makes software for trades and home-service businesses, including phone and contact center products.",
@@ -13214,7 +13450,7 @@
  },
  {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
-  "blurb": "You will own the roadmap for a portfolio of GTM systems and AI-powered tooling that will drive organizational transformation for Reddit. You\u2019ll collaborate with other GTM leaders, product leaders, data teams, and engineering to turn ambiguous business \u2026",
+  "blurb": "Owns roadmap for internal GTM systems and AI tooling that boost seller productivity.",
   "bucket": "SF / Bay",
   "comp": "$155\u2013217K",
   "company": "reddit",
@@ -13225,15 +13461,19 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "consumer",
-    "mid"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "B2B",
-    "mid"
+    "internal sales tooling, no data axis",
+    "hi"
    ],
    [
-    "you liked similar",
+    "needs hub-city commute",
+    "hi"
+   ],
+   [
+    "7+ yrs GTM systems",
     "hi"
    ]
   ],
@@ -13251,14 +13491,28 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Social news and community platform with ~130M daily users and an ad business.",
+   "context": "Reddit sells advertising and data licensing built on user communities. Competes with Meta, TikTok and X for ad revenue.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap for internal GTM systems and AI tooling that boost seller productivity.",
+   "source": "posting",
+   "why": [
+    "internal sales tooling, no data axis",
+    "needs hub-city commute",
+    "7+ yrs GTM systems"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, GTM Automation",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8415027",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1d4181118f25&co=Reddit&ti=Senior%20Product%20Manager%2C%20GTM%20Automation",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1d4181118f25&co=Reddit&ti=Senior%20Product%20Manager%2C%20GTM%20Automation",
-  "company_about": "Reddit is a proprietary American social news website, news aggregator, forum and social media platform.",
+  "company_about": "Reddit sells advertising and data licensing built on user communities. Competes with Meta, TikTok and X for ad revenue.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
@@ -13932,7 +14186,7 @@
   ],
   "hidden": false,
   "id": "8d5dcaa04fcb",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-09",
   "liked": true,
   "location": "USA - Remote / USA - Boulder - Integrated DNA Technologies, Inc.",
   "posted": "2026-11-13T20:38:29.957435+00:00",
@@ -13962,6 +14216,7 @@
   "tier": "other",
   "title": "Senior Commercial Product Manager, NGS Segments",
   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Senior-Commercial-Product-Manager--NGS-Segments_R1322567",
+  "verified_at": "2026-12-09T14:46:58.911135+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8d5dcaa04fcb&co=Danaher&ti=Senior%20Commercial%20Product%20Manager%2C%20NGS%20Segments",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8d5dcaa04fcb&co=Danaher&ti=Senior%20Commercial%20Product%20Manager%2C%20NGS%20Segments",
   "company_about": "Danaher: life-sciences conglomerate; IDT makes DNA/NGS reagents (posting text unavailable).",
@@ -14827,7 +15082,7 @@
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Per the title, owns agentic activation features; the listing itself was blocked, so detail is thin.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "6sense",
@@ -14838,12 +15093,20 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "adtech/GTM, no data-platform axis",
+    "hi"
+   ],
+   [
+    "staff level fits",
+    "hi"
+   ],
+   [
+    "remote but no mission",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14858,62 +15121,33 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "B2B revenue-intelligence platform using AI to predict buyer intent and run account-based marketing and agentic GTM.",
+   "context": "6sense sells intent-data and predictive-analytics SaaS to B2B marketing and sales teams, plus AI agents and ad/email activation. Revenue is enterprise subscriptions. Competes with Demandbase, ZoomInfo and HubSpot.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Per the title, owns agentic activation features; the listing itself was blocked, so detail is thin.",
+   "source": "fallback",
+   "why": [
+    "adtech/GTM, no data-platform axis",
+    "staff level fits",
+    "remote but no mission"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager - Agentic Activation",
   "url": "https://weworkremotely.com/remote-jobs/6sense-staff-product-manager-agentic-activation?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cca0c2209d4d&co=6sense&ti=Staff%20Product%20Manager%20-%20Agentic%20Activation",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cca0c2209d4d&co=6sense&ti=Staff%20Product%20Manager%20-%20Agentic%20Activation",
-  "company_about": "We want 6sense to be the best stop and the next stop of your career!",
+  "company_about": "6sense sells intent-data and predictive-analytics SaaS to B2B marketing and sales teams, plus AI agents and ad/email activation. Revenue is enterprise subscriptions. Competes with Demandbase, ZoomInfo and HubSpot.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=6sense&network=%5B%22S%22%5D"
  },
  {
   "about": "",
-  "blurb": "Product",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "pinterest",
-  "company_display": "Pinterest",
-  "company_line": null,
-  "company_name": "Pinterest",
-  "emailed": false,
-  "first_seen": "2026-12-09T00:16:13.078855+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "hidden": false,
-  "id": "b03f449ed654",
-  "last_seen": "2026-12-09",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-08T18:30:58+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Privacy",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "company_about": "Join the people behind the product to build a more positive internet for Pinterest users worldwide.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Product",
+  "blurb": "Per the title, owns consumer (B2C) product; the listing was blocked, so scope is unconfirmed.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "keeper-security",
@@ -14924,12 +15158,20 @@
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "consumer product, no data axis",
+    "hi"
+   ],
+   [
+    "security domain only",
+    "hi"
+   ],
+   [
+    "remote anywhere; unverified",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -14944,14 +15186,28 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Password and privileged-access management vendor (Keeper Security). (unclear)",
+   "context": "Keeper sells password managers and zero-trust privileged access to consumers and enterprises via subscriptions. Competes with 1Password, Bitwarden and LastPass.",
+   "context_source": "knowledge",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Per the title, owns consumer (B2C) product; the listing was blocked, so scope is unconfirmed.",
+   "source": "fallback",
+   "why": [
+    "consumer product, no data axis",
+    "security domain only",
+    "remote anywhere; unverified"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Consumer (B2C)",
   "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-product-manager-consumer-b2c?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0c88e42d70be&co=Keeper%20Security&ti=Senior%20Product%20Manager%2C%20Consumer%20%28B2C%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0c88e42d70be&co=Keeper%20Security&ti=Senior%20Product%20Manager%2C%20Consumer%20%28B2C%29",
-  "company_about": "",
+  "company_about": "Keeper sells password managers and zero-trust privileged access to consumers and enterprises via subscriptions. Competes with 1Password, Bitwarden and LastPass.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Keeper+Security&network=%5B%22S%22%5D"
  },
  {
