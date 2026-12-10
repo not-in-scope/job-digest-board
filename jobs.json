@@ -137,7 +137,7 @@
  },
  {
   "about": "Exa is building a search engine for the AI era.",
-  "blurb": "About the role Our goal is perfect search: the best results at the lowest latency. Data is a big part of that.",
+  "blurb": "Owns the Data Platform: provider onboarding, provider-facing usage reporting and new products on licensed data.",
   "bucket": "SF / Bay",
   "comp": "$160K \u2013 $270K",
   "company": "exa",
@@ -148,24 +148,20 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "ai",
-    "hi"
-   ],
-   [
-    "data",
-    "mid"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
+    "fit 6/10",
     "amber"
    ],
    [
-    "\u2605 warm contact",
-    "amber"
+    "Data platform + ETL/partner ingest",
+    "hi"
+   ],
+   [
+    "SF, $160-270K",
+    "hi"
+   ],
+   [
+    "Untitled PM at hot AI startup",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -183,14 +179,28 @@
    "data platform"
   ],
   "source": "ashby",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Exa builds a search API for AI agents and labs; $500M Series D at $7B valuation, ~100 people, mostly SF.",
+   "context": "Exa sells a web search and data API to AI agents, Fortune 500s and labs, billed on usage. It licenses data from provider partners and is building products on it. Competes with Google, Brave Search API, Perplexity's API and Tavily.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Data Platform: provider onboarding, provider-facing usage reporting and new products on licensed data.",
+   "source": "posting",
+   "why": [
+    "Data platform + ETL/partner ingest",
+    "SF, $160-270K",
+    "Untitled PM at hot AI startup"
+   ]
+  },
   "target": "c",
   "tier": "network",
   "title": "Product Manager, Data",
   "url": "https://jobs.ashbyhq.com/exa/489f5539-4e1c-44e7-bc73-624003f85757",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8b06644bd089&co=Exa&ti=Product%20Manager%2C%20Data",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8b06644bd089&co=Exa&ti=Product%20Manager%2C%20Data",
-  "company_about": "Search API for AI agents that need real-time web data, deep research, and structured content from one endpoint. Try our API for free.",
+  "company_about": "Exa sells a web search and data API to AI agents, Fortune 500s and labs, billed on usage. It licenses data from provider partners and is building products on it. Competes with Google, Brave Search API, Perplexity's API and Tavily.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
@@ -2376,7 +2386,7 @@
  },
  {
   "about": "",
-  "blurb": "As Principal Product Manager, you will own the product roadmap for the core storage platform and its developer experience, reporting to the GM of Agent Cloud. You will turn customer demand from AI builders and platform partners into products developers trust \u2026",
+  "blurb": "Owns the roadmap, pricing and developer experience for the core object storage platform.",
   "bucket": "Remote (US)",
   "comp": "$189\u2013320K",
   "company": "dropbox",
@@ -2387,33 +2397,26 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "devtools",
-    "mid"
+    "fit 6/10",
+    "amber"
    ],
    [
-    "energy",
+    "Data infrastructure, technical PM",
     "hi"
    ],
    [
-    "compliance",
+    "Principal, Remote US, $189-320K",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "Dev infra, no regulated-data axis",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "fa2ea9252cb0",
   "last_seen": "2026-12-10",
+  "liked": true,
   "location": "Remote - US: All locations",
   "posted": "2026-12-10T13:57:48-05:00",
   "role10": 5,
@@ -2428,17 +2431,30 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "status": "interested",
+  "status_at": "2026-12-10T20:05:05.547Z",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Dropbox's Agent Cloud is object storage for AI workloads, built on Tigris, a globally distributed S3-compatible store acquired in 2026.",
+   "context": "Dropbox sells file storage and collaboration; Agent Cloud sells usage-based storage to AI builders, GPU clouds and platform partners. Competes with AWS S3, Cloudflare R2 and Backblaze B2.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the roadmap, pricing and developer experience for the core object storage platform.",
+   "source": "posting",
+   "why": [
+    "Data infrastructure, technical PM",
+    "Principal, Remote US, $189-320K",
+    "Dev infra, no regulated-data axis"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Principal Product Manager, Dropbox Agent Cloud   ",
   "url": "https://jobs.dropbox.com/listing/8469729?gh_jid=8469729",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-10T20:05:05.547Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa2ea9252cb0&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Dropbox%20Agent%20Cloud%20%20%20",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa2ea9252cb0&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Dropbox%20Agent%20Cloud%20%20%20",
-  "company_about": "Discover a transformative career at Dropbox, where your impact matters. Embrace your true self, master your craft, and experiment boldly in a pioneering environment. Join our \u2026",
+  "company_about": "Dropbox sells file storage and collaboration; Agent Cloud sells usage-based storage to AI builders, GPU clouds and platform partners. Competes with AWS S3, Cloudflare R2 and Backblaze B2.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
  },
  {
@@ -2781,74 +2797,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fbc0ce46de40&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Corporate%20Site%29",
   "company_about": "Airwallex sells cross-border business banking, payment acceptance, card issuing and FX to SMBs and, via APIs, to platforms. It earns on FX spreads, interchange and payment fees. Competes with Stripe, Adyen, Wise and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
- },
- {
-  "about": "Socure is building the identity trust infrastructure for the digital economy \u2014 verifying 100% of good identities in real time and stopping fraud before it starts.",
-  "blurb": "Commercializes graph-powered products: packaging, pricing, APIs and go-to-market on the RiskOS platform.",
-  "bucket": "Seattle",
-  "comp": "$180K \u2013 $210K",
-  "company": "socure",
-  "company_display": "Socure",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-11T02:08:12.391218+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Regulated identity data domain",
-    "hi"
-   ],
-   [
-    "Commercial/pricing-heavy scope",
-    "hi"
-   ],
-   [
-    "Seattle or Remote; Senior match",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "0773745f0e46",
-  "last_seen": "2026-12-10",
-  "location": "Hub - New York / Hub - San Francisco / Hub - Seattle / Remote",
-  "posted": "2026-11-10T23:16:17.912000+00:00",
-  "role10": 5,
-  "role_pts": 25,
-  "score": 60,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 25",
-  "sector": "compliance",
-  "signals": [
-   "platform",
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-11T14:47:21Z",
-   "company": "Socure sells identity verification and fraud-prevention software built on a proprietary Identity Graph.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Commercializes graph-powered products: packaging, pricing, APIs and go-to-market on the RiskOS platform.",
-   "source": "posting",
-   "why": [
-    "Regulated identity data domain",
-    "Commercial/pricing-heavy scope",
-    "Seattle or Remote; Senior match"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Identity Graph Platform Products",
-  "url": "https://jobs.ashbyhq.com/socure/9b3db58d-1330-44f5-9530-1f21c38519f3",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0773745f0e46&co=Socure&ti=Senior%20Product%20Manager%2C%20Identity%20Graph%20Platform%20Products",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0773745f0e46&co=Socure&ti=Senior%20Product%20Manager%2C%20Identity%20Graph%20Platform%20Products",
-  "company_about": "Socure sells identity verification and fraud-prevention software built on a proprietary Identity Graph.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Socure&network=%5B%22S%22%5D"
  },
  {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
@@ -4492,57 +4440,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hims-And-Hers&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Portal Foundations",
-  "company": "ibotta",
-  "location": "Hybrid - Denver / Remote",
-  "url": "https://jobs.ashbyhq.com/ibotta/1860e49f-5947-4d03-a2c0-1e131a5ed827",
-  "posted": "2026-12-10T19:22:12.007000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$128\u2013153K",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "In this role, you will own the shared foundation of the IPN (Ibotta Performance Network) Portal: the platform layer that every campaign experience runs on, for the brands that advertise with us, the Ibotta teams that serve them, and the AI agents that \u2026",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Ibotta",
   "about": "Ibotta is seeking a Senior Product Manager, Portal Foundations to join our team and contribute to our mission to Make Every Purchase Rewarding.",
+  "blurb": "Owns the IPN client portal shell: navigation, org/account model and cross-tool campaign workflows.",
+  "bucket": "Remote (US)",
+  "comp": "$128\u2013153K",
+  "company": "ibotta",
+  "company_display": "Ibotta",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Ad-tech portal, no data axis",
+    "hi"
+   ],
+   [
+    "Denver hybrid, relocation",
+    "hi"
+   ],
+   [
+    "$128-153K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4f210c7fa63c",
+  "last_seen": "2026-12-10",
+  "location": "Hybrid - Denver / Remote",
+  "posted": "2026-12-10T19:22:12.007000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 50,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +16",
+  "sector": "devtools",
   "signals": [
    "data platform",
    "B2B"
   ],
-  "id": "4f210c7fa63c",
-  "score": 50,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Ibotta runs a cash-back app and a performance marketing network (IPN) selling campaigns to brands.",
+   "context": "Ibotta earns by charging brands to run cash-back and performance campaigns delivered through its app and partner retailers. Buyers are CPG brands and agencies. It competes with Fetch, Rakuten and retail media networks.",
+   "context_source": "knowledge",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the IPN client portal shell: navigation, org/account model and cross-tool campaign workflows.",
+   "source": "posting",
+   "why": [
+    "Ad-tech portal, no data axis",
+    "Denver hybrid, relocation",
+    "$128-153K below target"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Portal Foundations",
+  "url": "https://jobs.ashbyhq.com/ibotta/1860e49f-5947-4d03-a2c0-1e131a5ed827",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4f210c7fa63c&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Portal%20Foundations",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4f210c7fa63c&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Portal%20Foundations",
-  "company_about": "Make every purchase rewarding with our cash back app and performance marketing services.",
+  "company_about": "Ibotta earns by charging brands to run cash-back and performance campaigns delivered through its app and partner retailers. Buyers are CPG brands and agencies. It competes with Fetch, Rakuten and retail media networks.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ibotta&network=%5B%22S%22%5D"
  },
  {
@@ -6577,6 +6539,75 @@
  },
  {
   "about": "",
+  "blurb": "Owns reporting, analytics and Data API products showing travel managers spend, policy compliance and savings.",
+  "bucket": "Remote (US)",
+  "comp": "$181\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Data products + policy compliance",
+    "hi"
+   ],
+   [
+    "Remote US, $181-213K",
+    "hi"
+   ],
+   [
+    "Travel spend, no public good",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "ef875f83e9cf",
+  "last_seen": "2026-12-10",
+  "location": "Remote - US",
+  "posted": "2026-12-10T13:57:49-05:00",
+  "role10": 3,
+  "role_pts": 16,
+  "score": 38,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 16",
+  "sector": "devtools",
+  "signals": [
+   "compliance",
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns reporting, analytics and Data API products showing travel managers spend, policy compliance and savings.",
+   "source": "posting",
+   "why": [
+    "Data products + policy compliance",
+    "Remote US, $181-213K",
+    "Travel spend, no public good"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Travel Programs",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Productizes genomic AI models into shipped product surfaces: roadmap, evals, telemetry, readiness.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -7093,6 +7124,74 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b16896696dd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Platform",
   "company_about": "Bitwarden is an open-source password and secrets manager, HQ Santa Barbara, all-remote.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns the search-to-booking APIs: speed, booking success rates and supplier connectivity.",
+  "bucket": "Remote (US)",
+  "comp": "$181\u2013251K",
+  "company": "engine",
+  "company_display": "Engine",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Technical platform/API PM",
+    "hi"
+   ],
+   [
+    "Staff level, $181-251K",
+    "hi"
+   ],
+   [
+    "Travel domain, no mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "eca8e4671e0f",
+  "last_seen": "2026-12-10",
+  "location": "Remote - US",
+  "posted": "2026-12-10T16:14:32-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 35,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 13",
+  "sector": "devtools",
+  "signals": [
+   "api",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the search-to-booking APIs: speed, booking success rates and supplier connectivity.",
+   "source": "posting",
+   "why": [
+    "Technical platform/API PM",
+    "Staff level, $181-251K",
+    "Travel domain, no mission"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, API",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8229810003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eca8e4671e0f&co=Engine&ti=Staff%20Product%20Manager%2C%20API",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eca8e4671e0f&co=Engine&ti=Staff%20Product%20Manager%2C%20API",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8342,6 +8441,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=180ba228ca2c&co=Onit&ti=Senior%20Product%20Manager",
   "company_about": "Onit sells enterprise legal spend, contract and workflow management software to corporate legal departments. It competes with Thomson Reuters and Ironclad.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Onit&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+  "bucket": "Remote (US)",
+  "comp": "$154\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Supplier data quality as product",
+    "hi"
+   ],
+   [
+    "AI-driven data platform",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "471253f5ae28",
+  "last_seen": "2026-12-10",
+  "location": "Remote - US",
+  "posted": "2026-12-10T16:17:15-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 14,
+  "score_why": "unknown sector 10 \u00b7 role match 4",
+  "sector": "",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+   "source": "posting",
+   "why": [
+    "Supplier data quality as product",
+    "AI-driven data platform",
+    "Remote US, $154-213K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Content",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9601,61 +9767,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mcghealth&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$181\u2013213K",
-  "company": "engine",
-  "company_display": "Engine",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-10T19:03:11.189626+00:00",
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "ef875f83e9cf",
-  "last_seen": "2026-12-10",
-  "location": "Remote - US",
-  "posted": "2026-12-10T13:57:49-05:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 38,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 16",
-  "sector": "devtools",
-  "signals": [
-   "compliance",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Travel Programs",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
- },
- {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
   "blurb": "Owns consumer-side weight, hormone and GLP-1 care journeys end to end, execution-heavy.",
   "bucket": "SF / Bay",
@@ -10319,56 +10430,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=88d073bc48cb&co=Capgroup&ti=Principal%20Product%20Manager%20-%20Investment%20Analytics%20%28Fixed%20Income%29",
   "company_about": "Capital Group (Capital Research & Mgmt) is an investment manager; posting text was unavailable (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Capgroup&network=%5B%22S%22%5D"
- },
- {
-  "title": "Staff Product Manager, API",
-  "company": "engine",
-  "location": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8229810003",
-  "posted": "2026-12-10T16:14:32-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$181\u2013251K",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Engine",
-  "about": "",
-  "signals": [
-   "api",
-   "B2B"
-  ],
-  "id": "eca8e4671e0f",
-  "score": 35,
-  "role10": 3,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 13",
-  "summary": null,
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "api",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eca8e4671e0f&co=Engine&ti=Staff%20Product%20Manager%2C%20API",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eca8e4671e0f&co=Engine&ti=Staff%20Product%20Manager%2C%20API",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
   "about": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.",
@@ -11513,7 +11574,7 @@
  },
  {
   "about": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
-  "blurb": "About the role... Kids are one of Duolingo\u2019s fastest-growing groups of learners, but our product wasn\u2019t built with them in mind.",
+  "blurb": "Acts as GM for the kids and family business: sign-up, family accounts, parental controls and revenue.",
   "bucket": "Seattle",
   "comp": "$244\u2013366K",
   "company": "duolingo",
@@ -11524,25 +11585,26 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "consumer",
-    "mid"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "compliance",
+    "Consumer growth, no data axis",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "Seattle, $244-366K",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Education mission is modest credit",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "8b6618ff54f7",
   "last_seen": "2026-12-10",
+  "liked": true,
   "location": "Seattle, WA",
   "posted": "2026-12-10T13:55:53-05:00",
   "role10": 3,
@@ -11555,17 +11617,30 @@
    "AI/LLM"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "status": "interested",
+  "status_at": "2026-12-10T20:05:05.823Z",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Duolingo makes the language-learning app, with a mission of universal education; ~500M learners.",
+   "context": "Duolingo sells subscriptions (Super, Max) and ads to consumers learning languages, math and music. Competitors include Babbel, Busuu and Khan Academy. Its mission is education access.",
+   "context_source": "knowledge",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Acts as GM for the kids and family business: sign-up, family accounts, parental controls and revenue.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Seattle, $244-366K",
+    "Education mission is modest credit"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Staff Product Manager, Kids",
   "url": "https://careers.duolingo.com/jobs/8981476002?gh_jid=8981476002",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-10T20:05:05.823Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8b6618ff54f7&co=Duolingo&ti=Senior%20Staff%20Product%20Manager%2C%20Kids",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8b6618ff54f7&co=Duolingo&ti=Senior%20Staff%20Product%20Manager%2C%20Kids",
-  "company_about": "Read about how Duolingo works, and how our learning scientists are working to make education fun and accessible to everyone.",
+  "company_about": "Duolingo sells subscriptions (Super, Max) and ads to consumers learning languages, math and music. Competitors include Babbel, Busuu and Khan Academy. Its mission is education access.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Duolingo&network=%5B%22S%22%5D"
  },
  {
@@ -12489,57 +12564,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Veho-Tech-Inc&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Handshake AI",
-  "company": "handshake",
-  "location": "San Francisco, CA / New York, NY",
-  "url": "https://jobs.ashbyhq.com/handshake/685baba1-d855-4d54-8d1e-f0dde9dfc845",
-  "posted": "2026-12-10T21:40:07.062000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$250K \u2013 $290K",
-  "bucket": "SF / Bay",
-  "sector": "commerce",
-  "blurb": "The Role As the Product Manager for our Marketplace, you will own the core experience for our expert network. Your work will span first-time user onboarding, project allocations, expert identity augmentation, and more.",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Handshake",
   "about": "Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.",
+  "blurb": "Owns the expert-network marketplace: onboarding, project allocation and identity for contributors.",
+  "bucket": "SF / Bay",
+  "comp": "$250K \u2013 $290K",
+  "company": "handshake",
+  "company_display": "Handshake",
+  "company_line": "Lenny 100; career marketplace + AI data business",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Two-sided marketplace, ops-heavy",
+    "hi"
+   ],
+   [
+    "SF, $250-290K Staff",
+    "hi"
+   ],
+   [
+    "No energy/compliance axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4930fa8198c7",
+  "last_seen": "2026-12-10",
+  "location": "San Francisco, CA / New York, NY",
+  "posted": "2026-12-10T21:40:07.062000+00:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 27,
+  "score_why": "commerce sector 10 \u00b7 role match 13 \u00b7 target company +4",
+  "sector": "commerce",
   "signals": [
    "ai",
    "0\u21921"
   ],
-  "id": "4930fa8198c7",
-  "score": 27,
-  "role10": 3,
-  "tier": "other",
-  "target": "c",
-  "company_line": "Lenny 100; career marketplace + AI data business",
-  "score_why": "commerce sector 10 \u00b7 role match 13 \u00b7 target company +4",
-  "summary": null,
-  "fit_tags": [
-   [
-    "commerce",
-    "mid"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Handshake runs a career network (25M job seekers) and Handshake AI, which supplies expert human data to frontier AI labs; ~$1B run rate.",
+   "context": "Handshake sells expert-generated training and evaluation data to AI labs and recruiting tools to employers and universities. Revenue comes from lab data contracts and employer subscriptions. AI-data competitors include Scale AI, Surge AI and Mercor.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the expert-network marketplace: onboarding, project allocation and identity for contributors.",
+   "source": "posting",
+   "why": [
+    "Two-sided marketplace, ops-heavy",
+    "SF, $250-290K Staff",
+    "No energy/compliance axis"
    ]
-  ],
+  },
+  "target": "c",
+  "tier": "other",
+  "title": "Staff Product Manager, Handshake AI",
+  "url": "https://jobs.ashbyhq.com/handshake/685baba1-d855-4d54-8d1e-f0dde9dfc845",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4930fa8198c7&co=Handshake&ti=Staff%20Product%20Manager%2C%20Handshake%20AI",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4930fa8198c7&co=Handshake&ti=Staff%20Product%20Manager%2C%20Handshake%20AI",
-  "company_about": "The largest expert network for learning, earning, and growing careers in the AI economy, giving everyone an accessible first step into an AI-powered career.",
+  "company_about": "Handshake sells expert-generated training and evaluation data to AI labs and recruiting tools to employers and universities. Revenue comes from lab data contracts and employer subscriptions. AI-data competitors include Scale AI, Surge AI and Mercor.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Handshake&network=%5B%22S%22%5D"
  },
  {
@@ -12612,7 +12701,7 @@
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Owns the enterprise Admin and MSP provider-portal roadmap: provisioning, policies, multi-tenant billing and rollout.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "bitwarden",
@@ -12623,15 +12712,19 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "B2B SaaS admin features",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Remote US, comp not stated",
+    "hi"
+   ],
+   [
+    "No energy/data-platform axis",
     "hi"
    ]
   ],
@@ -12647,14 +12740,28 @@
   "sector": "",
   "signals": [],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Bitwarden is an open-source password manager and secrets manager, HQ Santa Barbara, serving enterprises, developers and individuals.",
+   "context": "Bitwarden sells per-seat password management to businesses, MSPs and individuals, with a free tier and open-source core. Competes with 1Password, Dashlane and LastPass.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the enterprise Admin and MSP provider-portal roadmap: provisioning, policies, multi-tenant billing and rollout.",
+   "source": "posting",
+   "why": [
+    "B2B SaaS admin features",
+    "Remote US, comp not stated",
+    "No energy/data-platform axis"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager - Admin & MSP",
   "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-admin-msp?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bbe4995d7297&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bbe4995d7297&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
-  "company_about": "Bitwarden is a freemium open-source password management service that is used to store sensitive information, such as website credentials, in an encrypted vault.",
+  "company_about": "Bitwarden sells per-seat password management to businesses, MSPs and individuals, with a free tier and open-source core. Competes with 1Password, Dashlane and LastPass.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
  },
  {
@@ -13385,7 +13492,7 @@
  },
  {
   "about": "",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
+  "blurb": "Owns Omni, the embeddable hotel-booking API and low-code storefront used by partner engineering teams.",
   "bucket": "Remote (US)",
   "comp": "$154\u2013213K",
   "company": "engine",
@@ -13396,12 +13503,20 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "devtools",
-    "mid"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Partner-facing API platform",
+    "hi"
+   ],
+   [
+    "Technical, detail-heavy role",
+    "hi"
+   ],
+   [
+    "Travel domain, no mission",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -13416,14 +13531,28 @@
   "sector": "devtools",
   "signals": [],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Omni, the embeddable hotel-booking API and low-code storefront used by partner engineering teams.",
+   "source": "posting",
+   "why": [
+    "Partner-facing API platform",
+    "Technical, detail-heavy role",
+    "Travel domain, no mission"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Omni",
   "url": "https://job-boards.greenhouse.io/engine/jobs/8229778003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9c1849e76660&co=Engine&ti=Senior%20Product%20Manager%2C%20Omni",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9c1849e76660&co=Engine&ti=Senior%20Product%20Manager%2C%20Omni",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
@@ -13883,7 +14012,7 @@
  },
  {
   "about": "",
-  "blurb": "R-112029",
+  "blurb": "Posting text unavailable; the role likely owns product for the Catalyze360 platform (unclear).",
   "bucket": "SF / Bay",
   "comp": null,
   "company": "lilly",
@@ -13894,21 +14023,26 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Posting unreadable, little to judge",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Staff level, SF or Remote US",
+    "hi"
+   ],
+   [
+    "Pharma, regulated-data possible",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "dc76123634da",
   "last_seen": "2026-12-10",
+  "liked": true,
   "location": "US, San Francisco CA / US, Remote",
   "posted": "2026-12-10T19:03:29.865880+00:00",
   "role10": 0,
@@ -13918,17 +14052,30 @@
   "sector": "",
   "signals": [],
   "source": "workday",
-  "summary": null,
+  "status": "interested",
+  "status_at": "2026-12-10T20:05:06.047Z",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Eli Lilly is a large pharmaceutical company; Catalyze360 appears to be its biotech support program (unclear).",
+   "context": "Lilly develops and sells prescription drugs globally. Catalyze360 is, to my knowledge, a Lilly offering that gives early biotechs lab and services access (unclear).",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Posting text unavailable; the role likely owns product for the Catalyze360 platform (unclear).",
+   "source": "fallback",
+   "why": [
+    "Posting unreadable, little to judge",
+    "Staff level, SF or Remote US",
+    "Pharma, regulated-data possible"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Staff Product Manager, Catalyze360",
   "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Staff-Product-Manager--Catalyze360_R-112029",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-10T20:05:06.047Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
-  "company_about": "",
+  "company_about": "Lilly develops and sells prescription drugs globally. Catalyze360 is, to my knowledge, a Lilly offering that gives early biotechs lab and services access (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lilly&network=%5B%22S%22%5D"
  },
  {
@@ -14380,46 +14527,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Payments",
-  "company": "engine",
-  "location": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8230056003",
-  "posted": "2026-12-10T16:20:12-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$154\u2013213K",
-  "bucket": "Remote (US)",
-  "sector": "fintech",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Engine",
   "about": "",
-  "signals": [],
-  "id": "c760d077051d",
-  "score": 16,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns payment acceptance, card issuing and fintech infrastructure for Engine's mature payments platform.",
+  "bucket": "Remote (US)",
+  "comp": "$154\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
   "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
   "fit_tags": [
    [
-    "fintech",
-    "mid"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Fintech, regulated-adjacent",
+    "hi"
+   ],
+   [
+    "No energy/data-platform axis",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "c760d077051d",
+  "last_seen": "2026-12-10",
+  "location": "Remote - US",
+  "posted": "2026-12-10T16:20:12-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 16,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "fintech",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns payment acceptance, card issuing and fintech infrastructure for Engine's mature payments platform.",
+   "source": "posting",
+   "why": [
+    "Fintech, regulated-adjacent",
+    "No energy/data-platform axis",
+    "Remote US, $154-213K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Payments",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8230056003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c760d077051d&co=Engine&ti=Senior%20Product%20Manager%2C%20Payments",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c760d077051d&co=Engine&ti=Senior%20Product%20Manager%2C%20Payments",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
@@ -14689,93 +14858,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Poshmark&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Content",
-  "company": "engine",
-  "location": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
-  "posted": "2026-12-10T16:17:15-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$154\u2013213K",
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
-  "role_pts": 4,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Engine",
   "about": "",
-  "signals": [
-   "AI/LLM"
-  ],
-  "id": "471253f5ae28",
-  "score": 14,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the login, auth and session platform (SSO, 2FA, passwordless) across Engine's travel and spend products.",
+  "bucket": "Remote (US)",
+  "comp": "$154\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 4",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "Identity/auth, not data-centric",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
+   ],
+   [
+    "Senior level matches",
+    "hi"
    ]
   ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
- },
- {
-  "title": "Senior Product Manager, Identity",
-  "company": "engine",
-  "location": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8229916003",
-  "posted": "2026-12-10T15:41:43-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$154\u2013213K",
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
-  "role_pts": 3,
-  "emailed": false,
   "hidden": false,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "id": "71a0309aa89e",
   "last_seen": "2026-12-10",
-  "company_display": "Engine",
-  "about": "",
+  "location": "Remote - US",
+  "posted": "2026-12-10T15:41:43-05:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 13,
+  "score_why": "unknown sector 10 \u00b7 role match 3",
+  "sector": "",
   "signals": [
    "B2B"
   ],
-  "id": "71a0309aa89e",
-  "score": 13,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 3",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "B2B",
-    "mid"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the login, auth and session platform (SSO, 2FA, passwordless) across Engine's travel and spend products.",
+   "source": "posting",
+   "why": [
+    "Identity/auth, not data-centric",
+    "Remote US, $154-213K",
+    "Senior level matches"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Identity",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8229916003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=71a0309aa89e&co=Engine&ti=Senior%20Product%20Manager%2C%20Identity",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=71a0309aa89e&co=Engine&ti=Senior%20Product%20Manager%2C%20Identity",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
@@ -15245,7 +15391,7 @@
  },
  {
   "about": "Engine has done the hard work on travel, offering perks competitors can't match thanks to our supply-side relationships.",
-  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
+  "blurb": "Owns growth funnel for the Engine card: onboarding, activation flows and first-use conversion.",
   "bucket": "Remote (US)",
   "comp": "$154\u2013213K",
   "company": "engine",
@@ -15256,12 +15402,20 @@
   "first_seen": "2026-12-10T19:03:11.189626+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Consumer-style growth PM",
+    "hi"
+   ],
+   [
+    "No data/platform scope",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -15276,14 +15430,28 @@
   "sector": "",
   "signals": [],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns growth funnel for the Engine card: onboarding, activation flows and first-use conversion.",
+   "source": "posting",
+   "why": [
+    "Consumer-style growth PM",
+    "No data/platform scope",
+    "Remote US, $154-213K"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Engine X",
   "url": "https://job-boards.greenhouse.io/engine/jobs/8230264003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=39c4e27e325c&co=Engine&ti=Senior%20Product%20Manager%2C%20Engine%20X",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=39c4e27e325c&co=Engine&ti=Senior%20Product%20Manager%2C%20Engine%20X",
-  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
