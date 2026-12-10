@@ -795,62 +795,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mercury&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
-  "company": "crusoe",
-  "location": "San Francisco, CA - US",
-  "url": "https://jobs.ashbyhq.com/Crusoe/b0a39581-eb77-4a2e-a0d9-d9d273477704",
-  "posted": "2026-12-09T23:00:48.248000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$215\u2013260K",
-  "bucket": "SF / Bay",
-  "sector": "energy",
-  "blurb": "We're looking for problem-solving, opportunity-finding teammates with a sense of urgency, who believe in the scale of our ambition and thrive on a path not fully paved \u2014 people who want to grow their careers alongside a team of experts across energy \u2026",
-  "role_pts": 30,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Crusoe",
   "about": "Crusoe is on a mission to accelerate the abundance of energy and intelligence .",
+  "blurb": "Owns product for provisioning, monitoring and maintaining Crusoe's GPU/CPU server fleet at scale.",
+  "bucket": "SF / Bay",
+  "comp": "$215\u2013260K",
+  "company": "crusoe",
+  "company_display": "Crusoe",
+  "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Energy-adjacent, but fleet ops",
+    "hi"
+   ],
+   [
+    "Staff scope, $215-260K, SF",
+    "hi"
+   ],
+   [
+    "Internal infra, not grid data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4e96ab7b97ba",
+  "last_seen": "2026-12-10",
+  "location": "San Francisco, CA - US",
+  "posted": "2026-12-09T23:00:48.248000+00:00",
+  "role10": 6,
+  "role_pts": 30,
+  "score": 85,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 30 \u00b7 target company +12",
+  "sector": "energy",
   "signals": [
    "ai",
    "infrastructure",
    "energy"
   ],
-  "id": "4e96ab7b97ba",
-  "score": 85,
-  "role10": 6,
-  "tier": "strong",
-  "target": "a",
-  "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 30 \u00b7 target company +12",
-  "summary": null,
-  "fit_tags": [
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "infrastructure",
-    "mid"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Crusoe is a vertically integrated AI infrastructure and cloud company with an energy-first approach.",
+   "context": "Crusoe builds data centers and sells GPU cloud compute for AI training and inference, siting capacity near cheap or stranded energy. It competes with CoreWeave, Lambda and the hyperscalers.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product for provisioning, monitoring and maintaining Crusoe's GPU/CPU server fleet at scale.",
+   "source": "posting",
+   "why": [
+    "Energy-adjacent, but fleet ops",
+    "Staff scope, $215-260K, SF",
+    "Internal infra, not grid data"
    ]
-  ],
+  },
+  "target": "a",
+  "tier": "strong",
+  "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+  "url": "https://jobs.ashbyhq.com/Crusoe/b0a39581-eb77-4a2e-a0d9-d9d273477704",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4e96ab7b97ba&co=Crusoe&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4e96ab7b97ba&co=Crusoe&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
-  "company_about": "Crusoe provides next-gen AI infrastructure and cloud compute using an energy-first approach. Deploy AI workloads at scale with reliable performance and 24/7 support.",
+  "company_about": "Crusoe builds data centers and sells GPU cloud compute for AI training and inference, siting capacity near cheap or stranded energy. It competes with CoreWeave, Lambda and the hyperscalers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Crusoe&network=%5B%22S%22%5D"
  },
  {
@@ -1684,62 +1694,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal Product Manager",
-  "company": "delinea",
-  "location": "U.S. Remote / Remote",
-  "url": "https://jobs.ashbyhq.com/delinea/6828d513-c029-4a4a-85d1-1ef4193c291e",
-  "posted": "2026-12-09T19:29:53.932000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$180K \u2013 $205K",
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "Summary: You will shape how Delinea helps organizations secure identities and control who can do what across their environments. You'll own the multi-year product strategy for authorization and privileged access across the Delinea platform: determining who \u2026",
-  "role_pts": 22,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Delinea",
   "about": "Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible.",
+  "blurb": "Owns multi-year strategy for authorization and privileged access across Delinea's identity security platform.",
+  "bucket": "Remote (US)",
+  "comp": "$180K \u2013 $205K",
+  "company": "delinea",
+  "company_display": "Delinea",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Remote US, Principal, $180-205K",
+    "hi"
+   ],
+   [
+    "Auditable/compliance angle",
+    "hi"
+   ],
+   [
+    "Security domain, no energy/data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "352a2a462477",
+  "last_seen": "2026-12-10",
+  "location": "U.S. Remote / Remote",
+  "posted": "2026-12-09T19:29:53.932000+00:00",
+  "role10": 4,
+  "role_pts": 22,
+  "score": 65,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 your \ud83d\udc4d +8",
+  "sector": "compliance",
   "signals": [
    "energy",
    "compliance",
    "B2B"
   ],
-  "id": "352a2a462477",
-  "score": 65,
-  "role10": 4,
-  "tier": "strong",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Delinea sells privileged access management and identity security software to enterprises.",
+   "context": "Delinea sells privileged access management and identity security to enterprise IT and security teams on subscription. It competes with CyberArk, BeyondTrust and Okta/Microsoft in identity.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns multi-year strategy for authorization and privileged access across Delinea's identity security platform.",
+   "source": "posting",
+   "why": [
+    "Remote US, Principal, $180-205K",
+    "Auditable/compliance angle",
+    "Security domain, no energy/data"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Principal Product Manager",
+  "url": "https://jobs.ashbyhq.com/delinea/6828d513-c029-4a4a-85d1-1ef4193c291e",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=352a2a462477&co=Delinea&ti=Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=352a2a462477&co=Delinea&ti=Principal%20Product%20Manager",
-  "company_about": "Try Delinea's AI-driven identity security, authorization and PAM solutions to secure privileged access across your organization in real time.",
+  "company_about": "Delinea sells privileged access management and identity security to enterprise IT and security teams on subscription. It competes with CyberArk, BeyondTrust and Okta/Microsoft in identity.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Delinea&network=%5B%22S%22%5D"
  },
  {
@@ -3862,121 +3882,141 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-  "company": "brex",
-  "location": "Seattle, Washington, United States",
-  "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
-  "posted": "2026-12-09T19:58:09-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$240\u2013300K",
-  "bucket": "Seattle",
-  "sector": "fintech",
-  "blurb": "What you\u2019ll do As a Staff Product Manager on our Growth team, you will operate at the intersection of product strategy, technical depth, and business impact. The team owns how businesses come to Brex and become active customers: applying, getting approved for \u2026",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Brex",
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
+  "bucket": "Seattle",
+  "comp": "$240\u2013300K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Growth/funnel PM, no data axis",
+    "hi"
+   ],
+   [
+    "Staff scope, $240-300K",
+    "hi"
+   ],
+   [
+    "Seattle onsite option; fintech credit",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "267a4ee93973",
+  "last_seen": "2026-12-10",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-12-09T19:58:09-05:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 52,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
+  "sector": "fintech",
   "signals": [
    "energy",
    "compliance",
    "B2B"
   ],
-  "id": "267a4ee93973",
-  "score": 52,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Brex is a corporate card, banking and spend-management platform used by tens of thousands of companies.",
+   "context": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
+   "source": "posting",
+   "why": [
+    "Growth/funnel PM, no data axis",
+    "Staff scope, $240-300K",
+    "Seattle onsite option; fintech credit"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+  "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=267a4ee93973&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=267a4ee93973&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
-  "company_about": "Simplify expense management with Brex's finance platform. From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "company_about": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-  "company": "brex",
-  "location": "San Francisco, California, United States",
-  "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
-  "posted": "2026-12-09T19:58:07-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$240\u2013300K",
-  "bucket": "SF / Bay",
-  "sector": "fintech",
-  "blurb": "What you\u2019ll do As a Staff Product Manager on our Growth team, you will operate at the intersection of product strategy, technical depth, and business impact. The team owns how businesses come to Brex and become active customers: applying, getting approved for \u2026",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Brex",
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
+  "blurb": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
+  "bucket": "SF / Bay",
+  "comp": "$240\u2013300K",
+  "company": "brex",
+  "company_display": "Brex",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Growth/funnel PM, no data axis",
+    "hi"
+   ],
+   [
+    "Staff scope, $240-300K",
+    "hi"
+   ],
+   [
+    "SF onsite option; fintech credit",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "1ab89bd0d5ab",
+  "last_seen": "2026-12-10",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-09T19:58:07-05:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 52,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
+  "sector": "fintech",
   "signals": [
    "energy",
    "compliance",
    "B2B"
   ],
-  "id": "1ab89bd0d5ab",
-  "score": 52,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Brex is a corporate card, banking and spend-management platform used by tens of thousands of companies.",
+   "context": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
+   "source": "posting",
+   "why": [
+    "Growth/funnel PM, no data axis",
+    "Staff scope, $240-300K",
+    "SF onsite option; fintech credit"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+  "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1ab89bd0d5ab&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1ab89bd0d5ab&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
-  "company_about": "Simplify expense management with Brex's finance platform. From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "company_about": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
@@ -4590,6 +4630,77 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=69186176caf9&co=Hims-And-Hers&ti=Product%20Manager%2C%20EMR%20Platform",
   "company_about": "Hims & Hers earns subscription and per-order revenue from consumers for treatments such as hair loss and weight management. It competes with Ro, Teladoc and Amazon One Medical.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hims-And-Hers&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "SeatGeek believes live events are powerful experiences that unite humans.",
+  "blurb": "Owns venue experience, payments and rightsholder tooling for SeatGeek's ticketing products.",
+  "bucket": "Remote (US)",
+  "comp": "$130\u2013188K",
+  "company": "seatgeek",
+  "company_display": "Seatgeek",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer ticketing, no data axis",
+    "hi"
+   ],
+   [
+    "Payments touches compliance",
+    "hi"
+   ],
+   [
+    "$130-188K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "050c33f3f1ad",
+  "last_seen": "2026-12-10",
+  "location": "Remote - United States",
+  "posted": "2026-12-09T10:59:17-05:00",
+  "role10": 4,
+  "role_pts": 18,
+  "score": 50,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 18 \u00b7 your \ud83d\udc4d +16",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "data platform"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "SeatGeek is a live-event ticketing marketplace serving fans and rightsholders (teams, venues).",
+   "context": "SeatGeek is a ticketing marketplace for live events, selling to fans and to teams/venues (rightsholders) via software and fees. It competes with Ticketmaster, StubHub and Vivid Seats.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns venue experience, payments and rightsholder tooling for SeatGeek's ticketing products.",
+   "source": "posting",
+   "why": [
+    "Consumer ticketing, no data axis",
+    "Payments touches compliance",
+    "$130-188K below target"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager",
+  "url": "https://seatgeek.com/jobs/8469078?gh_jid=8469078",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-10T05:28:33.179Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=050c33f3f1ad&co=Seatgeek&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=050c33f3f1ad&co=Seatgeek&ti=Senior%20Product%20Manager",
+  "company_about": "SeatGeek is a ticketing marketplace for live events, selling to fans and to teams/venues (rightsholders) via software and fees. It competes with Ticketmaster, StubHub and Vivid Seats.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Seatgeek&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -5461,6 +5572,7 @@
   "tier": "good",
   "title": "Principal Product Manager - NVIDIA Data Services",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Product-Manager---NVIDIA-Data-Services_JR2029673",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f0a330c832b1&co=Nvidia&ti=Principal%20Product%20Manager%20-%20NVIDIA%20Data%20Services",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f0a330c832b1&co=Nvidia&ti=Principal%20Product%20Manager%20-%20NVIDIA%20Data%20Services",
   "company_about": "NVIDIA's Data Services team builds internal data platforms for AI researchers; the company is a large public chipmaker.",
@@ -6347,6 +6459,74 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0d32c64d4f45&co=Adyen&ti=Principal%20Product%20Manager%2C%20Internal%20AI%20Products",
   "company_about": "Adyen is a payments platform serving large merchants; this is a newly funded internal AI products team.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns billing, identity and cloud marketplace product for Deepgram's API platform.",
+  "bucket": "Remote (US)",
+  "comp": "$200K \u2013 $268K",
+  "company": "deepgram",
+  "company_display": "Deepgram",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Billing/metering platform, Staff",
+    "hi"
+   ],
+   [
+    "Remote US, $200-268K",
+    "hi"
+   ],
+   [
+    "Monetization plumbing, no domain fit",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "efe6ac7fdb40",
+  "last_seen": "2026-12-10",
+  "location": "USA - Remote / Remote",
+  "posted": "2026-12-09T16:35:28.065000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 42,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Deepgram sells speech and voice-agent APIs; 5,000+ orgs and 650,000 developers use it.",
+   "context": "Deepgram sells speech-to-text, text-to-speech and voice-agent APIs to developers and enterprises, billed by usage. It competes with AssemblyAI, ElevenLabs and big-cloud speech APIs.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns billing, identity and cloud marketplace product for Deepgram's API platform.",
+   "source": "posting",
+   "why": [
+    "Billing/metering platform, Staff",
+    "Remote US, $200-268K",
+    "Monetization plumbing, no domain fit"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Billing, Identity & Marketplace",
+  "url": "https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=efe6ac7fdb40&co=Deepgram&ti=Staff%20Product%20Manager%2C%20Billing%2C%20Identity%20%26%20Marketplace",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=efe6ac7fdb40&co=Deepgram&ti=Staff%20Product%20Manager%2C%20Billing%2C%20Identity%20%26%20Marketplace",
+  "company_about": "Deepgram sells speech-to-text, text-to-speech and voice-agent APIs to developers and enterprises, billed by usage. It competes with AssemblyAI, ElevenLabs and big-cloud speech APIs.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Deepgram&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -7660,6 +7840,74 @@
  },
  {
   "about": "",
+  "blurb": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "pinterest",
+  "company_display": "Pinterest",
+  "company_line": null,
+  "company_name": "Pinterest",
+  "emailed": false,
+  "first_seen": "2026-12-09T00:16:13.078855+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "privacy/compliance data fit",
+    "hi"
+   ],
+   [
+    "consumer ad platform",
+    "hi"
+   ],
+   [
+    "remote listing, unverified",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "b03f449ed654",
+  "last_seen": "2026-12-10",
+  "liked": true,
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-08T18:30:58+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 26,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "status": "interested",
+  "status_at": "2026-12-09T16:02:06.771Z",
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Social image-discovery platform with a large consumer ad business (Pinterest).",
+   "context": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
+   "source": "fallback",
+   "why": [
+    "privacy/compliance data fit",
+    "consumer ad platform",
+    "remote listing, unverified"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Privacy",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
+  "company_about": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Appears to own the accounting product area at Staff level.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -8310,74 +8558,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=676554fd108f&co=Codeforamerica&ti=Principal%20Product%20Manager",
   "company_about": "Code for America is a nonprofit helping governments deliver digital services.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Codeforamerica&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "pinterest",
-  "company_display": "Pinterest",
-  "company_line": null,
-  "company_name": "Pinterest",
-  "emailed": false,
-  "first_seen": "2026-12-09T00:16:13.078855+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "privacy/compliance data fit",
-    "hi"
-   ],
-   [
-    "consumer ad platform",
-    "hi"
-   ],
-   [
-    "remote listing, unverified",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b03f449ed654",
-  "last_seen": "2026-12-10",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-08T18:30:58+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-09T14:46:36Z",
-   "company": "Social image-discovery platform with a large consumer ad business (Pinterest).",
-   "context": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
-   "context_source": "knowledge",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Per the title, owns privacy product work; the listing was blocked, so scope is unconfirmed.",
-   "source": "fallback",
-   "why": [
-    "privacy/compliance data fit",
-    "consumer ad platform",
-    "remote listing, unverified"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Privacy",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-09T16:02:06.771Z",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b03f449ed654&co=Pinterest&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "company_about": "Pinterest sells ads to brands against visual-discovery traffic from hundreds of millions of users. Competes with Meta, Google and TikTok for ad budgets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9522,7 +9702,7 @@
   ],
   "hidden": false,
   "id": "55984b88cab0",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "Washington - Seattle Campus",
   "posted": "2026-11-16T23:00:57.669950+00:00",
@@ -9554,6 +9734,7 @@
   "tier": "other",
   "title": "Principal Product Manager, UI Platform",
   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Principal-Product-Manager--UI-Platform_R-111284",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55984b88cab0&co=Expedia&ti=Principal%20Product%20Manager%2C%20UI%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55984b88cab0&co=Expedia&ti=Principal%20Product%20Manager%2C%20UI%20Platform",
   "company_about": "Expedia Group: online travel marketplace (title only).",
@@ -9624,114 +9805,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=123b7325304b&co=Chainguard&ti=Senior%20Product%20Manager%2C%20Partnerships%20%26%20Integrations",
   "company_about": "Chainguard: hardened open source software builds; venture-backed, Fortune 500 customers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Chainguard&network=%5B%22S%22%5D"
- },
- {
-  "title": "Staff Product Manager, Billing, Identity & Marketplace",
-  "company": "deepgram",
-  "location": "USA - Remote / Remote",
-  "url": "https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
-  "posted": "2026-12-09T16:35:28.065000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$200K \u2013 $268K",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "Company Overview Deepgram is bringing the world\u2019s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak.",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Deepgram",
-  "about": "",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "id": "efe6ac7fdb40",
-  "score": 42,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=efe6ac7fdb40&co=Deepgram&ti=Staff%20Product%20Manager%2C%20Billing%2C%20Identity%20%26%20Marketplace",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=efe6ac7fdb40&co=Deepgram&ti=Staff%20Product%20Manager%2C%20Billing%2C%20Identity%20%26%20Marketplace",
-  "company_about": "Power enterprise voice solutions with Deepgram\u2019s Speech-to-Text, Text-to-Speech, and Voice Agent APIs. Real-time, accurate, and built for scale.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Deepgram&network=%5B%22S%22%5D"
- },
- {
-  "title": "Senior Product Manager",
-  "company": "seatgeek",
-  "location": "Remote - United States",
-  "url": "https://seatgeek.com/jobs/8469078?gh_jid=8469078",
-  "posted": "2026-12-09T10:59:17-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$130\u2013188K",
-  "bucket": "Remote (US)",
-  "sector": "fintech",
-  "blurb": "We are looking for an experienced Product Manager (open to varying levels of experience) to join SeatGeek\u2019s Product team to help shape and execute our product strategy and roadmap. SeatGeek prides itself on beating industry competitors through a superior user \u2026",
-  "role_pts": 18,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Seatgeek",
-  "about": "SeatGeek believes live events are powerful experiences that unite humans.",
-  "signals": [
-   "compliance",
-   "data platform"
-  ],
-  "id": "050c33f3f1ad",
-  "score": 42,
-  "role10": 4,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 18 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=050c33f3f1ad&co=Seatgeek&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=050c33f3f1ad&co=Seatgeek&ti=Senior%20Product%20Manager",
-  "company_about": "SeatGeek is a ticketing platform headquartered in New York City that enables users to buy and sell tickets for live sports, concerts, and theater events through its website and \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Seatgeek&network=%5B%22S%22%5D"
  },
  {
   "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
@@ -10293,7 +10366,7 @@
   ],
   "hidden": false,
   "id": "fdf2a7bb0aee",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "New York / Remote New Jersey / McLean / Remote North Carolina / Remote Massachusetts",
   "posted": "2026-11-19T21:43:59.112587+00:00",
@@ -10324,6 +10397,7 @@
   "tier": "other",
   "title": "Sr. Product Manager, Customer Journey & Engagement Platform",
   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Sr-Product-Manager--Customer-Journey---Engagement-Platform_R173565",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
   "company_about": "Adobe, large software company; this is its customer journey and engagement platform team (unclear).",
@@ -10970,7 +11044,7 @@
   ],
   "hidden": false,
   "id": "141b0313ef05",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "Washington - Seattle Campus",
   "posted": "2026-11-24T22:32:03.585902+00:00",
@@ -11000,6 +11074,7 @@
   "tier": "other",
   "title": "Senior Product Manager, Search & Recommendations Quality",
   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Senior-Product-Manager--Search---Recommendations-Quality_R-109927",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=141b0313ef05&co=Expedia&ti=Senior%20Product%20Manager%2C%20Search%20%26%20Recommendations%20Quality",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=141b0313ef05&co=Expedia&ti=Senior%20Product%20Manager%2C%20Search%20%26%20Recommendations%20Quality",
   "company_about": "Expedia is a large online travel company; no posting text available.",
@@ -11200,7 +11275,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-09T12:52:01.608406+00:00",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -11534,6 +11609,7 @@
   "tier": "other",
   "title": "Sr Lead Product Manager",
   "url": "https://earlywarning.wd5.myworkdayjobs.com/en-US/earlywarningcareers/job/New-York-City/Sr-Lead-Product-Manager--Merchant-Integrations-_REQ2026912",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c5229d292e1f&co=Earlywarning&ti=Sr%20Lead%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c5229d292e1f&co=Earlywarning&ti=Sr%20Lead%20Product%20Manager",
   "company_about": "Early Warning (Workday listing); URL suggests Merchant Integrations; text unavailable (unclear).",
@@ -11674,52 +11750,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager - Admin & MSP",
-  "company": "bitwarden",
-  "location": "Remote",
-  "url": "https://bitwarden.com/careers/8229749003/?gh_jid=8229749003",
-  "posted": "2026-12-09T14:16:44-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$180\u2013200K",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "As Senior Product Manager, Admin and MSP at Bitwarden, you will own the strategy and execution for two of our most important customer personas: the IT and security administrators who run Bitwarden inside their organizations, and the managed service providers \u2026",
-  "role_pts": 3,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Bitwarden",
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
-  "signals": [
-   "B2B"
-  ],
-  "id": "f57dac12f8cd",
-  "score": 33,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
+  "bucket": "Remote (US)",
+  "comp": "$180\u2013200K",
+  "company": "bitwarden",
+  "company_display": "Bitwarden",
   "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
-    "devtools",
-    "mid"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "B2B",
-    "mid"
+    "Remote US, $180-200K",
+    "hi"
    ],
    [
-    "you liked similar",
+    "B2B admin features, no data axis",
+    "hi"
+   ],
+   [
+    "Security SaaS, no energy/climate",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "f57dac12f8cd",
+  "last_seen": "2026-12-10",
+  "location": "Remote",
+  "posted": "2026-12-09T14:16:44-05:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 33,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Bitwarden is an open-source password and secrets manager sold to enterprises, MSPs and individuals; founded 2016.",
+   "context": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
+   "source": "posting",
+   "why": [
+    "Remote US, $180-200K",
+    "B2B admin features, no data axis",
+    "Security SaaS, no energy/climate"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Admin & MSP",
+  "url": "https://bitwarden.com/careers/8229749003/?gh_jid=8229749003",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
-  "company_about": "Bitwarden is a freemium open-source password management service that is used to store sensitive information, such as website credentials, in an encrypted vault.",
+  "company_about": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
  },
  {
@@ -12780,6 +12874,69 @@
  },
  {
   "about": "",
+  "blurb": "Owns anti-scam strategy for fake merchants and deceptive commerce content across policy, ops and ML.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "pinterest",
+  "company_display": "Pinterest",
+  "company_line": null,
+  "company_name": "Pinterest",
+  "emailed": true,
+  "first_seen": "2026-11-27T22:15:43.108193+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Trust and safety, not data platform",
+    "hi"
+   ],
+   [
+    "US remote, $140-288K",
+    "hi"
+   ],
+   [
+    "Consumer platform, no audit axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e388e0a92d99",
+  "last_seen": "2026-12-10",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-11-27T06:03:16+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 26,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-11-27T23:47:26Z",
+   "company": "Pinterest is a visual discovery platform for ideas and shopping.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns anti-scam strategy for fake merchants and deceptive commerce content across policy, ops and ML.",
+   "source": "posting",
+   "why": [
+    "Trust and safety, not data platform",
+    "US remote, $140-288K",
+    "Consumer platform, no audit axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Deceptive Content",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e388e0a92d99&co=Pinterest&ti=Senior%20Product%20Manager%2C%20Deceptive%20Content",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e388e0a92d99&co=Pinterest&ti=Senior%20Product%20Manager%2C%20Deceptive%20Content",
+  "company_about": "Pinterest is a visual discovery platform for ideas and shopping.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Principal PM for Firefly Builder; posting text unavailable.",
   "bucket": "SF / Bay",
   "comp": null,
@@ -13105,6 +13262,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Marketplace Growth",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Sunnyvale-California/Staff-Product-Manager--Spotlight-Monetization---Ad-Marketplace-Growth_R0046922",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "company_about": "Snap Inc. runs Snapchat, Bitmoji and Specs; this role sits in its Ads Platform org.",
@@ -13768,50 +13926,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Oura&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Web Experience",
-  "company": "dropbox",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-09T18:34:46+00:00",
-  "source": "wwr",
-  "company_name": "Dropbox",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Dropbox",
   "about": "",
-  "signals": [],
-  "id": "eb116bcbcc5c",
-  "score": 18,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns Dropbox.com web experience: customer journeys, shared web capabilities and campaign launches within Marketing.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "dropbox",
+  "company_display": "Dropbox",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
+  "company_name": "Dropbox",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 2/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Marketing web PM, no data axis",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Needs 7+ yrs web products",
+    "hi"
+   ],
+   [
+    "Reports to Group Manager",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "eb116bcbcc5c",
+  "last_seen": "2026-12-10",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-09T18:34:46+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 18,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Dropbox sells cloud file storage and collaboration software to consumers and businesses.",
+   "context": "Dropbox sells file storage, sharing and document tools through free-to-paid subscriptions and team plans. It competes with Google Drive, Box and Microsoft OneDrive.",
+   "context_source": "knowledge",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Dropbox.com web experience: customer journeys, shared web capabilities and campaign launches within Marketing.",
+   "source": "posting",
+   "why": [
+    "Marketing web PM, no data axis",
+    "Needs 7+ yrs web products",
+    "Reports to Group Manager"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Web Experience",
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eb116bcbcc5c&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eb116bcbcc5c&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
-  "company_about": "Discover a transformative career at Dropbox, where your impact matters. Embrace your true self, master your craft, and experiment boldly in a pioneering environment. Join our \u2026",
+  "company_about": "Dropbox sells file storage, sharing and document tools through free-to-paid subscriptions and team plans. It competes with Google Drive, Box and Microsoft OneDrive.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
  },
  {
@@ -13864,69 +14040,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nelnet&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns anti-scam strategy for fake merchants and deceptive commerce content across policy, ops and ML.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "pinterest",
-  "company_display": "Pinterest",
-  "company_line": null,
-  "company_name": "Pinterest",
-  "emailed": true,
-  "first_seen": "2026-11-27T22:15:43.108193+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Trust and safety, not data platform",
-    "hi"
-   ],
-   [
-    "US remote, $140-288K",
-    "hi"
-   ],
-   [
-    "Consumer platform, no audit axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e388e0a92d99",
-  "last_seen": "2026-12-10",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-27T06:03:16+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-27T23:47:26Z",
-   "company": "Pinterest is a visual discovery platform for ideas and shopping.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns anti-scam strategy for fake merchants and deceptive commerce content across policy, ops and ML.",
-   "source": "posting",
-   "why": [
-    "Trust and safety, not data platform",
-    "US remote, $140-288K",
-    "Consumer platform, no audit axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Deceptive Content",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e388e0a92d99&co=Pinterest&ti=Senior%20Product%20Manager%2C%20Deceptive%20Content",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e388e0a92d99&co=Pinterest&ti=Senior%20Product%20Manager%2C%20Deceptive%20Content",
-  "company_about": "Pinterest is a visual discovery platform for ideas and shopping.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14089,7 +14202,7 @@
   ],
   "hidden": false,
   "id": "495a11509c48",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "San Francisco, California, United States",
   "posted": "2026-11-18T00:00:00+00:00",
@@ -14119,7 +14232,7 @@
   "tier": "other",
   "title": "Senior Staff Product Manager",
   "url": "https://apply.workable.com/j/2DE2DDE345",
-  "verified_at": "2026-12-02T14:48:12.539065+00:00",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=495a11509c48&co=Raydar&ti=Senior%20Staff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=495a11509c48&co=Raydar&ti=Senior%20Staff%20Product%20Manager",
   "company_about": "Raydar: company and product unclear from the listing (unclear).",
@@ -14223,7 +14336,7 @@
   ],
   "hidden": false,
   "id": "e0c4bd5e84bf",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "Remote WA",
   "posted": "2026-11-12T23:15:45.051147+00:00",
@@ -14253,6 +14366,7 @@
   "tier": "other",
   "title": "Sr. Product Manager, Customer Success",
   "url": "https://recar.wd108.myworkdayjobs.com/en-US/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
+  "verified_at": "2026-12-10T14:46:45.271880+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e0c4bd5e84bf&co=Recar&ti=Sr.%20Product%20Manager%2C%20Customer%20Success",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e0c4bd5e84bf&co=Recar&ti=Sr.%20Product%20Manager%2C%20Customer%20Success",
   "company_about": "Recar (Workday listing, Remote WA); posting text unavailable, company business unclear.",
@@ -14320,6 +14434,74 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=43c50cf78563&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
   "company_about": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Ads quality delivery PM, inferred from title only; scope not stated.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "pinterest",
+  "company_display": "Pinterest",
+  "company_line": null,
+  "company_name": "Pinterest",
+  "emailed": true,
+  "first_seen": "2026-12-03T16:01:40.930066+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "ads, no data-platform axis",
+    "hi"
+   ],
+   [
+    "remote 'anywhere', US unverified",
+    "hi"
+   ],
+   [
+    "text unavailable; low confidence",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "3661e3de32d5",
+  "last_seen": "2026-12-10",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-03T06:02:37+00:00",
+  "role10": 0,
+  "role_pts": -10,
+  "score": 16,
+  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-03T23:46:43Z",
+   "company": "Pinterest, a visual discovery social platform; posting text unavailable (unclear).",
+   "context": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Ads quality delivery PM, inferred from title only; scope not stated.",
+   "source": "fallback",
+   "why": [
+    "ads, no data-platform axis",
+    "remote 'anywhere', US unverified",
+    "text unavailable; low confidence"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Sr. Product Manager, Ads Quality Delivery",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-10T05:28:35.660Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
+  "company_about": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -16577,71 +16759,6 @@
  },
  {
   "about": "",
-  "blurb": "Ads quality delivery PM, inferred from title only; scope not stated.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "pinterest",
-  "company_display": "Pinterest",
-  "company_line": null,
-  "company_name": "Pinterest",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "ads, no data-platform axis",
-    "hi"
-   ],
-   [
-    "remote 'anywhere', US unverified",
-    "hi"
-   ],
-   [
-    "text unavailable; low confidence",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "3661e3de32d5",
-  "last_seen": "2026-12-10",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-03T06:02:37+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 8,
-  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Pinterest, a visual discovery social platform; posting text unavailable (unclear).",
-   "context": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
-   "context_source": "knowledge",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Ads quality delivery PM, inferred from title only; scope not stated.",
-   "source": "fallback",
-   "why": [
-    "ads, no data-platform axis",
-    "remote 'anywhere', US unverified",
-    "text unavailable; low confidence"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager, Ads Quality Delivery",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
-  "company_about": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Staff PM for agentic ads buying, per title only (unclear).",
   "bucket": "Remote (US)",
   "comp": null,
@@ -16707,48 +16824,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager - Social Trading",
-  "company": "trust-wallet",
-  "location": "Remote - Global / Remote",
-  "url": "https://jobs.ashbyhq.com/trust-wallet/8ffbbd61-048b-4064-a7a2-fc9d59c09f27",
-  "posted": "2026-12-09T16:29:41.874000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "About the role We are looking for a Senior Product Manager to take Trust Wallet's social trading product from launch to scale. The first version of our social trading platform is live.",
-  "role_pts": -7,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "last_seen": "2026-12-10",
-  "company_display": "Trust-Wallet",
   "about": "",
+  "blurb": "Takes the social trading product from launch to scale, driving users and trading volume.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "trust-wallet",
+  "company_display": "Trust-Wallet",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 1/10",
+    "amber"
+   ],
+   [
+    "Consumer crypto growth",
+    "hi"
+   ],
+   [
+    "No comp; 'Remote - Global'",
+    "hi"
+   ],
+   [
+    "No data or regulated axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "3c4f3b132546",
+  "last_seen": "2026-12-10",
+  "location": "Remote - Global / Remote",
+  "posted": "2026-12-09T16:29:41.874000+00:00",
+  "role10": 0,
+  "role_pts": -7,
+  "score": 3,
+  "score_why": "unknown sector 10 \u00b7 role match -7",
+  "sector": "",
   "signals": [
    "0\u21921"
   ],
-  "id": "3c4f3b132546",
-  "score": 3,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match -7",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "0\u21921",
-    "mid"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Trust Wallet is a self-custody crypto wallet app for consumers.",
+   "context": "Trust Wallet is a self-custody multi-chain crypto wallet monetized through swaps, buy/sell and trading fees. It competes with MetaMask, Phantom and Coinbase Wallet.",
+   "context_source": "knowledge",
+   "fit": 1,
+   "model": "claude-sonnet-5-5",
+   "role": "Takes the social trading product from launch to scale, driving users and trading volume.",
+   "source": "posting",
+   "why": [
+    "Consumer crypto growth",
+    "No comp; 'Remote - Global'",
+    "No data or regulated axis"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Social Trading",
+  "url": "https://jobs.ashbyhq.com/trust-wallet/8ffbbd61-048b-4064-a7a2-fc9d59c09f27",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3c4f3b132546&co=Trust-Wallet&ti=Senior%20Product%20Manager%20-%20Social%20Trading",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3c4f3b132546&co=Trust-Wallet&ti=Senior%20Product%20Manager%20-%20Social%20Trading",
-  "company_about": "Unlock the power of your cryptocurrency assets and explore the world of Web3 with Trust. The leading self-custody multi-chain platform. Download Trust app now!",
+  "company_about": "Trust Wallet is a self-custody multi-chain crypto wallet monetized through swaps, buy/sell and trading fees. It competes with MetaMask, Phantom and Coinbase Wallet.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trust-Wallet&network=%5B%22S%22%5D"
  },
  {
