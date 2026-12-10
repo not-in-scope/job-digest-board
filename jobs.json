@@ -136,6 +136,64 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager, Data",
+  "company": "exa",
+  "location": "San Francisco, California",
+  "url": "https://jobs.ashbyhq.com/exa/489f5539-4e1c-44e7-bc73-624003f85757",
+  "posted": "2026-12-10T07:42:25.025000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$160K \u2013 $270K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "About the role Our goal is perfect search: the best results at the lowest latency. Data is a big part of that.",
+  "role_pts": 19,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Exa",
+  "about": "Exa is building a search engine for the AI era.",
+  "signals": [
+   "data",
+   "data platform"
+  ],
+  "id": "8b06644bd089",
+  "score": 57,
+  "role10": 4,
+  "tier": "network",
+  "target": "c",
+  "company_line": "Knows Tanner Heaphy (VP Sales); AI search infra",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 19 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "data",
+    "mid"
+   ],
+   [
+    "data platform",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8b06644bd089&co=Exa&ti=Product%20Manager%2C%20Data",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8b06644bd089&co=Exa&ti=Product%20Manager%2C%20Data",
+  "company_about": "Search API for AI agents that need real-time web data, deep research, and structured content from one endpoint. Try our API for free.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
   "blurb": "Owns product strategy and roadmap for ChatGPT Sites: a full-stack surface for building and running software with AI.",
   "bucket": "SF / Bay",
@@ -803,7 +861,7 @@
   "company_display": "Crusoe",
   "company_line": "AI datacenters on stranded energy \u2014 cloud-infra PM x energy in one company",
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -1355,7 +1413,7 @@
   "company_display": "Airwallex",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -1702,7 +1760,7 @@
   "company_display": "Delinea",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -2178,75 +2236,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
  },
  {
-  "about": "Dave is a financial app on a mission to build products that level the financial playing field.",
-  "blurb": "Owns the loan management system and ledger: casting, servicing, collections, compliance tooling, and a platform migration.",
-  "bucket": "Remote (US)",
-  "comp": "$208K \u2013 $290K",
-  "company": "dave",
-  "company_display": "Dave",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-10T20:34:02.654603+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Ledger/system-of-record 0-to-1",
-    "hi"
-   ],
-   [
-    "Regulated lending data, audit trails",
-    "hi"
-   ],
-   [
-    "$208-290K, Remote US, Staff",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c7114aa1165a",
-  "last_seen": "2026-12-10",
-  "liked": true,
-  "location": "United States / Remote",
-  "posted": "2026-11-10T18:14:58.923000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 55,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-13T13:52:09.220Z",
-  "summary": {
-   "at": "2026-11-10T23:55:00+00:00",
-   "company": "Dave: public consumer fintech offering ExtraCash advances and a new Flex pay-in-4 card to paycheck-to-paycheck members.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the loan management system and ledger: casting, servicing, collections, compliance tooling, and a platform migration.",
-   "source": "posting",
-   "why": [
-    "Ledger/system-of-record 0-to-1",
-    "Regulated lending data, audit trails",
-    "$208-290K, Remote US, Staff"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Staff Product Manager, Loan Management System",
-  "url": "https://jobs.ashbyhq.com/dave/264e5d99-07bd-4966-80c9-49166b2540ae",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c7114aa1165a&co=Dave&ti=Staff%20Product%20Manager%2C%20Loan%20Management%20System",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c7114aa1165a&co=Dave&ti=Staff%20Product%20Manager%2C%20Loan%20Management%20System",
-  "company_about": "Dave: public consumer fintech offering ExtraCash advances and a new Flex pay-in-4 card to paycheck-to-paycheck members.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Dave&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns shared AI platform primitives (retrieval, agent runtime, LLM gateway, evals, audit trail) that Workiva's AI products are built on.",
   "bucket": "Remote (US)",
@@ -2394,7 +2383,7 @@
   "company_display": "Liveramp-Inc",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -2463,7 +2452,7 @@
   "company_display": "Ondofinance",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -2667,7 +2656,7 @@
   "company_display": "Airwallex",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -3271,6 +3260,70 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b167b2bbd9ea&co=Evolvevacationrental&ti=Principal%20Product%20Manager%2C%20Protection%20Programs",
   "company_about": "Evolve is a vacation rental management company; this role covers its damage, travel and chargeback insurance programs.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Evolvevacationrental&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager, Dropbox Agent Cloud   ",
+  "company": "dropbox",
+  "location": "Remote - US: All locations",
+  "url": "https://jobs.dropbox.com/listing/8469729?gh_jid=8469729",
+  "posted": "2026-12-10T13:57:48-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$189\u2013320K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "As Principal Product Manager, you will own the product roadmap for the core storage platform and its developer experience, reporting to the GM of Agent Cloud. You will turn customer demand from AI builders and platform partners into products developers trust \u2026",
+  "role_pts": 26,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Dropbox",
+  "about": "",
+  "signals": [
+   "energy",
+   "compliance",
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "fa2ea9252cb0",
+  "score": 56,
+  "role10": 5,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 26 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa2ea9252cb0&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Dropbox%20Agent%20Cloud%20%20%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa2ea9252cb0&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Dropbox%20Agent%20Cloud%20%20%20",
+  "company_about": "Discover a transformative career at Dropbox, where your impact matters. Embrace your true self, master your craft, and experiment boldly in a pioneering environment. Join our \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
  },
  {
   "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
@@ -3890,7 +3943,7 @@
   "company_display": "Brex",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -3945,6 +3998,9 @@
   "tier": "good",
   "title": "Staff Product Manager, Growth (Onboarding & Credit)",
   "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-10T15:47:50.763Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=267a4ee93973&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=267a4ee93973&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "company_about": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
@@ -3959,7 +4015,7 @@
   "company_display": "Brex",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -4014,6 +4070,9 @@
   "tier": "good",
   "title": "Staff Product Manager, Growth (Onboarding & Credit)",
   "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-10T15:47:52.183Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1ab89bd0d5ab&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1ab89bd0d5ab&co=Brex&ti=Staff%20Product%20Manager%2C%20Growth%20%28Onboarding%20%26%20Credit%29",
   "company_about": "Brex sells corporate cards, banking and spend-management software to startups and enterprises, earning interchange and SaaS fees. It competes with Ramp, Amex and Navan.",
@@ -4028,7 +4087,7 @@
   "company_display": "Anthropic",
   "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -4365,7 +4424,7 @@
   "company_display": "Airwallex",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -4435,7 +4494,7 @@
   "company_display": "Microsoftcorporation",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -4640,7 +4699,7 @@
   "company_display": "Seatgeek",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -4711,7 +4770,7 @@
   "company_display": "Trm-Labs",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -5572,7 +5631,7 @@
   "tier": "good",
   "title": "Principal Product Manager - NVIDIA Data Services",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Product-Manager---NVIDIA-Data-Services_JR2029673",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f0a330c832b1&co=Nvidia&ti=Principal%20Product%20Manager%20-%20NVIDIA%20Data%20Services",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f0a330c832b1&co=Nvidia&ti=Principal%20Product%20Manager%20-%20NVIDIA%20Data%20Services",
   "company_about": "NVIDIA's Data Services team builds internal data platforms for AI researchers; the company is a large public chipmaker.",
@@ -5864,7 +5923,7 @@
   "company_display": "TRM Labs",
   "company_line": null,
   "company_name": "TRM Labs",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -6198,7 +6257,7 @@
   "company_display": "Sprinter-Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -6265,7 +6324,7 @@
   "company_display": "Sprinter-Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -6469,7 +6528,7 @@
   "company_display": "Deepgram",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -7183,6 +7242,71 @@
  },
  {
   "about": "",
+  "blurb": "Owns account creation, SSO/RBAC, CLI, public APIs and MCP server, and key-management security foundations.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "bitwarden",
+  "company_display": "Bitwarden",
+  "company_line": null,
+  "company_name": "Bitwarden",
+  "emailed": true,
+  "first_seen": "2026-11-27T22:15:43.108193+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Platform/API scope, security focus",
+    "hi"
+   ],
+   [
+    "Remote US",
+    "hi"
+   ],
+   [
+    "$150-160K, below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7b16896696dd",
+  "last_seen": "2026-12-10",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-11-27T06:02:42+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 36,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [
+   "platform"
+  ],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-11-27T23:47:26Z",
+   "company": "Bitwarden is an open-source password and secrets manager, HQ Santa Barbara, all-remote.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns account creation, SSO/RBAC, CLI, public APIs and MCP server, and key-management security foundations.",
+   "source": "posting",
+   "why": [
+    "Platform/API scope, security focus",
+    "Remote US",
+    "$150-160K, below target"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager - Platform",
+  "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-platform",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b16896696dd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Platform",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b16896696dd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Platform",
+  "company_about": "Bitwarden is an open-source password and secrets manager, HQ Santa Barbara, all-remote.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns a new B2B payor/EAP product offering and the strategic payor partnership roadmap.",
   "bucket": "Seattle",
   "comp": "$200K \u2013 $250K",
@@ -7575,71 +7699,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns account creation, SSO/RBAC, CLI, public APIs and MCP server, and key-management security foundations.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "bitwarden",
-  "company_display": "Bitwarden",
-  "company_line": null,
-  "company_name": "Bitwarden",
-  "emailed": true,
-  "first_seen": "2026-11-27T22:15:43.108193+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Platform/API scope, security focus",
-    "hi"
-   ],
-   [
-    "Remote US",
-    "hi"
-   ],
-   [
-    "$150-160K, below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7b16896696dd",
-  "last_seen": "2026-12-10",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-27T06:02:42+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 28,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "platform"
-  ],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-27T23:47:26Z",
-   "company": "Bitwarden is an open-source password and secrets manager, HQ Santa Barbara, all-remote.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns account creation, SSO/RBAC, CLI, public APIs and MCP server, and key-management security foundations.",
-   "source": "posting",
-   "why": [
-    "Platform/API scope, security focus",
-    "Remote US",
-    "$150-160K, below target"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager - Platform",
-  "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-platform",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b16896696dd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b16896696dd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Platform",
-  "company_about": "Bitwarden is an open-source password and secrets manager, HQ Santa Barbara, all-remote.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Senior technical PM role; scope not visible in the listing.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -7780,7 +7839,7 @@
   "company_display": "Pinterest",
   "company_line": null,
   "company_name": "Pinterest",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -8629,69 +8688,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns roadmap and backlog for senior-living resident workflows on the care platform, with an AI-care focus.",
-  "bucket": "Remote (US)",
-  "comp": "$132\u2013166K",
-  "company": "pointclickcare",
-  "company_display": "Pointclickcare",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-10T20:34:02.654603+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Health access mission, healthcare data",
-    "hi"
-   ],
-   [
-    "Standard SaaS feature PM, agile",
-    "hi"
-   ],
-   [
-    "$132-166K, below target; Remote US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5b0cbbf224e5",
-  "last_seen": "2026-12-10",
-  "location": "Remote, USA",
-  "posted": "2026-11-10T16:41:07.791000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-11-10T23:55:00+00:00",
-   "company": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap and backlog for senior-living resident workflows on the care platform, with an AI-care focus.",
-   "source": "posting",
-   "why": [
-    "Health access mission, healthcare data",
-    "Standard SaaS feature PM, agile",
-    "$132-166K, below target; Remote US"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Sr. Product Manager -Senior Living",
-  "url": "https://jobs.lever.co/pointclickcare/9fc89357-9533-43ce-a78f-730c745a1da0",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5b0cbbf224e5&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5b0cbbf224e5&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
-  "company_about": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "PM for HIE data, AI suspecting and care-gap management in a clinical-data platform.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -9083,7 +9079,7 @@
   "company_display": "Rula",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -9740,6 +9736,76 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Chainguard&network=%5B%22S%22%5D"
  },
  {
+  "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
+  "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
+  "bucket": "Remote (US)",
+  "comp": "$180\u2013200K",
+  "company": "bitwarden",
+  "company_display": "Bitwarden",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-10T04:27:20.490833+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Remote US, $180-200K",
+    "hi"
+   ],
+   [
+    "B2B admin features, no data axis",
+    "hi"
+   ],
+   [
+    "Security SaaS, no energy/climate",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f57dac12f8cd",
+  "last_seen": "2026-12-10",
+  "location": "Remote",
+  "posted": "2026-12-09T14:16:44-05:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 41,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +16",
+  "sector": "devtools",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T14:46:24Z",
+   "company": "Bitwarden is an open-source password and secrets manager sold to enterprises, MSPs and individuals; founded 2016.",
+   "context": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
+   "source": "posting",
+   "why": [
+    "Remote US, $180-200K",
+    "B2B admin features, no data axis",
+    "Security SaaS, no energy/climate"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Admin & MSP",
+  "url": "https://bitwarden.com/careers/8229749003/?gh_jid=8229749003",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-10T15:47:52.657Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
+  "company_about": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
   "blurb": "Data product partner for Spend: shapes the data roadmap, defines metrics, and routes work to data crafts. A partner role, not a classic PM.",
   "bucket": "Remote (US)",
@@ -9876,6 +9942,61 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8aa94575374c&co=Mcghealth&ti=Product%20Manager%201",
   "company_about": "MCG, a Hearst company selling evidence-based clinical guidelines content and software to healthcare payers and providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mcghealth&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Travel Programs",
+  "company": "engine",
+  "location": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8222764003",
+  "posted": "2026-12-10T13:57:49-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$181\u2013213K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
+  "role_pts": 16,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Engine",
+  "about": "",
+  "signals": [
+   "compliance",
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "ef875f83e9cf",
+  "score": 38,
+  "role10": 3,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
+  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
@@ -10266,7 +10387,7 @@
   "tier": "other",
   "title": "Principal Product Manager",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Principal-Product-Manager_JR2030140",
-  "verified_at": "2026-12-09T14:46:58.911135+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8beae0d7c4bd&co=Nvidia&ti=Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8beae0d7c4bd&co=Nvidia&ti=Principal%20Product%20Manager",
   "company_about": "Nvidia, Redmond WA; posting text unavailable so the product area is unclear.",
@@ -10399,7 +10520,7 @@
   "tier": "other",
   "title": "Principal Technical Product Manager - User Terminal",
   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Principal-Technical-Product-Manager---User-Terminal_R75993-1",
-  "verified_at": "2026-12-09T14:46:58.911135+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
   "company_about": "Blue Origin builds rockets and space systems.",
@@ -10483,7 +10604,7 @@
   "company_display": "6Sense",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -10739,7 +10860,7 @@
   "tier": "other",
   "title": "Lead Product Manager (Digital Health & Benefits Experience)",
   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Lead-Product-Manager--Digital-Health---Benefits-Experience-_R23288",
-  "verified_at": "2026-12-09T14:46:58.911135+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78ffb15fdc69&co=Wexinc&ti=Lead%20Product%20Manager%20%28Digital%20Health%20%26%20Benefits%20Experience%29",
   "company_about": "Wex; posting text unavailable, so details are inferred from the title (unclear).",
@@ -10910,7 +11031,7 @@
   ],
   "hidden": false,
   "id": "92fb3e376cc4",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "liked": true,
   "location": "Los Angeles, California / Chicago, Illinois / San Francisco, California / Sunnyvale, California / New York, New York / Bellevue, Washington",
   "posted": "2026-11-24T23:16:02.892285+00:00",
@@ -10940,7 +11061,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-09T14:46:58.911135+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -11141,7 +11262,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager",
   "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Nationwide/Lead-Digital-Product-Manager_R-437938-1",
-  "verified_at": "2026-12-09T14:46:58.911135+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
   "company_about": "Humana (Workday listing, Remote Nationwide); health insurer; posting text unavailable.",
@@ -11208,7 +11329,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -11542,7 +11663,7 @@
   "tier": "other",
   "title": "Sr Lead Product Manager",
   "url": "https://earlywarning.wd5.myworkdayjobs.com/en-US/earlywarningcareers/job/New-York-City/Sr-Lead-Product-Manager--Merchant-Integrations-_REQ2026912",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c5229d292e1f&co=Earlywarning&ti=Sr%20Lead%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c5229d292e1f&co=Earlywarning&ti=Sr%20Lead%20Product%20Manager",
   "company_about": "Early Warning (Workday listing); URL suggests Merchant Integrations; text unavailable (unclear).",
@@ -11681,73 +11802,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4210817435a7&co=Zillow&ti=Principal%20Product%20Manager%2C%20GenAI%20Media%20Experiences",
   "company_about": "Zillow: online real-estate marketplace; role is GenAI media experiences (posting text unavailable).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
- },
- {
-  "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
-  "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
-  "bucket": "Remote (US)",
-  "comp": "$180\u2013200K",
-  "company": "bitwarden",
-  "company_display": "Bitwarden",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-10T04:27:20.490833+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Remote US, $180-200K",
-    "hi"
-   ],
-   [
-    "B2B admin features, no data axis",
-    "hi"
-   ],
-   [
-    "Security SaaS, no energy/climate",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f57dac12f8cd",
-  "last_seen": "2026-12-10",
-  "location": "Remote",
-  "posted": "2026-12-09T14:16:44-05:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 33,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +8",
-  "sector": "devtools",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-10T14:46:24Z",
-   "company": "Bitwarden is an open-source password and secrets manager sold to enterprises, MSPs and individuals; founded 2016.",
-   "context": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
-   "context_source": "posting",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
-   "source": "posting",
-   "why": [
-    "Remote US, $180-200K",
-    "B2B admin features, no data axis",
-    "Security SaaS, no energy/climate"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager - Admin & MSP",
-  "url": "https://bitwarden.com/careers/8229749003/?gh_jid=8229749003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f57dac12f8cd&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
-  "company_about": "Bitwarden sells freemium open-source password management with paid enterprise and MSP plans. It competes with 1Password, LastPass and Dashlane.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
  },
  {
   "about": "At Taskrabbit, we want to transform lives one task at a time.",
@@ -12348,7 +12402,7 @@
   "company_display": "Ondofinance",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -12806,6 +12860,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager - Admin & MSP",
+  "company": "bitwarden",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-admin-msp?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-10T18:33:15+00:00",
+  "source": "wwr",
+  "company_name": "Bitwarden",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Bitwarden",
+  "about": "",
+  "signals": [],
+  "id": "bbe4995d7297",
+  "score": 26,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bbe4995d7297&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bbe4995d7297&co=Bitwarden&ti=Senior%20Product%20Manager%20-%20Admin%20%26%20MSP",
+  "company_about": "Bitwarden is a freemium open-source password management service that is used to store sensitive information, such as website credentials, in an encrypted vault.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns anti-scam strategy for fake merchants and deceptive commerce content across policy, ops and ML.",
   "bucket": "Remote (US)",
@@ -13195,7 +13296,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Marketplace Growth",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Sunnyvale-California/Staff-Product-Manager--Spotlight-Monetization---Ad-Marketplace-Growth_R0046922",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-10T19:03:11.189626+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "company_about": "Snap Inc. runs Snapchat, Bitmoji and Specs; this role sits in its Ads Platform org.",
@@ -13266,6 +13367,56 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6dcf1e0d4a8d&co=Zip&ti=Senior%20%2F%20Principal%20Product%20Manager",
   "company_about": "Zip is an AI procurement platform with $371M raised at a $2.2B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zip&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Staff Product Manager, Kids",
+  "company": "duolingo",
+  "location": "Seattle, WA",
+  "url": "https://careers.duolingo.com/jobs/8981476002?gh_jid=8981476002",
+  "posted": "2026-12-10T13:55:53-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$244\u2013366K",
+  "bucket": "Seattle",
+  "sector": "consumer",
+  "blurb": "About the role... Kids are one of Duolingo\u2019s fastest-growing groups of learners, but our product wasn\u2019t built with them in mind.",
+  "role_pts": 13,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Duolingo",
+  "about": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "id": "8b6618ff54f7",
+  "score": 23,
+  "role10": 3,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "consumer sector 10 \u00b7 role match 13",
+  "summary": null,
+  "fit_tags": [
+   [
+    "consumer",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8b6618ff54f7&co=Duolingo&ti=Senior%20Staff%20Product%20Manager%2C%20Kids",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8b6618ff54f7&co=Duolingo&ti=Senior%20Staff%20Product%20Manager%2C%20Kids",
+  "company_about": "Read about how Duolingo works, and how our learning scientists are working to make education fun and accessible to everyone.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Duolingo&network=%5B%22S%22%5D"
  },
  {
   "about": "Fleetio is also a proud founding member of the Rails Foundation !",
@@ -13400,6 +13551,112 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=6Sense&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Omni",
+  "company": "engine",
+  "location": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8229778003",
+  "posted": "2026-12-09T23:33:32-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$154\u2013213K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
+  "role_pts": 0,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Engine",
+  "about": "",
+  "signals": [],
+  "id": "9c1849e76660",
+  "score": 22,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9c1849e76660&co=Engine&ti=Senior%20Product%20Manager%2C%20Omni",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9c1849e76660&co=Engine&ti=Senior%20Product%20Manager%2C%20Omni",
+  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Defines an agentic anti-virus platform to protect AI agents and autonomous systems.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "gen-digital",
+  "company_display": "Gen-Digital",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-11-25T22:41:18.700319+00:00",
+  "fit_tags": [
+   [
+    "fit 1/10",
+    "amber"
+   ],
+   [
+    "Non-US (Prague)",
+    "hi"
+   ],
+   [
+    "AI security, not his domain",
+    "hi"
+   ],
+   [
+    "Comp not stated",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "818d45c45fff",
+  "last_seen": "2026-12-10",
+  "location": "CZE - Prague / Remote",
+  "posted": "2026-12-07T17:56:41.875000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 22,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "devtools",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-25T23:47:04Z",
+   "company": "Gen is a public consumer cyber-safety company; this role sits in its AI Competency Team.",
+   "fit": 1,
+   "model": "claude-sonnet-5-5",
+   "role": "Defines an agentic anti-virus platform to protect AI agents and autonomous systems.",
+   "source": "posting",
+   "why": [
+    "Non-US (Prague)",
+    "AI security, not his domain",
+    "Comp not stated"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Sr Principal Product Manager",
+  "url": "https://jobs.ashbyhq.com/gen-digital/dab7ecb9-1b28-40c6-b948-fec5d85e9a09",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=818d45c45fff&co=Gen-Digital&ti=Sr%20Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=818d45c45fff&co=Gen-Digital&ti=Sr%20Principal%20Product%20Manager",
+  "company_about": "Gen is a public consumer cyber-safety company; this role sits in its AI Competency Team.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Gen-Digital&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
   "blurb": "Owns roadmap for internal GTM systems and AI tooling that boost seller productivity.",
   "bucket": "SF / Bay",
@@ -13408,7 +13665,7 @@
   "company_display": "Reddit",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -13867,7 +14124,7 @@
   "company_display": "Dropbox",
   "company_line": null,
   "company_name": "Dropbox",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
@@ -14304,69 +14561,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e0c4bd5e84bf&co=Recar&ti=Sr.%20Product%20Manager%2C%20Customer%20Success",
   "company_about": "Recar (Workday listing, Remote WA); posting text unavailable, company business unclear.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Recar&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns roadmap and backlog for senior-living workflows; this listing is the Canada Remote/Mississauga version.",
-  "bucket": "Remote (US)",
-  "comp": "$121\u2013152K",
-  "company": "pointclickcare",
-  "company_display": "Pointclickcare",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-10T20:34:02.654603+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Posting says Canada, not US",
-    "hi"
-   ],
-   [
-    "Comp $121-152K, below target",
-    "hi"
-   ],
-   [
-    "Healthcare, but feature-level PM",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "43c50cf78563",
-  "last_seen": "2026-12-10",
-  "location": "Remote or Mississauga",
-  "posted": "2026-11-10T16:45:29.858000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-11-10T23:55:00+00:00",
-   "company": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap and backlog for senior-living workflows; this listing is the Canada Remote/Mississauga version.",
-   "source": "posting",
-   "why": [
-    "Posting says Canada, not US",
-    "Comp $121-152K, below target",
-    "Healthcare, but feature-level PM"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager -Senior Living",
-  "url": "https://jobs.lever.co/pointclickcare/b9aa8736-cf2e-4e5a-b929-e998a7d6d3c5",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=43c50cf78563&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=43c50cf78563&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-Senior%20Living",
-  "company_about": "PointClickCare: privately held health-tech platform for long-term care with 30,000+ provider organizations.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14841,7 +15035,7 @@
   "company_display": "Bobyard",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-07T03:45:01.343909+00:00",
   "fit_tags": [
    [
@@ -15166,6 +15360,92 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Catalyze360",
+  "company": "lilly",
+  "location": "US, San Francisco CA / US, Remote",
+  "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Staff-Product-Manager--Catalyze360_R-112029",
+  "posted": "2026-12-10T19:03:29.865880+00:00",
+  "source": "workday",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "R-112029",
+  "role_pts": 0,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Lilly",
+  "about": "",
+  "signals": [],
+  "id": "dc76123634da",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lilly&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Engine X",
+  "company": "engine",
+  "location": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8230264003",
+  "posted": "2026-12-10T13:48:47-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$154\u2013213K",
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "We're looking for bold, ambitious people to help redefine how businesses manage and experience travel. Working here, you can expect exponential growth, an ambitious pace, full ownership, and high-caliber colleagues who push you to do the best work of your \u2026",
+  "role_pts": 0,
+  "emailed": true,
+  "hidden": false,
+  "first_seen": "2026-12-10T19:03:11.189626+00:00",
+  "last_seen": "2026-12-10",
+  "company_display": "Engine",
+  "about": "Engine has done the hard work on travel, offering perks competitors can't match thanks to our supply-side relationships.",
+  "signals": [],
+  "id": "39c4e27e325c",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=39c4e27e325c&co=Engine&ti=Senior%20Product%20Manager%2C%20Engine%20X",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=39c4e27e325c&co=Engine&ti=Senior%20Product%20Manager%2C%20Engine%20X",
+  "company_about": "Engine is the travel management software trusted by 30,000+ businesses. Book hotels, flights, and rental cars, manage corporate travel and spend, and save 26% on average. Free to \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Per the title, owns agentic activation features; the listing itself was blocked, so detail is thin.",
   "bucket": "Remote (US)",
@@ -15174,7 +15454,7 @@
   "company_display": "6sense",
   "company_line": null,
   "company_name": "6sense",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -15239,7 +15519,7 @@
   "company_display": "Keeper Security",
   "company_line": null,
   "company_name": "Keeper Security",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-09T00:16:13.078855+00:00",
   "fit_tags": [
    [
@@ -15304,7 +15584,7 @@
   "company_display": "Amplify",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -15369,7 +15649,7 @@
   "company_display": "Oura",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -15434,7 +15714,7 @@
   "company_display": "Faire",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -15501,7 +15781,7 @@
   "company_display": "Upstart",
   "company_line": null,
   "company_name": "Upstart",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -15566,7 +15846,7 @@
   "company_display": "Upstart",
   "company_line": null,
   "company_name": "Upstart",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-08T03:07:35.385346+00:00",
   "fit_tags": [
    [
@@ -16765,7 +17045,7 @@
   "company_display": "Trust-Wallet",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-10T04:27:20.490833+00:00",
   "fit_tags": [
    [
