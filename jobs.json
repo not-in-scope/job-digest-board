@@ -340,6 +340,59 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager | ChatGPT Mobile & Ecosystem",
+  "company": "openai",
+  "location": "Seattle",
+  "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
+  "posted": "2026-12-11T18:20:47.294000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$150K \u2013 $240K",
+  "bucket": "Seattle",
+  "sector": "ai",
+  "blurb": "About the Role We\u2019re looking for an experienced Product Manager to lead both the mobile assistant experience and the developer ecosystem behind it. You\u2019ll own the product strategy and roadmap, work hands-on with early prototypes, and bring the most promising \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "OpenAI",
+  "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
+  "signals": [
+   "compliance"
+  ],
+  "id": "d7cf68f7656e",
+  "score": 51,
+  "role10": 2,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d7cf68f7656e&co=OpenAI&ti=Product%20Manager%20%7C%20ChatGPT%20Mobile%20%26%20Ecosystem",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d7cf68f7656e&co=OpenAI&ti=Product%20Manager%20%7C%20ChatGPT%20Mobile%20%26%20Ecosystem",
+  "company_about": "OpenAI is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California, led by CEO Sam Altman.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are a mission-driven organization focused on ensuring AI delivers better health outcomes at population-level scale.",
   "blurb": "Owns ChatGPT for Clinicians as a hands-on IC, working with clinicians and OpenAI's health research team.",
   "bucket": "SF / Bay",
@@ -1969,73 +2022,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
-  "blurb": "Owns deployment autoscaling, traffic routing, failover, and multi-region scaling as products.",
-  "bucket": "SF / Bay",
-  "comp": "$235K \u2013 $335K",
-  "company": "baseten",
-  "company_display": "Baseten",
-  "company_line": "Inference infra; Enterprise PM role open",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-25T17:40:00.453366+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "GPU infra depth required",
-    "hi"
-   ],
-   [
-    "no energy/compliance axis",
-    "hi"
-   ],
-   [
-    "Remote option; $235-335K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "cd078e54680c",
-  "last_seen": "2026-12-11",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-11T18:13:07.767000+00:00",
-  "role10": 5,
-  "role_pts": 23,
-  "score": 65,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 23 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "platform",
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-25T22:47:16Z",
-   "company": "Baseten runs production inference for AI companies; $1.5B Series F, product function is new.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns deployment autoscaling, traffic routing, failover, and multi-region scaling as products.",
-   "source": "posting",
-   "why": [
-    "GPU infra depth required",
-    "no energy/compliance axis",
-    "Remote option; $235-335K"
-   ]
-  },
-  "target": "b",
-  "tier": "strong",
-  "title": "Product Manager, Inference Platform",
-  "url": "https://jobs.ashbyhq.com/baseten/36f9e1be-a876-478b-b7ce-fa216ba12972",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cd078e54680c&co=Baseten&ti=Product%20Manager%2C%20Inference%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cd078e54680c&co=Baseten&ti=Product%20Manager%2C%20Inference%20Platform",
-  "company_about": "Baseten runs production inference for AI companies; $1.5B Series F, product function is new.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
- },
- {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
   "blurb": "Owns enterprise expense strategy: policy, substantiation, audit readiness, ERP-ready records, AI exceptions.",
   "bucket": "Seattle",
@@ -2415,7 +2401,7 @@
   ],
   "hidden": false,
   "id": "fa2ea9252cb0",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-11",
   "liked": true,
   "location": "Remote - US: All locations",
   "posted": "2026-12-10T13:57:48-05:00",
@@ -2594,6 +2580,60 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=49ceddd32c4f&co=Ondofinance&ti=Staff%20Product%20Manager%2C%20Platform%20%26%20API",
   "company_about": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ondofinance&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+  "company": "togetherai",
+  "location": "San Francisco",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5324038007",
+  "posted": "2026-12-11T13:27:27-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "About the Role Every GPU Together runs has to be provisioned, validated, kept healthy, and put to work on the right workload. We're hiring a Senior Product Manager on the Together Cloud team to own fleet management: the systems that take hardware from rack to \u2026",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Together AI",
+  "about": "",
+  "signals": [
+   "ai",
+   "infrastructure"
+  ],
+  "id": "cf92fd5168af",
+  "score": 62,
+  "role10": 4,
+  "tier": "good",
+  "target": "b",
+  "company_line": "AI cloud infra (Lenny 100)",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 20 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "infrastructure",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
+  "company_about": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters \u2014 powered by cutting-edge research.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Together+AI&network=%5B%22S%22%5D"
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
@@ -3141,72 +3181,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=54571a1c5e78&co=Fireworks%20AI&ti=Product%20Manager%20-%20Enterprise",
   "company_about": "Fireworks AI: Series D platform to build, train and serve AI models; valued at $17.5B.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fireworks+AI&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
-  "blurb": "Owns the developer experience for training jobs: submission, scheduling, debugging, checkpointing and recovery.",
-  "bucket": "SF / Bay",
-  "comp": "$200K \u2013 $400K",
-  "company": "baseten",
-  "company_display": "Baseten",
-  "company_line": "Inference infra; Enterprise PM role open",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-12T03:16:58.775607+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Platform PM scope, but dev tools",
-    "hi"
-   ],
-   [
-    "No energy or regulated-data angle",
-    "hi"
-   ],
-   [
-    "$200-400K, Remote OK",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5bca96a9bf43",
-  "last_seen": "2026-12-09",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-11T18:21:05.004000+00:00",
-  "role10": 3,
-  "role_pts": 14,
-  "score": 56,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 14 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "platform",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-12T14:46:58Z",
-   "company": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the developer experience for training jobs: submission, scheduling, debugging, checkpointing and recovery.",
-   "source": "posting",
-   "why": [
-    "Platform PM scope, but dev tools",
-    "No energy or regulated-data angle",
-    "$200-400K, Remote OK"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Training Platform",
-  "url": "https://jobs.ashbyhq.com/baseten/0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5bca96a9bf43&co=Baseten&ti=Product%20Manager%2C%20Training%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5bca96a9bf43&co=Baseten&ti=Product%20Manager%2C%20Training%20Platform",
-  "company_about": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
  },
  {
   "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
@@ -4098,6 +4072,55 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager, Compute",
+  "company": "anthropic",
+  "location": "San Francisco, CA | New York City, NY",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+  "posted": "2026-12-11T13:39:10-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$305\u2013460K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "About the role Everything Claude does runs on compute: every research experiment, every product, and every conversation. As Product Manager, Compute, you'll work on the systems that plan, allocate and track that compute, and make them intuitive and \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Anthropic",
+  "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "1465490a6508",
+  "score": 51,
+  "role10": 2,
+  "tier": "good",
+  "target": "b",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
+  "company_about": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We\u2019re responsible for ensuring that Microsoft AI\u2019s models, knowledge grounding systems and user applications are useful, trusted and safe across diverse health journeys.",
   "blurb": "Owns a 0-to-1 product area on grounding, ranking and provenance of medical evidence for AI answers.",
   "bucket": "Seattle",
@@ -4713,71 +4736,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Socure&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
-  "blurb": "Owns pricing, packaging and usage metering for inference, training and Grid; works with finance on GPU margins.",
-  "bucket": "SF / Bay",
-  "comp": "$200K \u2013 $400K",
-  "company": "baseten",
-  "company_display": "Baseten",
-  "company_line": "Inference infra; Enterprise PM role open",
+  "title": "Senior Product Manager, Campaign Platform",
+  "company": "ibotta",
+  "location": "Hybrid - Denver / Remote",
+  "url": "https://jobs.ashbyhq.com/ibotta/d4bb8071-4a17-424d-98e4-6108501a79be",
+  "posted": "2026-12-11T22:43:11.555000+00:00",
+  "source": "ashby",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-12T03:16:58.775607+00:00",
+  "comp": "$128\u2013153K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "You will own the core platform that every promotional campaign on the Ibotta Performance Network (IPN) runs on: the shared campaign data model, the rules that govern how a campaign moves through its lifecycle, and the APIs that every campaign tool builds \u2026",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Ibotta",
+  "about": "Ibotta is seeking a Senior Product Manager, Campaign Platform to join our team and contribute to our mission to Make Every Purchase Rewarding.",
+  "signals": [
+   "platform"
+  ],
+  "id": "915ce305a5cb",
+  "score": 48,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
   "fit_tags": [
    [
-    "fit 4/10",
-    "amber"
+    "devtools",
+    "mid"
    ],
    [
-    "Pricing/GTM, not data platform",
-    "hi"
+    "platform",
+    "mid"
    ],
    [
-    "AI infra, no energy/compliance axis",
-    "hi"
-   ],
-   [
-    "$200-400K, Remote OK",
+    "you liked similar",
     "hi"
    ]
   ],
-  "hidden": false,
-  "id": "1cca4a158998",
-  "last_seen": "2026-12-11",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-11T18:17:27.257000+00:00",
-  "role10": 1,
-  "role_pts": 7,
-  "score": 49,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 7 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "energy",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-12T14:46:58Z",
-   "company": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns pricing, packaging and usage metering for inference, training and Grid; works with finance on GPU margins.",
-   "source": "posting",
-   "why": [
-    "Pricing/GTM, not data platform",
-    "AI infra, no energy/compliance axis",
-    "$200-400K, Remote OK"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Pricing and Monetization",
-  "url": "https://jobs.ashbyhq.com/baseten/bed53da9-5d16-482a-94ed-12992dfe0cfe",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1cca4a158998&co=Baseten&ti=Product%20Manager%2C%20Pricing%20and%20Monetization",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1cca4a158998&co=Baseten&ti=Product%20Manager%2C%20Pricing%20and%20Monetization",
-  "company_about": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=915ce305a5cb&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Campaign%20Platform",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=915ce305a5cb&co=Ibotta&ti=Senior%20Product%20Manager%2C%20Campaign%20Platform",
+  "company_about": "Make every purchase rewarding with our cash back app and performance marketing services.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Ibotta&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -5728,71 +5733,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
   "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're growing quickly and recently raised our $1.5B Series F , led by Altimeter Capital, Conviction Partners, and Spark Capital.",
-  "blurb": "Owns roadmap for Model APIs, Dedicated Inference, Evaluations and Model Library, aimed at developer adoption.",
-  "bucket": "SF / Bay",
-  "comp": "$200K \u2013 $400K",
-  "company": "baseten",
-  "company_display": "Baseten",
-  "company_line": "Inference infra; Enterprise PM role open",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-12T03:16:58.775607+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "AI platform PM, dev-facing",
-    "hi"
-   ],
-   [
-    "No energy or regulated-data axis",
-    "hi"
-   ],
-   [
-    "$200-400K, Remote OK",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9d8e8a3cf9de",
-  "last_seen": "2026-12-04",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-11T18:24:10.203000+00:00",
-  "role10": 1,
-  "role_pts": 4,
-  "score": 46,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 4 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-12T14:46:58Z",
-   "company": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap for Model APIs, Dedicated Inference, Evaluations and Model Library, aimed at developer adoption.",
-   "source": "posting",
-   "why": [
-    "AI platform PM, dev-facing",
-    "No energy or regulated-data axis",
-    "$200-400K, Remote OK"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Inference Experience",
-  "url": "https://jobs.ashbyhq.com/baseten/8c49e4ee-615d-4ef8-a189-8c9da532e33a",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9d8e8a3cf9de&co=Baseten&ti=Product%20Manager%2C%20Inference%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9d8e8a3cf9de&co=Baseten&ti=Product%20Manager%2C%20Inference%20Experience",
-  "company_about": "Baseten sells an AI inference and training cloud; Series F ($1.5B raise), customers include Cursor and Notion.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Baseten&network=%5B%22S%22%5D"
  },
  {
   "about": "We're always excited about meeting great people.",
@@ -11712,6 +11652,49 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Clera&network=%5B%22S%22%5D"
  },
  {
+  "title": "Sr. Product Manager - Operational Efficiency",
+  "company": "rula",
+  "location": "Remote - United States / Remote",
+  "url": "https://jobs.ashbyhq.com/rula/39ac83fd-4f97-4172-80dc-49a5d19af101",
+  "posted": "2026-12-11T22:29:14.075000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$180K \u2013 $221K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "About the Role We're hiring a Senior Product Manager to build the tools that run Rula from the inside. Our finance, support, and care operations teams make every patient visit and every provider payment happen, and you'll be their product partner.",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Rula",
+  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
+  "signals": [],
+  "id": "fc53ed482a91",
+  "score": 32,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
+  "company_about": "Affordable online therapy where you are, on your schedule. Easily find a therapist covered by your insurance.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care.",
   "blurb": "Scales veterinary platforms for clinics and pet owners as a senior PM.",
   "bucket": "Remote (US)",
@@ -12233,6 +12216,111 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Flexport&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Firewall",
+  "company": "horizon3ai",
+  "location": "San Francisco, California / New York City, NY / Remote",
+  "url": "https://jobs.ashbyhq.com/horizon3ai/5fae69c6-6ffd-4a0c-8fd3-381a185d9bf6",
+  "posted": "2026-12-11T19:35:58.051000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$190\u2013260K",
+  "bucket": "SF / Bay",
+  "sector": "devtools",
+  "blurb": "About the Role Horizon3 is searching for a technical, hands-on Senior / Staff Product Manager to own NodeZero WAF Effectiveness & Tuning as a business, from category definition and roadmap through packaging, adoption, and go-to-market. NodeZero proves where \u2026",
+  "role_pts": 6,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Horizon3Ai",
+  "about": "",
+  "signals": [
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "cd5c0a3f24fb",
+  "score": 28,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 6",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cd5c0a3f24fb&co=Horizon3Ai&ti=Staff%20Product%20Manager%2C%20Firewall",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cd5c0a3f24fb&co=Horizon3Ai&ti=Staff%20Product%20Manager%2C%20Firewall",
+  "company_about": "Horizon3 uses real-world attacks to safely show what attackers can actually do in your environment\u2014so you can fix and prove what matters.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff AI Product Manager",
+  "company": "lattice",
+  "location": "Remote - U.S.",
+  "url": "https://lattice.com/job?gh_jid=8977334002",
+  "posted": "2026-12-11T15:14:33-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$205\u2013256K",
+  "bucket": "Remote (US)",
+  "sector": "b2b",
+  "blurb": "This role is a great fit for a builder who loves early, ambiguous work and wants to own a product end to end. What You Will Do We're looking for a Staff Product Manager to own a new agentic product at Lattice and take it from zero to one.",
+  "role_pts": 16,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Lattice",
+  "about": "",
+  "signals": [
+   "ai",
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "c9442e8ab943",
+  "score": 28,
+  "role10": 3,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "b2b sector 12 \u00b7 role match 16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "b2b",
+    "mid"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c9442e8ab943&co=Lattice&ti=Staff%20AI%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c9442e8ab943&co=Lattice&ti=Staff%20AI%20Product%20Manager",
+  "company_about": "Join 5,000+ forward-thinking teams using Lattice\u2019s HR and AI tools to manage people and performance \u2014 all on one trusted platform.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Principal PM for person data, per title only; likely contact data products (unclear).",
   "bucket": "Remote (US)",
@@ -12697,6 +12785,100 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Growth",
+  "company": "clickhouse",
+  "location": "United States / Denver / Chicago / Seattle / Austin / Phoenix / New York / Los Angeles / Boston / San Francisco / Remote",
+  "url": "https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5",
+  "posted": "2026-12-11T19:33:31.533000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$180K \u2013 $270K",
+  "bucket": "Seattle",
+  "sector": "datainfra",
+  "blurb": "You'll own core areas of the first-time user experience and drive activation, with a focus on identifying and removing friction across the new-user journey. You want to build for a future where the agentic experience rivals the human one.",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "ClickHouse",
+  "about": "ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike.",
+  "signals": [],
+  "id": "9b63c511b88e",
+  "score": 26,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match -10 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9b63c511b88e&co=ClickHouse&ti=Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9b63c511b88e&co=ClickHouse&ti=Product%20Manager%2C%20Growth",
+  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+  "company": "reddit",
+  "location": "Remote (Anywhere in the World)",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-11T18:33:06+00:00",
+  "source": "wwr",
+  "company_name": "Reddit",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "last_seen": "2026-12-11",
+  "company_display": "Reddit",
+  "about": "",
+  "signals": [],
+  "id": "32904bb375fe",
+  "score": 26,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=32904bb375fe&co=Reddit&ti=Senior%20Product%20Manager%2C%20Finance%20Technology%20%28Procure-to-Pay%20%26%20Record-to-Report%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=32904bb375fe&co=Reddit&ti=Senior%20Product%20Manager%2C%20Finance%20Technology%20%28Procure-to-Pay%20%26%20Record-to-Report%29",
+  "company_about": "Reddit is a proprietary American social news website, news aggregator, forum and social media platform.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
   "about": "",
