@@ -6298,6 +6298,7 @@
   "hidden": false,
   "id": "c9442e8ab943",
   "last_seen": "2026-12-12",
+  "liked": true,
   "location": "Remote - U.S.",
   "posted": "2026-12-11T15:14:33-05:00",
   "role10": 3,
@@ -6311,6 +6312,8 @@
    "0\u21921"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-12T00:47:31.644Z",
   "summary": {
    "at": "2026-12-11T23:46:19Z",
    "company": "Lattice sells HR and performance-management software used by 5,000+ teams.",
@@ -6330,9 +6333,6 @@
   "tier": "good",
   "title": "Staff AI Product Manager",
   "url": "https://lattice.com/job?gh_jid=8977334002",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-12T00:47:31.644Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c9442e8ab943&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c9442e8ab943&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "company_about": "Lattice sells per-seat HR software (performance, engagement, compensation) to mid-market companies, and is adding AI agents. Competitors include Culture Amp, Workday and Rippling.",
@@ -12879,6 +12879,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8677b6a46d&co=Toast&ti=Principal%20Product%20Manager%20-%20Catering%20%26%20Events",
   "company_about": "Toast: restaurant technology platform; this team builds catering and event ordering.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Growth",
+  "company": "clickhouse",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-12T10:20:08+00:00",
+  "source": "wwr",
+  "company_name": "ClickHouse",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-12T14:04:34.990004+00:00",
+  "last_seen": "2026-12-12",
+  "company_display": "ClickHouse",
+  "about": "",
+  "signals": [],
+  "id": "7debbe43c088",
+  "score": 26,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match -10 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7debbe43c088&co=ClickHouse&ti=Product%20Manager%2C%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7debbe43c088&co=ClickHouse&ti=Product%20Manager%2C%20Growth",
+  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
  },
  {
   "about": "",
