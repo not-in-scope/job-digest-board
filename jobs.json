@@ -11899,52 +11899,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ondofinance&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff AI Product Manager",
-  "company": "lattice",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-12T18:31:33+00:00",
-  "source": "wwr",
-  "company_name": "Lattice",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 10,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-12T23:04:40.241787+00:00",
-  "last_seen": "2026-12-12",
-  "company_display": "Lattice",
   "about": "",
-  "signals": [
-   "ai"
-  ],
-  "id": "320190a22528",
-  "score": 28,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns a new agentic AI product from zero to one: scope, prompts and evals, shipping with a small team and design partners.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lattice",
+  "company_display": "Lattice",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
+  "company_name": "Lattice",
+  "emailed": false,
+  "first_seen": "2026-12-12T23:04:40.241787+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "ai",
-    "mid"
+    "0-to-1 Staff scope, AI agents",
+    "hi"
    ],
    [
-    "you liked similar",
+    "HR SaaS, no energy/data-audit axis",
+    "hi"
+   ],
+   [
+    "Remote, but comp not stated",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "320190a22528",
+  "last_seen": "2026-12-12",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-12T18:31:33+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 28,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
+  "sector": "",
+  "signals": [
+   "ai"
+  ],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-12T23:46:15Z",
+   "company": "Lattice, HR software for performance, engagement and compensation, used by 5,000+ teams per its homepage.",
+   "context": "Lattice sells subscription HR software to companies' people teams: performance reviews, engagement surveys, compensation and now AI tools. Revenue is per-employee SaaS. It competes with Workday, Culture Amp and 15Five.",
+   "context_source": "homepage",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns a new agentic AI product from zero to one: scope, prompts and evals, shipping with a small team and design partners.",
+   "source": "posting",
+   "why": [
+    "0-to-1 Staff scope, AI agents",
+    "HR SaaS, no energy/data-audit axis",
+    "Remote, but comp not stated"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff AI Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=320190a22528&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=320190a22528&co=Lattice&ti=Staff%20AI%20Product%20Manager",
-  "company_about": "Join 5,000+ forward-thinking teams using Lattice\u2019s HR and AI tools to manage people and performance \u2014 all on one trusted platform.",
+  "company_about": "Lattice sells subscription HR software to companies' people teams: performance reviews, engagement surveys, compensation and now AI tools. Revenue is per-employee SaaS. It competes with Workday, Culture Amp and 15Five.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
  },
  {
@@ -12482,50 +12500,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Toast&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal Product Manager, Tigris Agent Cloud",
-  "company": "dropbox",
-  "location": "Remote (Anywhere in the World)",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-12T18:32:21+00:00",
-  "source": "wwr",
-  "company_name": "Dropbox",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-12T23:04:40.241787+00:00",
-  "last_seen": "2026-12-12",
-  "company_display": "Dropbox",
   "about": "",
-  "signals": [],
-  "id": "4197034df7e5",
-  "score": 26,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the product roadmap, self-serve developer experience, and pricing for Tigris's core object storage platform for AI agents.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "dropbox",
+  "company_display": "Dropbox",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
+  "company_name": "Dropbox",
+  "emailed": false,
+  "first_seen": "2026-12-12T23:04:40.241787+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Data infrastructure, but not energy/grid",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Principal scope, 0-to-1-ish platform",
+    "hi"
+   ],
+   [
+    "Dev-tools storage; no compliance axis",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "4197034df7e5",
+  "last_seen": "2026-12-12",
+  "location": "Remote (Anywhere in the World)",
+  "posted": "2026-12-12T18:32:21+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 26,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-12T23:46:15Z",
+   "company": "Dropbox, file storage and collaboration software; its Tigris unit sells S3-compatible object storage for AI workloads.",
+   "context": "Dropbox sells cloud file storage and collaboration to individuals and businesses via subscriptions. Tigris, acquired in 2026 per the posting, sells globally distributed object storage with no egress fees to AI-native companies and GPU clouds. It competes with AWS S3, Cloudflare R2 and Backblaze B2.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the product roadmap, self-serve developer experience, and pricing for Tigris's core object storage platform for AI agents.",
+   "source": "posting",
+   "why": [
+    "Data infrastructure, but not energy/grid",
+    "Principal scope, 0-to-1-ish platform",
+    "Dev-tools storage; no compliance axis"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Principal Product Manager, Tigris Agent Cloud",
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4197034df7e5&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Tigris%20Agent%20Cloud",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4197034df7e5&co=Dropbox&ti=Principal%20Product%20Manager%2C%20Tigris%20Agent%20Cloud",
-  "company_about": "Discover a transformative career at Dropbox, where your impact matters. Embrace your true self, master your craft, and experiment boldly in a pioneering environment. Join our \u2026",
+  "company_about": "Dropbox sells cloud file storage and collaboration to individuals and businesses via subscriptions. Tigris, acquired in 2026 per the posting, sells globally distributed object storage with no egress fees to AI-native companies and GPU clouds. It competes with AWS S3, Cloudflare R2 and Backblaze B2.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
  },
  {
@@ -14082,73 +14118,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8d5dcaa04fcb&co=Danaher&ti=Senior%20Commercial%20Product%20Manager%2C%20NGS%20Segments",
   "company_about": "Danaher: life-sciences conglomerate; IDT makes DNA/NGS reagents (posting text unavailable).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Danaher&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM for customer success; scope not visible beyond the title (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "recar",
-  "company_display": "Recar",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Remote WA matches location",
-    "hi"
-   ],
-   [
-    "no domain info available",
-    "hi"
-   ],
-   [
-    "title suggests CS tooling",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e0c4bd5e84bf",
-  "last_seen": "2026-12-10",
-  "liked": true,
-  "location": "Remote WA",
-  "posted": "2026-11-12T23:15:45.051147+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-25T00:29:31.016Z",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Recar (Workday listing, Remote WA); posting text unavailable, company business unclear.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM for customer success; scope not visible beyond the title (unclear).",
-   "source": "fallback",
-   "why": [
-    "Remote WA matches location",
-    "no domain info available",
-    "title suggests CS tooling"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager, Customer Success",
-  "url": "https://recar.wd108.myworkdayjobs.com/en-US/SLATEcareers/job/Remote-WA/Sr-Product-Manager--Sales---Services_JR100958",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e0c4bd5e84bf&co=Recar&ti=Sr.%20Product%20Manager%2C%20Customer%20Success",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e0c4bd5e84bf&co=Recar&ti=Sr.%20Product%20Manager%2C%20Customer%20Success",
-  "company_about": "Recar (Workday listing, Remote WA); posting text unavailable, company business unclear.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Recar&network=%5B%22S%22%5D"
  },
  {
   "about": "",
