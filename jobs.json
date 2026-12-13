@@ -3073,73 +3073,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
  },
  {
-  "about": "Fireworks AI is an equal-opportunity employer.",
-  "blurb": "Ships enterprise surface: sovereign deploys, SSO/RBAC, metering, audit logs and governance, customer-facing.",
-  "bucket": "Remote (US)",
-  "comp": "$200K \u2013 $300K",
-  "company": "fireworks",
-  "company_display": "Fireworks AI",
-  "company_line": "Inference platform (Lenny 100)",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-13T20:37:15.708985+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Audit logs, governance, data residency",
-    "hi"
-   ],
-   [
-    "$200K-$300K, Remote option",
-    "hi"
-   ],
-   [
-    "Customer-facing, wants technical degree",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "54571a1c5e78",
-  "last_seen": "2026-12-13",
-  "location": "San Mateo / New York / Remote",
-  "posted": "2026-11-13T13:33:09.726000+00:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 59,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 16 \u00b7 target company +8",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-13T23:46:56Z",
-   "company": "Fireworks AI: Series D platform to build, train and serve AI models; valued at $17.5B.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Ships enterprise surface: sovereign deploys, SSO/RBAC, metering, audit logs and governance, customer-facing.",
-   "source": "posting",
-   "why": [
-    "Audit logs, governance, data residency",
-    "$200K-$300K, Remote option",
-    "Customer-facing, wants technical degree"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager - Enterprise",
-  "url": "https://jobs.ashbyhq.com/fireworks/b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=54571a1c5e78&co=Fireworks%20AI&ti=Product%20Manager%20-%20Enterprise",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=54571a1c5e78&co=Fireworks%20AI&ti=Product%20Manager%20-%20Enterprise",
-  "company_about": "Fireworks AI: Series D platform to build, train and serve AI models; valued at $17.5B.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fireworks+AI&network=%5B%22S%22%5D"
- },
- {
   "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
   "blurb": "Owns strategy and roadmap for bank-partner offers and loyalty: targeting, ranking, redemption economics.",
   "bucket": "Seattle",
@@ -9990,6 +9923,7 @@
   "hidden": false,
   "id": "320190a22528",
   "last_seen": "2026-12-13",
+  "liked": true,
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-12-12T18:31:33+00:00",
   "role10": 2,
@@ -10001,6 +9935,8 @@
    "ai"
   ],
   "source": "wwr",
+  "status": "interested",
+  "status_at": "2026-12-13T00:05:26.020Z",
   "summary": {
    "at": "2026-12-12T23:46:15Z",
    "company": "Lattice, HR software for performance, engagement and compensation, used by 5,000+ teams per its homepage.",
@@ -10020,9 +9956,6 @@
   "tier": "other",
   "title": "Staff AI Product Manager",
   "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-13T00:05:26.020Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=320190a22528&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=320190a22528&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "company_about": "Lattice sells subscription HR software to companies' people teams: performance reviews, engagement surveys, compensation and now AI tools. Revenue is per-employee SaaS. It competes with Workday, Culture Amp and 15Five.",
