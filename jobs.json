@@ -1,5 +1,67 @@
 [
  {
+  "title": "Senior Technical Product Manager, Network & Infrastructure",
+  "company": "andurilindustries",
+  "location": "Seattle, Washington, United States",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326102007?gh_jid=5326102007",
+  "posted": "2026-12-14T12:52:07-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$167\u2013222K",
+  "bucket": "Seattle",
+  "sector": "iot",
+  "blurb": "This role owns that layer. ABOUT THE ROLE This is a product manager for the stack beneath the user-application \u2014 the network, the data model, and the infrastructure that make Mission Command's applications possible in the first place.",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "last_seen": "2026-12-14",
+  "company_display": "Anduril",
+  "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
+  "signals": [
+   "technical",
+   "infrastructure"
+  ],
+  "id": "910786f33d76",
+  "score": 70,
+  "role10": 4,
+  "tier": "network",
+  "target": "c",
+  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +16 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "iot",
+    "hi"
+   ],
+   [
+    "technical",
+    "mid"
+   ],
+   [
+    "infrastructure",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
+  "company_about": "Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of national security through AI, robotics, and \u2026",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
   "blurb": "Hands-on TPM owning GRC systems: data models, integrations and workflows that produce audit evidence.",
   "bucket": "SF / Bay",
@@ -2934,6 +2996,113 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=31a0a4116fe6&co=Plaud&ti=Senior%20Product%20Manager%2C%20Agent%20-%20San%20Francisco%20%7C%20Palo%20Alto",
   "company_about": "Plaud sells voice-recorder hardware plus AI transcription subscriptions to professionals. It competes with Otter.ai, Fireflies and Limitless. Revenue comes from device sales and paid plans.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaud&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager (Design)",
+  "company": "withwisdom",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/withwisdom/f527e59f-dc96-4104-bce5-3348b2d3c200",
+  "posted": "2026-12-14T18:11:53.306000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "Fresh off a $21M Series A, we're looking for exceptional candidates to help us build a category-defining company. Principal Product Manager (Design) \ud83d\udccd Location: Remote (US or Canada) \ud83d\udc65 Team: Product \ud83e\udded Reports to: Head of Product \ud83d\udcbc Type: Full-time (exempt) \ud83d\udccc \u2026",
+  "role_pts": 25,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "last_seen": "2026-12-14",
+  "company_display": "Withwisdom",
+  "about": "",
+  "signals": [
+   "energy",
+   "compliance",
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "8a7f6aaba6b6",
+  "score": 57,
+  "role10": 5,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 25",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8a7f6aaba6b6&co=Withwisdom&ti=Principal%20Product%20Manager%20%28Design%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8a7f6aaba6b6&co=Withwisdom&ti=Principal%20Product%20Manager%20%28Design%29",
+  "company_about": "98% of clients increase billing revenues with Wisdom. Collect faster, lower AR, and recover more revenue - so you can focus on patients, not paperwork.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Withwisdom&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Rider Products & Experience",
+  "company": "lyft",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
+  "posted": "2026-12-14T16:22:58-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$148\u2013185K",
+  "bucket": "SF / Bay",
+  "sector": "mobility",
+  "blurb": "We are looking for entrepreneurial and passionate product managers to innovate and execute across a rapidly growing, fast-paced company and industry. The Rider org is responsible for the Lyft consumer experience you know and love.",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "last_seen": "2026-12-14",
+  "company_display": "Lyft",
+  "about": "At Lyft, our purpose is to serve and connect.",
+  "signals": [],
+  "id": "8dbdeddcbb8b",
+  "score": 56,
+  "role10": 0,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "mobility",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
+  "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
   "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
@@ -10499,73 +10668,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Visa&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Likely leads engineering-facing product for Application Synthetics monitoring (inferred from title).",
-  "bucket": "SF / Bay",
-  "comp": null,
-  "company": "cisco",
-  "company_display": "Cisco",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-14T18:49:05.022663+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Observability, no energy/compliance",
-    "hi"
-   ],
-   [
-    "Hybrid; SF plus South Bay sites",
-    "hi"
-   ],
-   [
-    "Lead PM level fits",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "82a28f597fda",
-  "last_seen": "2026-12-08",
-  "liked": true,
-  "location": "San Francisco, California, US / Milpitas, California, US / Mountain View, California, US",
-  "posted": "2026-11-14T18:50:10.245275+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-14T19:56:01.497Z",
-  "summary": {
-   "at": "2026-11-14T23:46:17Z",
-   "company": "Cisco is a large networking and observability vendor; posting text unavailable.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Likely leads engineering-facing product for Application Synthetics monitoring (inferred from title).",
-   "source": "fallback",
-   "why": [
-    "Observability, no energy/compliance",
-    "Hybrid; SF plus South Bay sites",
-    "Lead PM level fits"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Engineering Product Manager, Application Synthetics(Hybrid)",
-  "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/Lead-Engineering-Product-Manager--Application-Synthetics-Hybrid-_2027106",
-  "verified_at": "2026-12-08T11:53:52.913249+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=82a28f597fda&co=Cisco&ti=Lead%20Engineering%20Product%20Manager%2C%20Application%20Synthetics%28Hybrid%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=82a28f597fda&co=Cisco&ti=Lead%20Engineering%20Product%20Manager%2C%20Application%20Synthetics%28Hybrid%29",
-  "company_about": "Cisco is a large networking and observability vendor; posting text unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Cisco&network=%5B%22S%22%5D"
- },
- {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
   "blurb": "Owns roadmap for internal GTM systems and AI tooling that boost seller productivity.",
   "bucket": "SF / Bay",
@@ -10704,71 +10806,47 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TaskRabbit&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns AI features, onboarding, workflows and integrations/APIs for an SMB finance product.",
-  "bucket": "Remote (US)",
-  "comp": "$160\u2013200K",
-  "company": "clera",
-  "company_display": "Clera",
-  "company_line": null,
+  "title": "Product Manager",
+  "company": "chartahealth",
+  "location": "San Francisco / New York City",
+  "url": "https://jobs.ashbyhq.com/chartahealth/efefb521-8259-45db-bb9e-61db927359cf",
+  "posted": "2026-12-14T21:19:56.355000+00:00",
+  "source": "ashby",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-15T18:00:41.385806+00:00",
+  "comp": "$235\u2013305K",
+  "bucket": "SF / Bay",
+  "sector": "health",
+  "blurb": "We\u2019re looking for a Product Manager to help healthcare teams make better use of the information in patient charts. You\u2019ll own a product area end to end, from deciding which problems are worth solving to shipping improvements and seeing how they work in \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "last_seen": "2026-12-14",
+  "company_display": "Chartahealth",
+  "about": "We're building the operating system for modern healthcare organizations.",
+  "signals": [],
+  "id": "f3bf3f12f84a",
+  "score": 32,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "summary": null,
   "fit_tags": [
    [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Hybrid NYC, 2-3 days onsite",
+    "health",
     "hi"
    ],
    [
-    "$160-200K, below target",
-    "hi"
-   ],
-   [
-    "LLM and integrations, growth-led",
-    "hi"
+    "no axis match",
+    "dim"
    ]
   ],
-  "hidden": false,
-  "id": "a04895b5bb15",
-  "last_seen": "2026-11-19",
-  "location": "New York / Remote",
-  "posted": "2026-11-14T17:18:19.349000+00:00",
-  "role10": 5,
-  "role_pts": 23,
-  "score": 33,
-  "score_why": "unknown sector 10 \u00b7 role match 23",
-  "sector": "",
-  "signals": [
-   "platform",
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-22T22:46:49Z",
-   "company": "Clera is a fintech building a financial platform for small businesses.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns AI features, onboarding, workflows and integrations/APIs for an SMB finance product.",
-   "source": "posting",
-   "why": [
-    "Hybrid NYC, 2-3 days onsite",
-    "$160-200K, below target",
-    "LLM and integrations, growth-led"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, SMB Platform",
-  "url": "https://jobs.ashbyhq.com/Clera/09be342c-2507-499b-aa7f-7411023b4388",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a04895b5bb15&co=Clera&ti=Senior%20Product%20Manager%2C%20SMB%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a04895b5bb15&co=Clera&ti=Senior%20Product%20Manager%2C%20SMB%20Platform",
-  "company_about": "Clera is a fintech building a financial platform for small businesses.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Clera&network=%5B%22S%22%5D"
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
+  "company_about": "Charta is the AI chart review platform that delivers 11% revenue lift by scaling pre-billing chart review across 100% of patient encounters.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Chartahealth&network=%5B%22S%22%5D"
  },
  {
   "about": "We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care.",
@@ -10898,6 +10976,74 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6200970c9f89&co=Cloaked&ti=Senior%20Product%20Manager%2C%20AI%20%26%20Agents",
   "company_about": "Cloaked sells consumer privacy tools (masked emails, data removal); ~1M paying members, $375M Series B.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager (AI Agents)",
+  "company": "traba",
+  "location": "New York City, NY / San Francisco",
+  "url": "https://jobs.ashbyhq.com/traba/95856892-9019-4c96-9348-c8f236a1252d",
+  "posted": "2026-12-14T20:23:21.671000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$180K \u2013 $210K",
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "last_seen": "2026-12-14",
+  "company_display": "Traba",
+  "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
+  "signals": [
+   "ai",
+   "AI/LLM",
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "7232d51ee04c",
+  "score": 30,
+  "role10": 4,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 20",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+   "source": "posting",
+   "why": [
+    "0-to-1 AI agents platform",
+    "NYC/SF only; $180-210K low",
+    "Labor marketplace, no regulated data"
+   ]
+  },
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "0-to-1 AI agents platform",
+    "hi"
+   ],
+   [
+    "NYC/SF only; $180-210K low",
+    "hi"
+   ],
+   [
+    "Labor marketplace, no regulated data",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
+  "company_about": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Traba&network=%5B%22S%22%5D"
  },
  {
   "about": "",
