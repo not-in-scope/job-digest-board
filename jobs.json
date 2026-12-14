@@ -1,64 +1,70 @@
 [
  {
-  "title": "Senior Technical Product Manager, Network & Infrastructure",
-  "company": "andurilindustries",
-  "location": "Seattle, Washington, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326102007?gh_jid=5326102007",
-  "posted": "2026-12-14T12:52:07-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$167\u2013222K",
-  "bucket": "Seattle",
-  "sector": "iot",
-  "blurb": "This role owns that layer. ABOUT THE ROLE This is a product manager for the stack beneath the user-application \u2014 the network, the data model, and the infrastructure that make Mission Command's applications possible in the first place.",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "last_seen": "2026-12-14",
-  "company_display": "Anduril",
   "about": "Anduril Industries is a defense technology company with a mission to transform U.S.",
+  "blurb": "Owns the networking and infrastructure layer of the Lattice Mesh: data model, radio integrations, baselines.",
+  "bucket": "Seattle",
+  "comp": "$167\u2013222K",
+  "company": "andurilindustries",
+  "company_display": "Anduril",
+  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Seattle, seniority match",
+    "hi"
+   ],
+   [
+    "Data-model scope, but RF/network heavy",
+    "hi"
+   ],
+   [
+    "Defense, no public-good mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "910786f33d76",
+  "last_seen": "2026-12-14",
+  "location": "Seattle, Washington, United States",
+  "posted": "2026-12-14T12:52:07-05:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 70,
+  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +16 \u00b7 target company +4",
+  "sector": "iot",
   "signals": [
    "technical",
    "infrastructure"
   ],
-  "id": "910786f33d76",
-  "score": 70,
-  "role10": 4,
-  "tier": "network",
-  "target": "c",
-  "company_line": "Knows Drew Swanson (Lead Architect); Lenny 100",
-  "score_why": "iot sector 24 \u00b7 sector feedback +6 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +16 \u00b7 target company +4",
-  "summary": null,
-  "fit_tags": [
-   [
-    "iot",
-    "hi"
-   ],
-   [
-    "technical",
-    "mid"
-   ],
-   [
-    "infrastructure",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-14T23:46:07Z",
+   "company": "Defense tech company building autonomous systems and the Lattice OS C2 software.",
+   "context": "Sells autonomous hardware and Lattice command-and-control software to the US DoD and allies. Revenue is government contracts. Competes with Palantir, Shield AI and traditional primes like Lockheed and RTX.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the networking and infrastructure layer of the Lattice Mesh: data model, radio integrations, baselines.",
+   "source": "posting",
+   "why": [
+    "Seattle, seniority match",
+    "Data-model scope, but RF/network heavy",
+    "Defense, no public-good mission"
    ]
-  ],
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Senior Technical Product Manager, Network & Infrastructure",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326102007?gh_jid=5326102007",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
-  "company_about": "Anduril Industries builds advanced autonomous systems and defense technology to protect US and allied forces. Creating the future of national security through AI, robotics, and \u2026",
+  "company_about": "Sells autonomous hardware and Lattice command-and-control software to the US DoD and allies. Revenue is government contracts. Competes with Palantir, Shield AI and traditional primes like Lockheed and RTX.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
@@ -2998,110 +3004,138 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaud&network=%5B%22S%22%5D"
  },
  {
-  "title": "Principal Product Manager (Design)",
-  "company": "withwisdom",
-  "location": "Remote",
-  "url": "https://jobs.ashbyhq.com/withwisdom/f527e59f-dc96-4104-bce5-3348b2d3c200",
-  "posted": "2026-12-14T18:11:53.306000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "Fresh off a $21M Series A, we're looking for exceptional candidates to help us build a category-defining company. Principal Product Manager (Design) \ud83d\udccd Location: Remote (US or Canada) \ud83d\udc65 Team: Product \ud83e\udded Reports to: Head of Product \ud83d\udcbc Type: Full-time (exempt) \ud83d\udccc \u2026",
-  "role_pts": 25,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "last_seen": "2026-12-14",
-  "company_display": "Withwisdom",
   "about": "",
+  "blurb": "Owns an AI-first product area and rebuilds the design system; human-agent workflows, evals, pilots.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "withwisdom",
+  "company_display": "Withwisdom",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Remote US, 0-to-1 AI scope",
+    "hi"
+   ],
+   [
+    "Wants design-system background, a gap",
+    "hi"
+   ],
+   [
+    "Dental billing, no data/mission axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8a7f6aaba6b6",
+  "last_seen": "2026-12-14",
+  "location": "Remote",
+  "posted": "2026-12-14T18:11:53.306000+00:00",
+  "role10": 5,
+  "role_pts": 25,
+  "score": 57,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 25",
+  "sector": "health",
   "signals": [
    "energy",
    "compliance",
    "B2B",
    "0\u21921"
   ],
-  "id": "8a7f6aaba6b6",
-  "score": 57,
-  "role10": 5,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 25",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-14T23:46:07Z",
+   "company": "Dental billing company combining AI agents and human billers; $21M Series A.",
+   "context": "Sells outsourced, AI-assisted insurance verification, claims and payment collection to dental practices. Revenue is a share of collections or fees. Competes with other dental RCM outsourcers and practice-management software.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns an AI-first product area and rebuilds the design system; human-agent workflows, evals, pilots.",
+   "source": "posting",
+   "why": [
+    "Remote US, 0-to-1 AI scope",
+    "Wants design-system background, a gap",
+    "Dental billing, no data/mission axis"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Principal Product Manager (Design)",
+  "url": "https://jobs.ashbyhq.com/withwisdom/f527e59f-dc96-4104-bce5-3348b2d3c200",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8a7f6aaba6b6&co=Withwisdom&ti=Principal%20Product%20Manager%20%28Design%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8a7f6aaba6b6&co=Withwisdom&ti=Principal%20Product%20Manager%20%28Design%29",
-  "company_about": "98% of clients increase billing revenues with Wisdom. Collect faster, lower AR, and recover more revenue - so you can focus on patients, not paperwork.",
+  "company_about": "Sells outsourced, AI-assisted insurance verification, claims and payment collection to dental practices. Revenue is a share of collections or fees. Competes with other dental RCM outsourcers and practice-management software.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Withwisdom&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Rider Products & Experience",
-  "company": "lyft",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
-  "posted": "2026-12-14T16:22:58-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$148\u2013185K",
-  "bucket": "SF / Bay",
-  "sector": "mobility",
-  "blurb": "We are looking for entrepreneurial and passionate product managers to innovate and execute across a rapidly growing, fast-paced company and industry. The Rider org is responsible for the Lyft consumer experience you know and love.",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "last_seen": "2026-12-14",
-  "company_display": "Lyft",
   "about": "At Lyft, our purpose is to serve and connect.",
-  "signals": [],
-  "id": "8dbdeddcbb8b",
-  "score": 56,
-  "role10": 0,
-  "tier": "good",
-  "target": null,
+  "blurb": "Owns strategy and roadmap for Lyft's core ride modes: launch, discovery, packaging and bookings growth.",
+  "bucket": "SF / Bay",
+  "comp": "$148\u2013185K",
+  "company": "lyft",
+  "company_display": "Lyft",
   "company_line": null,
-  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
   "fit_tags": [
    [
-    "mobility",
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "Transport, but commercial product",
+    "hi"
    ],
    [
-    "you liked similar",
+    "SF location, comp $148-185K low",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "8dbdeddcbb8b",
+  "last_seen": "2026-12-14",
+  "location": "San Francisco, CA",
+  "posted": "2026-12-14T16:22:58-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 56,
+  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "mobility",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-14T23:46:07Z",
+   "company": "Rideshare marketplace; this role sits in the consumer Rider org.",
+   "context": "Operates a two-sided rideshare and bike/scooter marketplace in the US and Canada. Earns a take rate on rides and subscriptions. Competes with Uber and Waymo.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns strategy and roadmap for Lyft's core ride modes: launch, discovery, packaging and bookings growth.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data axis",
+    "Transport, but commercial product",
+    "SF location, comp $148-185K low"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Rider Products & Experience",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
-  "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
+  "company_about": "Operates a two-sided rideshare and bike/scooter marketplace in the US and Canada. Earns a take rate on rides and subscriptions. Competes with Uber and Waymo.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
@@ -6551,6 +6585,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We're building the operating system for modern healthcare organizations.",
+  "blurb": "Owns a product area for chart-review AI end to end, from customer discovery to launch and roadmap.",
+  "bucket": "SF / Bay",
+  "comp": "$235\u2013305K",
+  "company": "chartahealth",
+  "company_display": "Chartahealth",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Healthcare AI, priority sector",
+    "hi"
+   ],
+   [
+    "$235-305K base, above target",
+    "hi"
+   ],
+   [
+    "SF in-office 5 days, no remote",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f3bf3f12f84a",
+  "last_seen": "2026-12-14",
+  "location": "San Francisco / New York City",
+  "posted": "2026-12-14T21:19:56.355000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 32,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "health",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-14T23:46:07Z",
+   "company": "AI chart-review platform for healthcare revenue cycle and clinical ops; backed by Bain Capital Ventures.",
+   "context": "Sells an AI platform that reviews patient charts before billing, to health systems and payers. Revenue comes from software contracts tied to revenue lift and accuracy. Competes with revenue-cycle and coding-automation vendors.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns a product area for chart-review AI end to end, from customer discovery to launch and roadmap.",
+   "source": "posting",
+   "why": [
+    "Healthcare AI, priority sector",
+    "$235-305K base, above target",
+    "SF in-office 5 days, no remote"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager",
+  "url": "https://jobs.ashbyhq.com/chartahealth/efefb521-8259-45db-bb9e-61db927359cf",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
+  "company_about": "Sells an AI platform that reviews patient charts before billing, to health systems and payers. Revenue comes from software contracts tied to revenue lift and accuracy. Competes with revenue-cycle and coding-automation vendors.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Chartahealth&network=%5B%22S%22%5D"
  },
  {
   "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
@@ -10806,49 +10905,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TaskRabbit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager",
-  "company": "chartahealth",
-  "location": "San Francisco / New York City",
-  "url": "https://jobs.ashbyhq.com/chartahealth/efefb521-8259-45db-bb9e-61db927359cf",
-  "posted": "2026-12-14T21:19:56.355000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$235\u2013305K",
-  "bucket": "SF / Bay",
-  "sector": "health",
-  "blurb": "We\u2019re looking for a Product Manager to help healthcare teams make better use of the information in patient charts. You\u2019ll own a product area end to end, from deciding which problems are worth solving to shipping improvements and seeing how they work in \u2026",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "last_seen": "2026-12-14",
-  "company_display": "Chartahealth",
-  "about": "We're building the operating system for modern healthcare organizations.",
-  "signals": [],
-  "id": "f3bf3f12f84a",
-  "score": 32,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
-  "company_about": "Charta is the AI chart review platform that delivers 11% revenue lift by scaling pre-billing chart review across 100% of patient encounters.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Chartahealth&network=%5B%22S%22%5D"
- },
- {
   "about": "We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care.",
   "blurb": "Scales veterinary platforms for clinics and pet owners as a senior PM.",
   "bucket": "Remote (US)",
@@ -10978,50 +11034,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager (AI Agents)",
-  "company": "traba",
-  "location": "New York City, NY / San Francisco",
-  "url": "https://jobs.ashbyhq.com/traba/95856892-9019-4c96-9348-c8f236a1252d",
-  "posted": "2026-12-14T20:23:21.671000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$180K \u2013 $210K",
-  "bucket": "SF / Bay",
-  "sector": "",
-  "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "last_seen": "2026-12-14",
-  "company_display": "Traba",
   "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
-  "signals": [
-   "ai",
-   "AI/LLM",
-   "B2B",
-   "0\u21921"
-  ],
-  "id": "7232d51ee04c",
-  "score": 30,
-  "role10": 4,
-  "tier": "other",
-  "target": null,
+  "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+  "bucket": "SF / Bay",
+  "comp": "$180K \u2013 $210K",
+  "company": "traba",
+  "company_display": "Traba",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 20",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
-   "source": "posting",
-   "why": [
-    "0-to-1 AI agents platform",
-    "NYC/SF only; $180-210K low",
-    "Labor marketplace, no regulated data"
-   ]
-  },
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
   "fit_tags": [
    [
     "fit 4/10",
@@ -11040,6 +11062,40 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "7232d51ee04c",
+  "last_seen": "2026-12-14",
+  "location": "New York City, NY / San Francisco",
+  "posted": "2026-12-14T20:23:21.671000+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 30,
+  "score_why": "unknown sector 10 \u00b7 role match 20",
+  "sector": "",
+  "signals": [
+   "ai",
+   "AI/LLM",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+   "source": "posting",
+   "why": [
+    "0-to-1 AI agents platform",
+    "NYC/SF only; $180-210K low",
+    "Labor marketplace, no regulated data"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager (AI Agents)",
+  "url": "https://jobs.ashbyhq.com/traba/95856892-9019-4c96-9348-c8f236a1252d",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
   "company_about": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
