@@ -31,6 +31,7 @@
   "hidden": false,
   "id": "910786f33d76",
   "last_seen": "2026-12-15",
+  "liked": true,
   "location": "Seattle, Washington, United States",
   "posted": "2026-12-14T12:52:07-05:00",
   "role10": 4,
@@ -43,6 +44,8 @@
    "infrastructure"
   ],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-15T00:05:31.973Z",
   "summary": {
    "at": "2026-12-14T23:46:07Z",
    "company": "Defense tech company building autonomous systems and the Lattice OS C2 software.",
@@ -62,9 +65,6 @@
   "tier": "network",
   "title": "Senior Technical Product Manager, Network & Infrastructure",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326102007?gh_jid=5326102007",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-15T00:05:31.973Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=910786f33d76&co=Anduril&ti=Senior%20Technical%20Product%20Manager%2C%20Network%20%26%20Infrastructure",
   "company_about": "Sells autonomous hardware and Lattice command-and-control software to the US DoD and allies. Revenue is government contracts. Competes with Palantir, Shield AI and traditional primes like Lockheed and RTX.",
@@ -3108,6 +3108,7 @@
   "hidden": false,
   "id": "8dbdeddcbb8b",
   "last_seen": "2026-12-15",
+  "liked": true,
   "location": "San Francisco, CA",
   "posted": "2026-12-14T16:22:58-05:00",
   "role10": 0,
@@ -3117,6 +3118,8 @@
   "sector": "mobility",
   "signals": [],
   "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-15T00:05:31.943Z",
   "summary": {
    "at": "2026-12-14T23:46:07Z",
    "company": "Rideshare marketplace; this role sits in the consumer Rider org.",
@@ -3136,9 +3139,6 @@
   "tier": "good",
   "title": "Senior Product Manager, Rider Products & Experience",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-15T00:05:31.943Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
   "company_about": "Operates a two-sided rideshare and bike/scooter marketplace in the US and Canada. Earns a take rate on rides and subscriptions. Competes with Uber and Waymo.",
@@ -5903,6 +5903,7 @@
   "hidden": false,
   "id": "f3bf3f12f84a",
   "last_seen": "2026-12-15",
+  "liked": true,
   "location": "San Francisco / New York City",
   "posted": "2026-12-14T21:19:56.355000+00:00",
   "role10": 0,
@@ -5912,6 +5913,8 @@
   "sector": "health",
   "signals": [],
   "source": "ashby",
+  "status": "interested",
+  "status_at": "2026-12-15T00:05:31.954Z",
   "summary": {
    "at": "2026-12-14T23:46:07Z",
    "company": "AI chart-review platform for healthcare revenue cycle and clinical ops; backed by Bain Capital Ventures.",
@@ -5931,9 +5934,6 @@
   "tier": "good",
   "title": "Product Manager",
   "url": "https://jobs.ashbyhq.com/chartahealth/efefb521-8259-45db-bb9e-61db927359cf",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-15T00:05:31.954Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3bf3f12f84a&co=Chartahealth&ti=Product%20Manager",
   "company_about": "Sells an AI platform that reviews patient charts before billing, to health systems and payers. Revenue comes from software contracts tied to revenue lift and accuracy. Competes with revenue-cycle and coding-automation vendors.",
@@ -7902,6 +7902,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=676554fd108f&co=Codeforamerica&ti=Principal%20Product%20Manager",
   "company_about": "Code for America is a nonprofit helping governments deliver digital services.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Codeforamerica&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager",
+  "company": "interface-ai",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/interface-ai/fe7220c1-dfb4-4f46-9387-25956ad99050",
+  "posted": "2026-11-26T06:27:18.545000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$180K \u2013 $215K",
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "Owns a defined AI product subdomain end-to-end for bank and credit union customers.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T14:04:38.588755+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "Interface-Ai",
+  "about": "Our mission is to make intelligent, personalized financial services accessible to everyone.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "e45acd0bb95f",
+  "score": 19,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 9",
+  "summary": {
+   "at": "2026-10-16T19:11:54Z",
+   "company": "interface.ai sells agentic AI to credit unions and banks; Series A $30M, cash-flow positive.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns a defined AI product subdomain end-to-end for bank and credit union customers.",
+   "source": "posting",
+   "why": [
+    "Regulated finance + AI",
+    "$160-185K below target",
+    "SF onsite, narrower scope"
+   ]
+  },
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Regulated finance + AI",
+    "hi"
+   ],
+   [
+    "$160-185K below target",
+    "hi"
+   ],
+   [
+    "SF onsite, narrower scope",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e45acd0bb95f&co=Interface-Ai&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e45acd0bb95f&co=Interface-Ai&ti=Senior%20Product%20Manager",
+  "company_about": "interface.ai sells agentic AI to credit unions and banks; Series A $30M, cash-flow positive.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Interface-Ai&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -13328,36 +13393,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Agentic Browsing",
-  "company": "mozilla",
-  "location": "Remote US",
-  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8107460",
-  "posted": "2026-12-14T20:30:39-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$140\u2013220K",
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "About this role: This role owns the agentic features we\u2019re introducing to Firefox that will let users interact with a rapidly growing agentic web. Trip Planning, Shopping, Research, and more are new avenues where Firefox and its AI surfaces can help make the \u2026",
-  "role_pts": 7,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-15T10:57:11.443150+00:00",
-  "last_seen": "2026-12-15",
-  "company_display": "Mozilla",
   "about": "Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years.",
-  "signals": [
-   "AI/LLM",
-   "0\u21921"
-  ],
-  "id": "4a054639022c",
-  "score": 17,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "About this role: This role owns the agentic features we\u2019re introducing to Firefox that will let users interact with a rapidly growing agentic web. Trip Planning, Shopping, Research, and more are new avenues where Firefox and its AI surfaces can help make the \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$140\u2013220K",
+  "company": "mozilla",
+  "company_display": "Mozilla",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 7",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-15T10:57:11.443150+00:00",
   "fit_tags": [
    [
     "sector unknown",
@@ -13372,6 +13417,26 @@
     "mid"
    ]
   ],
+  "hidden": false,
+  "id": "4a054639022c",
+  "last_seen": "2026-12-15",
+  "location": "Remote US",
+  "posted": "2026-12-14T20:30:39-05:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 17,
+  "score_why": "unknown sector 10 \u00b7 role match 7",
+  "sector": "",
+  "signals": [
+   "AI/LLM",
+   "0\u21921"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Agentic Browsing",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8107460",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4a054639022c&co=Mozilla&ti=Staff%20Product%20Manager%2C%20Agentic%20Browsing",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4a054639022c&co=Mozilla&ti=Staff%20Product%20Manager%2C%20Agentic%20Browsing",
   "company_about": "Mozilla is a free software community founded in 1998 by members of Netscape.",
