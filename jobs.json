@@ -4446,6 +4446,127 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Betterhelpcom&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, AI Custom Models",
+  "company": "gitlab",
+  "location": "Remote, United States",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002",
+  "posted": "2026-12-15T13:39:44-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$168\u2013277K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "An overview of this role Many of GitLab's largest customers can't send their code to a model GitLab hosts. Some run fully air-gapped networks.",
+  "role_pts": 19,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "GitLab",
+  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "signals": [
+   "ai",
+   "compliance"
+  ],
+  "id": "cec9ec397d11",
+  "score": 49,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 19 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
+  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We are always looking for people who will bring something new to the table!",
+  "blurb": "Leads email data plane integrations strategy with partners, protecting revenue.",
+  "bucket": "Remote (US)",
+  "comp": "$175\u2013258K",
+  "company": "twilio",
+  "company_display": "Twilio",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-03T16:01:40.930066+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Principal, technical infra scope",
+    "hi"
+   ],
+   [
+    "comms APIs, no energy/compliance",
+    "hi"
+   ],
+   [
+    "Remote US, $175-258K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8fd3150aed7e",
+  "last_seen": "2026-12-15",
+  "location": "Remote - US",
+  "posted": "2026-12-04T16:39:33-05:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 49,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 your \ud83d\udc4d +24",
+  "sector": "devtools",
+  "signals": [
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-03T23:46:43Z",
+   "company": "Public communications API company (Twilio); Channels email team.",
+   "context": "Twilio sells communications APIs (SMS, voice, email via SendGrid, identity) to developers and enterprises, billed on usage. It competes with Sinch, Infobip, Amazon SES and Mailgun.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads email data plane integrations strategy with partners, protecting revenue.",
+   "source": "posting",
+   "why": [
+    "Principal, technical infra scope",
+    "comms APIs, no energy/compliance",
+    "Remote US, $175-258K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8447758",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8fd3150aed7e&co=Twilio&ti=Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8fd3150aed7e&co=Twilio&ti=Principal%20Product%20Manager",
+  "company_about": "Twilio sells communications APIs (SMS, voice, email via SendGrid, identity) to developers and enterprises, billed on usage. It competes with Sinch, Infobip, Amazon SES and Mailgun.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Twilio&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Ibotta is seeking a Senior Product Manager, Campaign Platform to join our team and contribute to our mission to Make Every Purchase Rewarding.",
   "blurb": "Owns the campaign data model, lifecycle rules and APIs that every Ibotta promotional campaign tool builds on.",
   "bucket": "Remote (US)",
@@ -8557,6 +8678,56 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lithic&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Patient Understanding",
+  "company": "headway",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/headway/3af42bb9-fade-4153-b11e-503b3c972e0f",
+  "posted": "2026-12-15T21:16:23.231000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$265K \u2013 $331K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "Headway",
+  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "signals": [
+   "compliance",
+   "0\u21921"
+  ],
+  "id": "eb7553b0fe4e",
+  "score": 44,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eb7553b0fe4e&co=Headway&ti=Staff%20Product%20Manager%2C%20Patient%20Understanding",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eb7553b0fe4e&co=Headway&ti=Staff%20Product%20Manager%2C%20Patient%20Understanding",
+  "company_about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
   "blurb": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
   "bucket": "Remote (US)",
@@ -9156,6 +9327,49 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Expedia&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Clearance",
+  "company": "muonspace",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5302668007",
+  "posted": "2026-11-19T16:59:43-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$182\u2013260K",
+  "bucket": "Remote (US)",
+  "sector": "energy",
+  "blurb": "About the role Muon Space is hiring a Staff Product Manager to own one to two product areas end-to-end. Depending on the candidate background and company need, that could be the spacecraft platform (the bus and its mission-configurable options), the RF and \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "Muon Space",
+  "about": "",
+  "signals": [],
+  "id": "c9165f797052",
+  "score": 43,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c9165f797052&co=Muon%20Space&ti=Staff%20Product%20Manager%2C%20Clearance",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c9165f797052&co=Muon%20Space&ti=Staff%20Product%20Manager%2C%20Clearance",
+  "company_about": "Muon Space is an American aerospace startup located in Silicon Valley, California.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Muon+Space&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Chainguard is the trusted source for open source.",
   "blurb": "Owns the partnerships and integrations roadmap for how Chainguard fits customer toolchains.",
   "bucket": "Remote (US)",
@@ -9427,6 +9641,61 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8aa94575374c&co=Mcghealth&ti=Product%20Manager%201",
   "company_about": "MCG, a Hearst company selling evidence-based clinical guidelines content and software to healthcare payers and providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mcghealth&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager, Data & Insights",
+  "company": "paynearmeinc",
+  "location": "Remote, United States",
+  "url": "https://job-boards.greenhouse.io/paynearmeinc/jobs/4554595009",
+  "posted": "2026-12-15T14:06:18-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$220\u2013265K",
+  "bucket": "Remote (US)",
+  "sector": "fintech",
+  "blurb": "As Principal Product Manager, Data & Insights, you will define how data powers products, customer experiences, analytics, recommendations, and analytical AI capabilities. You will set the strategy, priorities, and roadmap for how data is captured, modeled \u2026",
+  "role_pts": 23,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "Paynearmeinc",
+  "about": "We\u2019re a team of 300+ employees across 41 states, headquartered in Silicon Valley with satellite offices in Dallas, TX and Holmdel, NJ.",
+  "signals": [
+   "data",
+   "compliance",
+   "AI/LLM"
+  ],
+  "id": "16a746d43b26",
+  "score": 39,
+  "role10": 5,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 23",
+  "summary": null,
+  "fit_tags": [
+   [
+    "fintech",
+    "mid"
+   ],
+   [
+    "data",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16a746d43b26&co=Paynearmeinc&ti=Principal%20Product%20Manager%2C%20Data%20%26%20Insights",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16a746d43b26&co=Paynearmeinc&ti=Principal%20Product%20Manager%2C%20Data%20%26%20Insights",
+  "company_about": "PayNearMe is the modern payments platform that simplifies bill payments for businesses, Lower the total cost of payment acceptance with PayNearMe.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Paynearmeinc&network=%5B%22S%22%5D"
  },
  {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
@@ -11303,6 +11572,56 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Data & AI",
+  "company": "a2z-sync",
+  "location": "Denver, Colorado, United States / Remote",
+  "url": "https://apply.workable.com/j/B78652395B",
+  "posted": "2026-12-15T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "A2Z-Sync",
+  "about": "",
+  "signals": [
+   "data",
+   "ai"
+  ],
+  "id": "7a98c5502e74",
+  "score": 30,
+  "role10": 4,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 20",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "data",
+    "mid"
+   ],
+   [
+    "ai",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7a98c5502e74&co=A2Z-Sync&ti=Senior%20Product%20Manager%2C%20Data%20%26%20AI",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a98c5502e74&co=A2Z-Sync&ti=Senior%20Product%20Manager%2C%20Data%20%26%20AI",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=A2Z-Sync&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
   "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
   "bucket": "SF / Bay",
@@ -12557,6 +12876,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Turo&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings",
+  "company": "docker",
+  "location": "Seattle, WA / Remote",
+  "url": "https://jobs.ashbyhq.com/docker/3e1796b3-9ca3-47e3-80d1-fc5f833b3b4a",
+  "posted": "2026-12-15T22:28:58.620000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$280\u2013320K",
+  "bucket": "Seattle",
+  "sector": "devtools",
+  "blurb": "_______________________________________________________________________ The Role Enterprise customers need cloud services that fit their requirements for data residency, security, operational control, and performance. Meeting those needs takes more than \u2026",
+  "role_pts": 3,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "last_seen": "2026-12-15",
+  "company_display": "Docker",
+  "about": "Docker Hardened Images form the foundation agentic code is built on, local and cloud Docker Sandboxes isolate where agents run, and Docker AI Governance sets enterprise-wide \u2026",
+  "signals": [
+   "B2B"
+  ],
+  "id": "b5e4e9b41118",
+  "score": 25,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b5e4e9b41118&co=Docker&ti=Senior%20Principal%20Product%20Manager%2C%20Enterprise%20Cloud%20%26%20Hybrid%20Offerings",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b5e4e9b41118&co=Docker&ti=Senior%20Principal%20Product%20Manager%2C%20Enterprise%20Cloud%20%26%20Hybrid%20Offerings",
+  "company_about": "Run AI agents and containers safely, anywhere. Docker gives builders trusted sandboxes, governance, and a secure supply chain for modern software.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Docker&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
   "blurb": "Owns member enrollment funnel from first touch through eligibility verification into care.",
   "bucket": "Remote (US)",
@@ -12719,7 +13083,7 @@
   ],
   "hidden": false,
   "id": "df0ea546c4d9",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-15",
   "location": "Remote - USA, CAN, MEX",
   "posted": "2026-11-25T11:00:21-05:00",
   "role10": 1,
