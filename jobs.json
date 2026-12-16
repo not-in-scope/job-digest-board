@@ -807,36 +807,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager",
-  "company": "afresh",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/afresh/jobs/6294243004",
-  "posted": "2026-12-16T11:23:46-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$143\u2013193K",
-  "bucket": "Remote (US)",
-  "sector": "foodag",
-  "blurb": "We're looking for a PM who thinks in systems, ships with urgency, and is genuinely excited to build with AI, not just alongside it. What You'll Own You'll be the product owner for our next-generation corporate ordering and reporting solution \u2014 a platform that \u2026",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Afresh",
   "about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers.",
-  "signals": [
-   "energy",
-   "B2B"
-  ],
-  "id": "0713d8d2c738",
-  "score": 39,
-  "role10": 3,
-  "tier": "network",
-  "target": null,
+  "blurb": "We're looking for a PM who thinks in systems, ships with urgency, and is genuinely excited to build with AI, not just alongside it. What You'll Own You'll be the product owner for our next-generation corporate ordering and reporting solution \u2014 a platform that \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$143\u2013193K",
+  "company": "afresh",
+  "company_display": "Afresh",
   "company_line": null,
-  "score_why": "foodag sector 26 \u00b7 role match 13",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "foodag",
@@ -855,6 +835,26 @@
     "amber"
    ]
   ],
+  "hidden": false,
+  "id": "0713d8d2c738",
+  "last_seen": "2026-12-16",
+  "location": "Remote",
+  "posted": "2026-12-16T11:23:46-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 39,
+  "score_why": "foodag sector 26 \u00b7 role match 13",
+  "sector": "foodag",
+  "signals": [
+   "energy",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "network",
+  "title": "Product Manager",
+  "url": "https://job-boards.greenhouse.io/afresh/jobs/6294243004",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0713d8d2c738&co=Afresh&ti=Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0713d8d2c738&co=Afresh&ti=Product%20Manager",
   "company_about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh.",
@@ -1883,38 +1883,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, AI Platform",
-  "company": "qualified-health-pbc",
-  "location": "Palo Alto - Hybrid  / Palo Alto, CA / Remote",
-  "url": "https://jobs.ashbyhq.com/qualified-health-pbc/2f006001-130c-4d96-8e4f-a9bb1068136d",
-  "posted": "2026-12-16T18:16:46.435000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$170\u2013200K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "Job Summary At Qualified Health, you\u2019ll build the platform that teams use to create, test, and deploy AI agents and automated workflows in healthcare. You\u2019ll work across use cases, from conversational AI agents to agents that extract structured data or carry \u2026",
-  "role_pts": 33,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Qualified-Health-Pbc",
   "about": "",
-  "signals": [
-   "ai",
-   "platform",
-   "compliance",
-   "AI/LLM"
-  ],
-  "id": "eec70b40b6da",
-  "score": 65,
-  "role10": 7,
-  "tier": "strong",
-  "target": null,
+  "blurb": "Job Summary At Qualified Health, you\u2019ll build the platform that teams use to create, test, and deploy AI agents and automated workflows in healthcare. You\u2019ll work across use cases, from conversational AI agents to agents that extract structured data or carry \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$170\u2013200K",
+  "company": "qualified-health-pbc",
+  "company_display": "Qualified-Health-Pbc",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 33",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "health",
@@ -1937,6 +1915,28 @@
     "mid"
    ]
   ],
+  "hidden": false,
+  "id": "eec70b40b6da",
+  "last_seen": "2026-12-16",
+  "location": "Palo Alto - Hybrid  / Palo Alto, CA / Remote",
+  "posted": "2026-12-16T18:16:46.435000+00:00",
+  "role10": 7,
+  "role_pts": 33,
+  "score": 65,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 33",
+  "sector": "health",
+  "signals": [
+   "ai",
+   "platform",
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "ashby",
+  "summary": null,
+  "target": null,
+  "tier": "strong",
+  "title": "Senior Product Manager, AI Platform",
+  "url": "https://jobs.ashbyhq.com/qualified-health-pbc/2f006001-130c-4d96-8e4f-a9bb1068136d",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eec70b40b6da&co=Qualified-Health-Pbc&ti=Senior%20Product%20Manager%2C%20AI%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eec70b40b6da&co=Qualified-Health-Pbc&ti=Senior%20Product%20Manager%2C%20AI%20Platform",
   "company_about": "Enterprise AI platform for health systems. One integration, proven solutions, end-to-end governance, and real ROI. Trusted by 400,000 users.",
@@ -2780,35 +2780,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Together+AI&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, Rider App",
-  "company": "lyft",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
-  "posted": "2026-12-16T16:04:30-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$128\u2013160K",
-  "bucket": "SF / Bay",
-  "sector": "mobility",
-  "blurb": "As part of this role, you will work closely with designers, engineers and data scientists of the Rider team, deep diving into specific problems or opportunities and defining the changes in the Rider experience to meet those opportunities. You will move fast \u2026",
-  "role_pts": 4,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Lyft",
   "about": "At Lyft, our purpose is to serve and connect.",
-  "signals": [
-   "AI/LLM"
-  ],
-  "id": "eaec2e2c1f3f",
-  "score": 60,
-  "role10": 1,
-  "tier": "good",
-  "target": null,
+  "blurb": "As part of this role, you will work closely with designers, engineers and data scientists of the Rider team, deep diving into specific problems or opportunities and defining the changes in the Rider experience to meet those opportunities. You will move fast \u2026",
+  "bucket": "SF / Bay",
+  "comp": "$128\u2013160K",
+  "company": "lyft",
+  "company_display": "Lyft",
   "company_line": null,
-  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 4 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "mobility",
@@ -2823,6 +2804,28 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "eaec2e2c1f3f",
+  "last_seen": "2026-12-16",
+  "location": "San Francisco, CA",
+  "posted": "2026-12-16T16:04:30-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 60,
+  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 4 \u00b7 your \ud83d\udc4d +24",
+  "sector": "mobility",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, Rider App",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-16T22:54:04.698Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eaec2e2c1f3f&co=Lyft&ti=Product%20Manager%2C%20Rider%20App",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eaec2e2c1f3f&co=Lyft&ti=Product%20Manager%2C%20Rider%20App",
   "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
@@ -3794,6 +3797,74 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
+  "blurb": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
+  "bucket": "Remote (US)",
+  "comp": "$218.4K \u2013 $273K",
+  "company": "rula",
+  "company_display": "Rula",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-09T00:16:13.078855+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "mental-health access mission",
+    "hi"
+   ],
+   [
+    "B2B2C, little data platform",
+    "hi"
+   ],
+   [
+    "remote US; staff level",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "10345ae2e124",
+  "last_seen": "2026-12-16",
+  "location": "Remote - United States / Remote",
+  "posted": "2026-12-09T00:14:36.030000+00:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 52,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +8",
+  "sector": "health",
+  "signals": [
+   "compliance",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-09T14:46:36Z",
+   "company": "Online therapy provider with insurance-covered care and an employer benefits channel.",
+   "context": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
+   "source": "posting",
+   "why": [
+    "mental-health access mission",
+    "B2B2C, little data platform",
+    "remote US; staff level"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Employer",
+  "url": "https://jobs.ashbyhq.com/rula/7f644581-7871-4f30-b795-6f656d7f6192",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
+  "company_about": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
   "bucket": "SF / Bay",
@@ -4610,6 +4681,58 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93046cafedb1&co=Betterhelpcom&ti=Principal%20Product%20Manager%2C%20Network%20Economics",
   "company_about": "Online therapy service matching clients with licensed therapists across US states and insurance plans.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Betterhelpcom&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
+  "blurb": "About the Role We\u2019re looking for a Senior Product Manager to join our Provider Experience team at Rula. Our goal is simple: help therapists succeed so they can run a healthy practice and give great care to their patients.",
+  "bucket": "Remote (US)",
+  "comp": "$180K \u2013 $221K",
+  "company": "rula",
+  "company_display": "Rula",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "46c34c7ad393",
+  "last_seen": "2026-12-16",
+  "location": "Remote - United States / Remote",
+  "posted": "2026-12-16T17:48:27.158000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 49,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "sector": "health",
+  "signals": [
+   "compliance"
+  ],
+  "source": "ashby",
+  "summary": null,
+  "target": null,
+  "tier": "good",
+  "title": "Sr. Product Manager - Provider Experience",
+  "url": "https://jobs.ashbyhq.com/rula/22a909c8-432d-4c40-b8fd-39defae52936",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-16T22:54:04.521Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
+  "company_about": "Affordable online therapy where you are, on your schedule. Easily find a therapist covered by your insurance.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
   "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
@@ -6378,6 +6501,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Chartahealth&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
+  "blurb": "Owns internal tools for finance, support and care operations, using automation and AI to remove manual work like provider payments.",
+  "bucket": "Remote (US)",
+  "comp": "$180K \u2013 $221K",
+  "company": "rula",
+  "company_display": "Rula",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Internal ops/payments tooling",
+    "hi"
+   ],
+   [
+    "Health access mission",
+    "hi"
+   ],
+   [
+    "Remote US, $180-221K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "fc53ed482a91",
+  "last_seen": "2026-12-16",
+  "location": "Remote - United States / Remote",
+  "posted": "2026-12-11T22:29:14.075000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 40,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "health",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-11T23:46:19Z",
+   "company": "Rula offers online therapy covered by insurance; remote-first.",
+   "context": "Rula sells virtual therapy to patients, billing insurers and employers for visits it delivers through a provider network. Competitors include Headway, Alma, Grow Therapy and Talkspace.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns internal tools for finance, support and care operations, using automation and AI to remove manual work like provider payments.",
+   "source": "posting",
+   "why": [
+    "Internal ops/payments tooling",
+    "Health access mission",
+    "Remote US, $180-221K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Sr. Product Manager - Operational Efficiency",
+  "url": "https://jobs.ashbyhq.com/rula/39ac83fd-4f97-4172-80dc-49a5d19af101",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
+  "company_about": "Rula sells virtual therapy to patients, billing insurers and employers for visits it delivers through a provider network. Competitors include Headway, Alma, Grow Therapy and Talkspace.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We\u2019re a team of 300+ employees across 41 states, headquartered in Silicon Valley with satellite offices in Dallas, TX and Holmdel, NJ.",
   "blurb": "Owns data strategy as a reusable platform: governance, shared definitions, customer analytics and analytical AI.",
   "bucket": "Remote (US)",
@@ -6514,76 +6702,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef875f83e9cf&co=Engine&ti=Senior%20Product%20Manager%2C%20Travel%20Programs",
   "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Productizes genomic AI models into shipped product surfaces: roadmap, evals, telemetry, readiness.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "illumina",
-  "company_display": "Illumina",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "AI productization, 0-to-1 flavor",
-    "hi"
-   ],
-   [
-    "health equity mission",
-    "hi"
-   ],
-   [
-    "Remote, staff level; no energy axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "519b457c153b",
-  "last_seen": "2026-12-11",
-  "liked": true,
-  "location": "US - Remote",
-  "posted": "2026-11-16T21:54:45.813487+00:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 38,
-  "score_why": "unknown sector 10 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "technical",
-   "ai"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-17T23:25:28.585Z",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "Illumina, genomic sequencing company; this role sits in its BioInsight AI Lab (deep-learning variant models).",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Productizes genomic AI models into shipped product surfaces: roadmap, evals, telemetry, readiness.",
-   "source": "posting",
-   "why": [
-    "AI productization, 0-to-1 flavor",
-    "health equity mission",
-    "Remote, staff level; no energy axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Sr. Staff Software Technical Product Manager - AI",
-  "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---Remote/Sr-Staff-Software-Technical-Product-Manager---AI_43905-JOB",
-  "verified_at": "2026-12-11T16:28:11.349625+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=519b457c153b&co=Illumina&ti=Sr.%20Staff%20Software%20Technical%20Product%20Manager%20-%20AI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=519b457c153b&co=Illumina&ti=Sr.%20Staff%20Software%20Technical%20Product%20Manager%20-%20AI",
-  "company_about": "Illumina, genomic sequencing company; this role sits in its BioInsight AI Lab (deep-learning variant models).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Illumina&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -7166,71 +7284,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
-  "blurb": "Owns internal tools for finance, support and care operations, using automation and AI to remove manual work like provider payments.",
-  "bucket": "Remote (US)",
-  "comp": "$180K \u2013 $221K",
-  "company": "rula",
-  "company_display": "Rula",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-11T23:04:33.888467+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Internal ops/payments tooling",
-    "hi"
-   ],
-   [
-    "Health access mission",
-    "hi"
-   ],
-   [
-    "Remote US, $180-221K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "fc53ed482a91",
-  "last_seen": "2026-12-16",
-  "location": "Remote - United States / Remote",
-  "posted": "2026-12-11T22:29:14.075000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 32,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "health",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-11T23:46:19Z",
-   "company": "Rula offers online therapy covered by insurance; remote-first.",
-   "context": "Rula sells virtual therapy to patients, billing insurers and employers for visits it delivers through a provider network. Competitors include Headway, Alma, Grow Therapy and Talkspace.",
-   "context_source": "posting",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns internal tools for finance, support and care operations, using automation and AI to remove manual work like provider payments.",
-   "source": "posting",
-   "why": [
-    "Internal ops/payments tooling",
-    "Health access mission",
-    "Remote US, $180-221K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Sr. Product Manager - Operational Efficiency",
-  "url": "https://jobs.ashbyhq.com/rula/39ac83fd-4f97-4172-80dc-49a5d19af101",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
-  "company_about": "Rula sells virtual therapy to patients, billing insurers and employers for visits it delivers through a provider network. Competitors include Headway, Alma, Grow Therapy and Talkspace.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9130,74 +9183,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lithic&network=%5B%22S%22%5D"
  },
  {
-  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
-  "blurb": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
-  "bucket": "Remote (US)",
-  "comp": "$218.4K \u2013 $273K",
-  "company": "rula",
-  "company_display": "Rula",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-09T00:16:13.078855+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "mental-health access mission",
-    "hi"
-   ],
-   [
-    "B2B2C, little data platform",
-    "hi"
-   ],
-   [
-    "remote US; staff level",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "10345ae2e124",
-  "last_seen": "2026-12-16",
-  "location": "Remote - United States / Remote",
-  "posted": "2026-12-09T00:14:36.030000+00:00",
-  "role10": 2,
-  "role_pts": 12,
-  "score": 44,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 12",
-  "sector": "health",
-  "signals": [
-   "compliance",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-09T14:46:36Z",
-   "company": "Online therapy provider with insurance-covered care and an employer benefits channel.",
-   "context": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
-   "context_source": "posting",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product for the employer channel: tools for employers to offer and employees to use mental health care.",
-   "source": "posting",
-   "why": [
-    "mental-health access mission",
-    "B2B2C, little data platform",
-    "remote US; staff level"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Employer",
-  "url": "https://jobs.ashbyhq.com/rula/7f644581-7871-4f30-b795-6f656d7f6192",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=10345ae2e124&co=Rula&ti=Staff%20Product%20Manager%2C%20Employer",
-  "company_about": "Rula sells insurance-covered behavioral health care to patients and contracts with employers. It bills payers and employers. Competes with Headway, Alma and Talkspace.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Customer-embedded PM shaping Glean deployments for manufacturing accounts.",
   "bucket": "Remote (US)",
@@ -9658,120 +9643,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
   "company_about": "GE Aerospace builds jet engines and aviation systems.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Geaerospace&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Principal PM for UI platform (title only; posting unavailable).",
-  "bucket": "Seattle",
-  "comp": null,
-  "company": "expedia",
-  "company_display": "Expedia",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-16T22:59:16.390926+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Seattle location matches",
-    "hi"
-   ],
-   [
-    "UI platform, no data axis",
-    "hi"
-   ],
-   [
-    "Details unavailable",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "55984b88cab0",
-  "last_seen": "2026-12-10",
-  "liked": true,
-  "location": "Washington - Seattle Campus",
-  "posted": "2026-11-16T23:00:57.669950+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 44,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "platform"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-12-06T00:47:09.545Z",
-  "summary": {
-   "at": "2026-11-16T23:47:27Z",
-   "company": "Expedia Group: online travel marketplace (title only).",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for UI platform (title only; posting unavailable).",
-   "source": "fallback",
-   "why": [
-    "Seattle location matches",
-    "UI platform, no data axis",
-    "Details unavailable"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, UI Platform",
-  "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Principal-Product-Manager--UI-Platform_R-111284",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55984b88cab0&co=Expedia&ti=Principal%20Product%20Manager%2C%20UI%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55984b88cab0&co=Expedia&ti=Principal%20Product%20Manager%2C%20UI%20Platform",
-  "company_about": "Expedia Group: online travel marketplace (title only).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Expedia&network=%5B%22S%22%5D"
- },
- {
-  "title": "Sr. Product Manager - Provider Experience",
-  "company": "rula",
-  "location": "Remote - United States / Remote",
-  "url": "https://jobs.ashbyhq.com/rula/22a909c8-432d-4c40-b8fd-39defae52936",
-  "posted": "2026-12-16T17:48:27.158000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$180K \u2013 $221K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "About the Role We\u2019re looking for a Senior Product Manager to join our Provider Experience team at Rula. Our goal is simple: help therapists succeed so they can run a healthy practice and give great care to their patients.",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Rula",
-  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
-  "signals": [
-   "compliance"
-  ],
-  "id": "46c34c7ad393",
-  "score": 41,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "summary": null,
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
-  "company_about": "Affordable online therapy where you are, on your schedule. Easily find a therapist covered by your insurance.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
@@ -10382,35 +10253,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Abnormal+Security&network=%5B%22S%22%5D"
  },
  {
-  "title": "Sr Product Manager, Billing",
-  "company": "natera",
-  "location": "US Remote",
-  "url": "https://job-boards.greenhouse.io/natera/jobs/6291369004",
-  "posted": "2026-12-16T14:09:52-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$141\u2013176K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "If you enjoy moving quickly, accomplishing aspirational goals in an ever-changing environment, and working on truly impactful products this role is for you. PRIMARY RESPONSIBILITIES: Work with the product and billing teams and senior leadership to craft and \u2026",
-  "role_pts": 4,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Natera",
   "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
-  "signals": [
-   "AI/LLM"
-  ],
-  "id": "14089ac843b9",
-  "score": 36,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "If you enjoy moving quickly, accomplishing aspirational goals in an ever-changing environment, and working on truly impactful products this role is for you. PRIMARY RESPONSIBILITIES: Work with the product and billing teams and senior leadership to craft and \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$141\u2013176K",
+  "company": "natera",
+  "company_display": "Natera",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 4",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "health",
@@ -10421,6 +10273,25 @@
     "mid"
    ]
   ],
+  "hidden": false,
+  "id": "14089ac843b9",
+  "last_seen": "2026-12-16",
+  "location": "US Remote",
+  "posted": "2026-12-16T14:09:52-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 36,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 4",
+  "sector": "health",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Sr Product Manager, Billing",
+  "url": "https://job-boards.greenhouse.io/natera/jobs/6291369004",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=14089ac843b9&co=Natera&ti=Sr%20Product%20Manager%2C%20Billing",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=14089ac843b9&co=Natera&ti=Sr%20Product%20Manager%2C%20Billing",
   "company_about": "Dedicated to oncology, women\u2019s health, and organ health. Natera\u2019s cell-free DNA tests help protect health and inform more personalized decisions about care.",
@@ -11578,33 +11449,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TaskRabbit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Freenome Digital Health",
-  "company": "freenome",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/freenome/jobs/8969197002",
-  "posted": "2026-12-16T14:24:14-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$166\u2013238K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "About this opportunity: At Freenome, we are seeking a Staff Product Manager, Freenome Digital Health to help grow the Freenome Product team. The ideal candidate is experienced in digital health solutions that streamline clinical workflows and engage patients \u2026",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Freenome",
   "about": "Freenome is proud to be an equal-opportunity employer, and we value diversity.",
-  "signals": [],
-  "id": "f5b2de067cb2",
-  "score": 32,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "About this opportunity: At Freenome, we are seeking a Staff Product Manager, Freenome Digital Health to help grow the Freenome Product team. The ideal candidate is experienced in digital health solutions that streamline clinical workflows and engage patients \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$166\u2013238K",
+  "company": "freenome",
+  "company_display": "Freenome",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "health",
@@ -11615,6 +11469,23 @@
     "dim"
    ]
   ],
+  "hidden": false,
+  "id": "f5b2de067cb2",
+  "last_seen": "2026-12-16",
+  "location": "Remote",
+  "posted": "2026-12-16T14:24:14-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 32,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "health",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Freenome Digital Health",
+  "url": "https://job-boards.greenhouse.io/freenome/jobs/8969197002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f5b2de067cb2&co=Freenome&ti=Staff%20Product%20Manager%2C%20Freenome%20Digital%20Health",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f5b2de067cb2&co=Freenome&ti=Staff%20Product%20Manager%2C%20Freenome%20Digital%20Health",
   "company_about": "Freenome is a private biotech company focused on developing blood tests to detect cancer early and make screening accessible for everyone.",
@@ -13396,6 +13267,56 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Cross Sell",
+  "company": "ethoslife",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8981177002",
+  "posted": "2026-12-16T17:46:49-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$126\u2013222K",
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "About the role We\u2019re looking for a Senior Product Manager to launch and lead a new team within Consumer Product: Cross-Sell. The team owns what happens after someone becomes an Ethos customer.",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T23:04:37.655104+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Ethoslife",
+  "about": "",
+  "signals": [
+   "compliance",
+   "0\u21921"
+  ],
+  "id": "8a0121b16bf3",
+  "score": 22,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 12",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8a0121b16bf3&co=Ethoslife&ti=Senior%20Product%20Manager%2C%20Cross%20Sell",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8a0121b16bf3&co=Ethoslife&ti=Senior%20Product%20Manager%2C%20Cross%20Sell",
+  "company_about": "Ethos (Nasdaq: $LIFE) is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Ethoslife&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns Omni, the embeddable hotel-booking API and low-code storefront used by partner engineering teams.",
   "bucket": "Remote (US)",
@@ -13525,6 +13446,51 @@
  },
  {
   "about": "",
+  "blurb": "Product",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lawnstarter",
+  "company_display": "Lawnstarter",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ]
+  ],
+  "hidden": false,
+  "id": "48a4417c962e",
+  "last_seen": "2026-12-16",
+  "location": "Dallas, Texas, United States / Remote",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 20,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "sector": "",
+  "signals": [
+   "ai"
+  ],
+  "source": "workable",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager, AI Agents.",
+  "url": "https://apply.workable.com/j/2324B1AA3B",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
+  "company_about": "LawnStarter is an American online platform for mowing.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Likely leads AI agent product work; posting text unavailable.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -13586,51 +13552,6 @@
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c07cc622c72a&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c07cc622c72a&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
   "company_about": "LawnStarter runs an online lawn-care marketplace (inferred from name; posting text unavailable) (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
- },
- {
-  "title": "Lead Product Manager, AI Agents.",
-  "company": "lawnstarter",
-  "location": "Dallas, Texas, United States / Remote",
-  "url": "https://apply.workable.com/j/2324B1AA3B",
-  "posted": "2026-12-16T00:00:00+00:00",
-  "source": "workable",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 10,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Lawnstarter",
-  "about": "",
-  "signals": [
-   "ai"
-  ],
-  "id": "48a4417c962e",
-  "score": 20,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 10",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "ai",
-    "mid"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
-  "company_about": "LawnStarter is an American online platform for mowing.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
@@ -14878,33 +14799,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
-  "title": "Lead Product Manager, New Customer Experience.",
-  "company": "lawnstarter",
-  "location": "Dallas, Texas, United States / Remote",
-  "url": "https://apply.workable.com/j/9AEF99D11C",
-  "posted": "2026-12-16T00:00:00+00:00",
-  "source": "workable",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-16T21:53:13.779112+00:00",
-  "last_seen": "2026-12-16",
-  "company_display": "Lawnstarter",
   "about": "",
-  "signals": [],
-  "id": "cf4a213afec5",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Product",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lawnstarter",
+  "company_display": "Lawnstarter",
   "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
   "fit_tags": [
    [
     "sector unknown",
@@ -14915,6 +14819,23 @@
     "dim"
    ]
   ],
+  "hidden": false,
+  "id": "cf4a213afec5",
+  "last_seen": "2026-12-16",
+  "location": "Dallas, Texas, United States / Remote",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "workable",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager, New Customer Experience.",
+  "url": "https://apply.workable.com/j/9AEF99D11C",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cf4a213afec5&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience.",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf4a213afec5&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience.",
   "company_about": "LawnStarter is an American online platform for mowing.",
