@@ -807,6 +807,60 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
+  "title": "Product Manager",
+  "company": "afresh",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/afresh/jobs/6294243004",
+  "posted": "2026-12-16T11:23:46-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$143\u2013193K",
+  "bucket": "Remote (US)",
+  "sector": "foodag",
+  "blurb": "We're looking for a PM who thinks in systems, ships with urgency, and is genuinely excited to build with AI, not just alongside it. What You'll Own You'll be the product owner for our next-generation corporate ordering and reporting solution \u2014 a platform that \u2026",
+  "role_pts": 13,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Afresh",
+  "about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers.",
+  "signals": [
+   "energy",
+   "B2B"
+  ],
+  "id": "0713d8d2c738",
+  "score": 39,
+  "role10": 3,
+  "tier": "network",
+  "target": null,
+  "company_line": null,
+  "score_why": "foodag sector 26 \u00b7 role match 13",
+  "summary": null,
+  "fit_tags": [
+   [
+    "foodag",
+    "hi"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0713d8d2c738&co=Afresh&ti=Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0713d8d2c738&co=Afresh&ti=Product%20Manager",
+  "company_about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Afresh&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Exa is building a search engine for the AI era.",
   "blurb": "Owns roadmap, strategy and metrics for Agentic Search products (Exa Agent, Monitors, Websets).",
   "bucket": "SF / Bay",
@@ -1829,6 +1883,66 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, AI Platform",
+  "company": "qualified-health-pbc",
+  "location": "Palo Alto - Hybrid  / Palo Alto, CA / Remote",
+  "url": "https://jobs.ashbyhq.com/qualified-health-pbc/2f006001-130c-4d96-8e4f-a9bb1068136d",
+  "posted": "2026-12-16T18:16:46.435000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$170\u2013200K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "Job Summary At Qualified Health, you\u2019ll build the platform that teams use to create, test, and deploy AI agents and automated workflows in healthcare. You\u2019ll work across use cases, from conversational AI agents to agents that extract structured data or carry \u2026",
+  "role_pts": 33,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Qualified-Health-Pbc",
+  "about": "",
+  "signals": [
+   "ai",
+   "platform",
+   "compliance",
+   "AI/LLM"
+  ],
+  "id": "eec70b40b6da",
+  "score": 65,
+  "role10": 7,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 33",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "platform",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eec70b40b6da&co=Qualified-Health-Pbc&ti=Senior%20Product%20Manager%2C%20AI%20Platform",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eec70b40b6da&co=Qualified-Health-Pbc&ti=Senior%20Product%20Manager%2C%20AI%20Platform",
+  "company_about": "Enterprise AI platform for health systems. One integration, proven solutions, end-to-end governance, and real ROI. Trusted by 400,000 users.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Qualified-Health-Pbc&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible.",
   "blurb": "Owns multi-year strategy for authorization and privileged access across Delinea's identity security platform.",
   "bucket": "Remote (US)",
@@ -2664,6 +2778,55 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
   "company_about": "Together AI sells GPU cluster rentals and serverless or dedicated inference for open models, billed by usage, to AI developers and enterprises. Competitors include CoreWeave, Fireworks, Baseten and the hyperscalers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Together+AI&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Product Manager, Rider App",
+  "company": "lyft",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
+  "posted": "2026-12-16T16:04:30-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$128\u2013160K",
+  "bucket": "SF / Bay",
+  "sector": "mobility",
+  "blurb": "As part of this role, you will work closely with designers, engineers and data scientists of the Rider team, deep diving into specific problems or opportunities and defining the changes in the Rider experience to meet those opportunities. You will move fast \u2026",
+  "role_pts": 4,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Lyft",
+  "about": "At Lyft, our purpose is to serve and connect.",
+  "signals": [
+   "AI/LLM"
+  ],
+  "id": "eaec2e2c1f3f",
+  "score": 60,
+  "role10": 1,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 4 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "mobility",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eaec2e2c1f3f&co=Lyft&ti=Product%20Manager%2C%20Rider%20App",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eaec2e2c1f3f&co=Lyft&ti=Product%20Manager%2C%20Rider%20App",
+  "company_about": "Wherever you\u2019re headed, count on Lyft for rides in minutes.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
   "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
@@ -9566,70 +9729,49 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Expedia&network=%5B%22S%22%5D"
  },
  {
-  "about": "Chainguard is the trusted source for open source.",
-  "blurb": "Owns the partnerships and integrations roadmap for how Chainguard fits customer toolchains.",
-  "bucket": "Remote (US)",
-  "comp": "$205\u2013231K",
-  "company": "chainguard",
-  "company_display": "Chainguard",
-  "company_line": "Software supply-chain security = compliance x developer data",
+  "title": "Sr. Product Manager - Provider Experience",
+  "company": "rula",
+  "location": "Remote - United States / Remote",
+  "url": "https://jobs.ashbyhq.com/rula/22a909c8-432d-4c40-b8fd-39defae52936",
+  "posted": "2026-12-16T17:48:27.158000+00:00",
+  "source": "ashby",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-16T22:59:16.390926+00:00",
+  "comp": "$180K \u2013 $221K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "About the Role We\u2019re looking for a Senior Product Manager to join our Provider Experience team at Rula. Our goal is simple: help therapists succeed so they can run a healthy practice and give great care to their patients.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Rula",
+  "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "46c34c7ad393",
+  "score": 41,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "summary": null,
   "fit_tags": [
    [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Partnerships/GTM, not data platform",
+    "health",
     "hi"
    ],
    [
-    "Remote US, $205-231K",
-    "hi"
-   ],
-   [
-    "Security, no audit-data axis",
+    "compliance",
     "hi"
    ]
   ],
-  "hidden": false,
-  "id": "123b7325304b",
-  "last_seen": "2026-12-16",
-  "location": "United States - Remote",
-  "posted": "2026-11-16T11:38:09-05:00",
-  "role10": 3,
-  "role_pts": 13,
-  "score": 43,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 target company +8",
-  "sector": "devtools",
-  "signals": [
-   "integrations",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-16T23:47:27Z",
-   "company": "Chainguard: hardened open source software builds; venture-backed, Fortune 500 customers.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the partnerships and integrations roadmap for how Chainguard fits customer toolchains.",
-   "source": "posting",
-   "why": [
-    "Partnerships/GTM, not data platform",
-    "Remote US, $205-231K",
-    "Security, no audit-data axis"
-   ]
-  },
-  "target": "b",
-  "tier": "other",
-  "title": "Senior Product Manager, Partnerships & Integrations",
-  "url": "https://job-boards.greenhouse.io/chainguard/jobs/4729544006",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=123b7325304b&co=Chainguard&ti=Senior%20Product%20Manager%2C%20Partnerships%20%26%20Integrations",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=123b7325304b&co=Chainguard&ti=Senior%20Product%20Manager%2C%20Partnerships%20%26%20Integrations",
-  "company_about": "Chainguard: hardened open source software builds; venture-backed, Fortune 500 customers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Chainguard&network=%5B%22S%22%5D"
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=46c34c7ad393&co=Rula&ti=Sr.%20Product%20Manager%20-%20Provider%20Experience",
+  "company_about": "Affordable online therapy where you are, on your schedule. Easily find a therapist covered by your insurance.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
@@ -10238,6 +10380,51 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ec7e6a5cb512&co=Abnormal%20Security&ti=Senior%20Product%20Manager%20-%20Cloud%20Email%20Security",
   "company_about": "Abnormal AI sells AI-native cloud email security to enterprises.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Abnormal+Security&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr Product Manager, Billing",
+  "company": "natera",
+  "location": "US Remote",
+  "url": "https://job-boards.greenhouse.io/natera/jobs/6291369004",
+  "posted": "2026-12-16T14:09:52-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$141\u2013176K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "If you enjoy moving quickly, accomplishing aspirational goals in an ever-changing environment, and working on truly impactful products this role is for you. PRIMARY RESPONSIBILITIES: Work with the product and billing teams and senior leadership to craft and \u2026",
+  "role_pts": 4,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Natera",
+  "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
+  "signals": [
+   "AI/LLM"
+  ],
+  "id": "14089ac843b9",
+  "score": 36,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=14089ac843b9&co=Natera&ti=Sr%20Product%20Manager%2C%20Billing",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=14089ac843b9&co=Natera&ti=Sr%20Product%20Manager%2C%20Billing",
+  "company_about": "Dedicated to oncology, women\u2019s health, and organ health. Natera\u2019s cell-free DNA tests help protect health and inform more personalized decisions about care.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Natera&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -11389,6 +11576,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8310d8062fe3&co=TaskRabbit&ti=Senior%20Product%20Manager",
   "company_about": "Taskrabbit, a marketplace for home tasks, owned with IKEA.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TaskRabbit&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Freenome Digital Health",
+  "company": "freenome",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/freenome/jobs/8969197002",
+  "posted": "2026-12-16T14:24:14-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$166\u2013238K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "About this opportunity: At Freenome, we are seeking a Staff Product Manager, Freenome Digital Health to help grow the Freenome Product team. The ideal candidate is experienced in digital health solutions that streamline clinical workflows and engage patients \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Freenome",
+  "about": "Freenome is proud to be an equal-opportunity employer, and we value diversity.",
+  "signals": [],
+  "id": "f5b2de067cb2",
+  "score": 32,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f5b2de067cb2&co=Freenome&ti=Staff%20Product%20Manager%2C%20Freenome%20Digital%20Health",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f5b2de067cb2&co=Freenome&ti=Staff%20Product%20Manager%2C%20Freenome%20Digital%20Health",
+  "company_about": "Freenome is a private biotech company focused on developing blood tests to detect cancer early and make screening accessible for everyone.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Freenome&network=%5B%22S%22%5D"
  },
  {
   "about": "We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care.",
@@ -13295,6 +13525,116 @@
  },
  {
   "about": "",
+  "blurb": "Likely leads AI agent product work; posting text unavailable.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lawnstarter",
+  "company_display": "Lawnstarter",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-30T19:23:31.613251+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Consumer services, no data axis",
+    "hi"
+   ],
+   [
+    "Location and comp unknown",
+    "hi"
+   ],
+   [
+    "Lead PM seniority matches",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "c07cc622c72a",
+  "last_seen": "2026-12-16",
+  "location": "United States / Remote",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 20,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "sector": "",
+  "signals": [
+   "ai"
+  ],
+  "source": "workable",
+  "summary": {
+   "at": "2026-10-30T22:46:27Z",
+   "company": "LawnStarter runs an online lawn-care marketplace (inferred from name; posting text unavailable) (unclear).",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Likely leads AI agent product work; posting text unavailable.",
+   "source": "fallback",
+   "why": [
+    "Consumer services, no data axis",
+    "Location and comp unknown",
+    "Lead PM seniority matches"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager, AI Agents",
+  "url": "https://apply.workable.com/j/495DAF04AD",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c07cc622c72a&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c07cc622c72a&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
+  "company_about": "LawnStarter runs an online lawn-care marketplace (inferred from name; posting text unavailable) (unclear).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Lead Product Manager, AI Agents.",
+  "company": "lawnstarter",
+  "location": "Dallas, Texas, United States / Remote",
+  "url": "https://apply.workable.com/j/2324B1AA3B",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Lawnstarter",
+  "about": "",
+  "signals": [
+   "ai"
+  ],
+  "id": "48a4417c962e",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=48a4417c962e&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents.",
+  "company_about": "LawnStarter is an American online platform for mowing.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns the security roadmap for Rubrik's cloud products, translating customer security needs into requirements.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -14073,69 +14413,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Poshmark&network=%5B%22S%22%5D"
  },
  {
-  "about": "We\u2019re here to serve small and medium businesses.",
-  "blurb": "Principal PM for pricing and packaging.",
-  "bucket": "SF / Bay",
-  "comp": "$179\u2013260K",
-  "company": "gusto",
-  "company_display": "Gusto",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-16T22:59:16.390926+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Pricing, no data platform",
-    "hi"
-   ],
-   [
-    "Hybrid Denver/NY/SF",
-    "hi"
-   ],
-   [
-    "$179-260K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a341e956fef6",
-  "last_seen": "2026-12-16",
-  "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-  "posted": "2026-11-16T10:24:32-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 14,
-  "score_why": "b2b sector 12 \u00b7 sector feedback +2 \u00b7 role match 0",
-  "sector": "b2b",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-16T23:47:27Z",
-   "company": "Gusto: payroll, benefits and HR software for 500,000+ small businesses.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for pricing and packaging.",
-   "source": "posting",
-   "why": [
-    "Pricing, no data platform",
-    "Hybrid Denver/NY/SF",
-    "$179-260K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Pricing & Packaging",
-  "url": "https://job-boards.greenhouse.io/gusto/jobs/8346795",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a341e956fef6&co=Gusto&ti=Principal%20Product%20Manager%2C%20Pricing%20%26%20Packaging",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a341e956fef6&co=Gusto&ti=Principal%20Product%20Manager%2C%20Pricing%20%26%20Packaging",
-  "company_about": "Gusto: payroll, benefits and HR software for 500,000+ small businesses.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Gusto&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns the login, auth and session platform (SSO, 2FA, passwordless) across Engine's travel and spend products.",
   "bucket": "Remote (US)",
@@ -14536,6 +14813,112 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "New customer experience for the consumer product, inferred from the title only.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lawnstarter",
+  "company_display": "Lawnstarter",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-10-28T19:01:36.809750+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data axis",
+    "hi"
+   ],
+   [
+    "Lead level, Remote US",
+    "hi"
+   ],
+   [
+    "Posting unreadable",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "44c6a561d91f",
+  "last_seen": "2026-12-16",
+  "location": "United States / Remote",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "workable",
+  "summary": {
+   "at": "2026-10-28T22:46:47Z",
+   "company": "LawnStarter is a lawn-care services marketplace (unclear).",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "New customer experience for the consumer product, inferred from the title only.",
+   "source": "fallback",
+   "why": [
+    "Consumer growth, no data axis",
+    "Lead level, Remote US",
+    "Posting unreadable"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager, New Customer Experience",
+  "url": "https://apply.workable.com/j/E5306D30C0",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=44c6a561d91f&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=44c6a561d91f&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience",
+  "company_about": "LawnStarter is a lawn-care services marketplace (unclear).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Lead Product Manager, New Customer Experience.",
+  "company": "lawnstarter",
+  "location": "Dallas, Texas, United States / Remote",
+  "url": "https://apply.workable.com/j/9AEF99D11C",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-16T21:53:13.779112+00:00",
+  "last_seen": "2026-12-16",
+  "company_display": "Lawnstarter",
+  "about": "",
+  "signals": [],
+  "id": "cf4a213afec5",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cf4a213afec5&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience.",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf4a213afec5&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience.",
+  "company_about": "LawnStarter is an American online platform for mowing.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission at \u014cURA is to empower every person to own their inner potential.",
