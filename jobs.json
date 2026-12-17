@@ -207,6 +207,64 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
+  "title": "Applied Product Manager, AI Agents",
+  "company": "samsara",
+  "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+  "url": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071",
+  "posted": "2026-12-17T14:18:01-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$100\u2013168K",
+  "bucket": "SF / Bay",
+  "sector": "iot",
+  "blurb": "Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As \u2026",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Samsara",
+  "about": "At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy.",
+  "signals": [
+   "ai",
+   "energy"
+  ],
+  "id": "9b77f4c328d7",
+  "score": 60,
+  "role10": 4,
+  "tier": "network",
+  "target": "b",
+  "company_line": "Physical-operations IoT data; knows Zack Barnett-Howell + Chase Turay",
+  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "iot",
+    "hi"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9b77f4c328d7&co=Samsara&ti=Applied%20Product%20Manager%2C%20AI%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9b77f4c328d7&co=Samsara&ti=Applied%20Product%20Manager%2C%20AI%20Agents",
+  "company_about": "Samsara's connected operations platform helps 20,000+ operations improve safety, cut costs, and run smarter \u2014 built with operators.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Samsara&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Exa is building a search engine for the AI era.",
   "blurb": "Owns the Data Platform: provider onboarding, provider-facing usage reporting and new products on licensed data.",
   "bucket": "SF / Bay",
@@ -3426,36 +3484,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hopper&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Derivatives",
-  "company": "coinbase",
-  "location": "Remote - USA",
-  "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
-  "posted": "2026-12-17T13:02:43-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$207\u2013244K",
-  "bucket": "Remote (US)",
-  "sector": "fintech",
-  "blurb": "As a Senior Product Manager on the FCM team within the Institutional group, you'll own the platform capabilities that every derivatives product depends on, including collateral, books and records, risk management, and international market expansion. You'll \u2026",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T18:35:04.301067+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Coinbase",
   "about": "Coinbase is a remote-first, but not remote-only company.",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "id": "e9a5b893024b",
-  "score": 53,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
+  "blurb": "As a Senior Product Manager on the FCM team within the Institutional group, you'll own the platform capabilities that every derivatives product depends on, including collateral, books and records, risk management, and international market expansion. You'll \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$207\u2013244K",
+  "company": "coinbase",
+  "company_display": "Coinbase",
   "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
     "fintech",
@@ -3474,6 +3512,29 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "e9a5b893024b",
+  "last_seen": "2026-12-17",
+  "location": "Remote - USA",
+  "posted": "2026-12-17T13:02:43-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 53,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
+  "sector": "fintech",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Derivatives",
+  "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-17T19:36:10.155Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
   "company_about": "Ready to be pushed beyond what you think you\u2019re capable of?",
@@ -4095,36 +4156,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
  },
  {
-  "title": "Sr Product Manager - Connected Devices",
-  "company": "gomotive",
-  "location": "United States - Remote",
-  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8953002002",
-  "posted": "2026-12-17T11:30:15-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$150\u2013200K",
-  "bucket": "Remote (US)",
-  "sector": "iot",
-  "blurb": "About the role Motive is investing in Connected Devices as the physical backbone of its platform. The Vehicle Gateway and the AI Dashcam are the devices customers install in their vehicles, and every safety and fleet feature we ship depends on them working \u2026",
-  "role_pts": 19,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T18:35:04.301067+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Motive",
   "about": "",
-  "signals": [
-   "energy",
-   "compliance"
-  ],
-  "id": "bba770aa9b0f",
-  "score": 51,
-  "role10": 4,
-  "tier": "good",
-  "target": null,
+  "blurb": "About the role Motive is investing in Connected Devices as the physical backbone of its platform. The Vehicle Gateway and the AI Dashcam are the devices customers install in their vehicles, and every safety and fleet feature we ship depends on them working \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$150\u2013200K",
+  "company": "gomotive",
+  "company_display": "Motive",
   "company_line": null,
-  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
     "iot",
@@ -4139,6 +4180,26 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "bba770aa9b0f",
+  "last_seen": "2026-12-17",
+  "location": "United States - Remote",
+  "posted": "2026-12-17T11:30:15-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 51,
+  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "sector": "iot",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "good",
+  "title": "Sr Product Manager - Connected Devices",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8953002002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
   "company_about": "Motive provides an integrated platform to help improve the safety, productivity, and profitability of fleet operations for the physical economy.",
@@ -5302,73 +5363,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=71c2326c1f6a&co=Nvidia&ti=Senior%20Product%20Manager%2C%20AI%20Physics",
   "company_about": "Nvidia is a chip and AI computing company.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nvidia&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're just getting started on making high-performing agents easier to build and manage at scale.",
-  "blurb": "Owns LangSmith pricing, packaging, upgrade flows and billing/metering infrastructure.",
-  "bucket": "SF / Bay",
-  "comp": "$180\u2013240K",
-  "company": "langchain",
-  "company_display": "LangChain",
-  "company_line": "LangSmith = dev data/eval tooling; PM role open",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "monetization, not data platform",
-    "hi"
-   ],
-   [
-    "metering/billing infra is platform-ish",
-    "hi"
-   ],
-   [
-    "SF, $180-240K, un-leveled PM",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4ae24fcdbdd3",
-  "last_seen": "2026-12-16",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-17T19:01:30.086000+00:00",
-  "role10": 1,
-  "role_pts": 6,
-  "score": 48,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 6 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "compliance",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "LangChain, maker of open-source agent tooling and the LangSmith platform; $460M raised, $3B valuation.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns LangSmith pricing, packaging, upgrade flows and billing/metering infrastructure.",
-   "source": "posting",
-   "why": [
-    "monetization, not data platform",
-    "metering/billing infra is platform-ish",
-    "SF, $180-240K, un-leveled PM"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Monetization ",
-  "url": "https://jobs.ashbyhq.com/langchain/86ba410e-2625-41e4-b430-3f0d7c7477a5",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4ae24fcdbdd3&co=LangChain&ti=Product%20Manager%2C%20Monetization%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4ae24fcdbdd3&co=LangChain&ti=Product%20Manager%2C%20Monetization%20",
-  "company_about": "LangChain, maker of open-source agent tooling and the LangSmith platform; $460M raised, $3B valuation.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=LangChain&network=%5B%22S%22%5D"
  },
  {
   "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
@@ -11294,73 +11288,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Smartsheet&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Sets roadmap for CRM automation and AI that acts on leads across several engineering teams.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "zillow",
-  "company_display": "Zillow",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "real estate CRM, no data/regulated axis",
-    "hi"
-   ],
-   [
-    "AI automation + evals overlap",
-    "hi"
-   ],
-   [
-    "Remote US, Principal level",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "3b985b2615ee",
-  "last_seen": "2026-12-11",
-  "liked": true,
-  "location": "Remote-USA",
-  "posted": "2026-11-17T21:56:38.374780+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-17T22:57:44.240Z",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "Follow Up Boss, a real estate agent CRM now owned by Zillow.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Sets roadmap for CRM automation and AI that acts on leads across several engineering teams.",
-   "source": "posting",
-   "why": [
-    "real estate CRM, no data/regulated axis",
-    "AI automation + evals overlap",
-    "Remote US, Principal level"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Workflow Automation",
-  "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Principal-Product-Manager--Workflow-Automation_P751821",
-  "verified_at": "2026-12-11T16:28:11.349625+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3b985b2615ee&co=Zillow&ti=Principal%20Product%20Manager%2C%20Workflow%20Automation",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3b985b2615ee&co=Zillow&ti=Principal%20Product%20Manager%2C%20Workflow%20Automation",
-  "company_about": "Follow Up Boss, a real estate agent CRM now owned by Zillow.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zillow&network=%5B%22S%22%5D"
- },
- {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
   "blurb": "Owns roadmap for internal GTM systems and AI tooling that boost seller productivity.",
   "bucket": "SF / Bay",
@@ -13081,138 +13008,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns host-side tools for vehicle owners to grow and manage their rental businesses.",
-  "bucket": "SF / Bay",
-  "comp": null,
-  "company": "turo",
-  "company_display": "Turo",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "consumer marketplace, no data axis",
-    "hi"
-   ],
-   [
-    "SF, $174-218K, seniority ok",
-    "hi"
-   ],
-   [
-    "6+ yrs consumer PM expected",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "837ead202d4a",
-  "last_seen": "2026-12-17",
-  "liked": true,
-  "location": "San Francisco",
-  "posted": "2026-11-17T21:56:12.208102+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-18T04:54:22.172Z",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "Turo, a peer-to-peer car rental marketplace.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns host-side tools for vehicle owners to grow and manage their rental businesses.",
-   "source": "posting",
-   "why": [
-    "consumer marketplace, no data axis",
-    "SF, $174-218K, seniority ok",
-    "6+ yrs consumer PM expected"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Product Manager, Host",
-  "url": "https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/San-Francisco/Lead-Product-Manager--Host_R-102683",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=837ead202d4a&co=Turo&ti=Lead%20Product%20Manager%2C%20Host",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=837ead202d4a&co=Turo&ti=Lead%20Product%20Manager%2C%20Host",
-  "company_about": "Turo, a peer-to-peer car rental marketplace.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Turo&network=%5B%22S%22%5D"
- },
- {
-  "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
-  "blurb": "Owns member enrollment funnel from first touch through eligibility verification into care.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "mavenclinic",
-  "company_display": "Maven Clinic",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-17T21:52:15.542452+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "consumer growth funnel, thin data axis",
-    "hi"
-   ],
-   [
-    "health access mission",
-    "hi"
-   ],
-   [
-    "Remote US, senior match",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "096d8afc8865",
-  "last_seen": "2026-12-17",
-  "location": "New York, NY; Remote, US (Hub cities)",
-  "posted": "2026-11-17T13:58:06-05:00",
-  "role10": 0,
-  "role_pts": -7,
-  "score": 25,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match -7",
-  "sector": "health",
-  "signals": [
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-17T23:46:46Z",
-   "company": "Virtual women's and family health clinic selling to 2,300+ employers and health plans; raised $425M+.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns member enrollment funnel from first touch through eligibility verification into care.",
-   "source": "posting",
-   "why": [
-    "consumer growth funnel, thin data axis",
-    "health access mission",
-    "Remote US, senior match"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Growth",
-  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8948506002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=096d8afc8865&co=Maven%20Clinic&ti=Senior%20Product%20Manager%2C%20Growth",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=096d8afc8865&co=Maven%20Clinic&ti=Senior%20Product%20Manager%2C%20Growth",
-  "company_about": "Virtual women's and family health clinic selling to 2,300+ employers and health plans; raised $425M+.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Owns strategy and roadmap to grow Snap's ads marketplace: new inventory, demand, and monetization models.",
   "bucket": "Seattle",
   "comp": null,
@@ -13536,6 +13331,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=818d45c45fff&co=Gen-Digital&ti=Sr%20Principal%20Product%20Manager",
   "company_about": "Gen is a public consumer cyber-safety company; this role sits in its AI Competency Team.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gen-Digital&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Ads Ranking",
+  "company": "reddit",
+  "location": "Remote - United States",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
+  "posted": "2026-12-17T17:37:39-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$191\u2013267K",
+  "bucket": "Remote (US)",
+  "sector": "consumer",
+  "blurb": "About the Role Reddit is the \"front page of the internet,\" home to thousands of communities, endless conversation, and authentic human connection. As our platform scales, our Ads monetization engine must scale with it\u2014delivering highly relevant ads to users \u2026",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Reddit",
+  "about": "",
+  "signals": [],
+  "id": "a5cc7b7b2cfa",
+  "score": 20,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "consumer sector 10 \u00b7 sector feedback +4 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "consumer",
+    "mid"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a5cc7b7b2cfa&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a5cc7b7b2cfa&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
+  "company_about": "Reddit is a proprietary American social news website, news aggregator, forum and social media platform.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14449,6 +14291,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Poshmark&network=%5B%22S%22%5D"
  },
  {
+  "title": "Principal Product Manager, Blue Team Agents",
+  "company": "horizon3ai",
+  "location": "San Francisco, California / New York City, NY",
+  "url": "https://jobs.ashbyhq.com/horizon3ai/5fb6e5a5-f123-42cb-b356-2daf6bcb6f70",
+  "posted": "2026-12-17T19:12:14.574000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$256\u2013301K",
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "The opportunity We\u2019re looking for a Principal Product Manager to build Blue Team Agents , a new product area at the intersection of cybersecurity and AI. You will define and drive the product strategy for an agentic security platform that helps customers move \u2026",
+  "role_pts": 3,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Horizon3Ai",
+  "about": "",
+  "signals": [
+   "0\u21921"
+  ],
+  "id": "8e6bb10972d7",
+  "score": 13,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 3",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
+  "company_about": "Horizon3 uses real-world attacks to safely show what attackers can actually do in your environment\u2014so you can fix and prove what matters.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the login, auth and session platform (SSO, 2FA, passwordless) across Engine's travel and spend products.",
   "bucket": "Remote (US)",
@@ -14646,73 +14533,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=13c9c17edbc7&co=Rec&ti=Senior%20Product%20Manager%20-%20RecOS",
   "company_about": "Rec builds AI-powered booking and operations software for recreation, consumer app plus enterprise platform; small team.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rec&network=%5B%22S%22%5D"
- },
- {
-  "about": "Bobyard\u2019s AI takes a contractor from a set of plans to a bid in minutes instead of weeks.",
-  "blurb": "Sets direction for the core takeoff platform and new 0-to-1 products as a senior IC; mentors PMs.",
-  "bucket": "SF / Bay",
-  "comp": "$170K \u2013 $190K",
-  "company": "bobyard",
-  "company_display": "Bobyard",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-07T03:45:01.343909+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "0-to-1 and staff-level scope",
-    "hi"
-   ],
-   [
-    "Construction, no data/energy axis",
-    "hi"
-   ],
-   [
-    "In-person SF; $170-190K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c4661ba40a9d",
-  "last_seen": "2026-12-17",
-  "location": "San Francisco",
-  "posted": "2026-11-17T22:25:25.040000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 13,
-  "score_why": "unknown sector 10 \u00b7 role match 3",
-  "sector": "",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-07T14:46:46Z",
-   "company": "Bobyard builds AI construction takeoff and estimating software for trade contractors; Series A ($35M).",
-   "context": "Bobyard sells AI takeoff software that reads construction drawings and aerial imagery to produce quantities and bids for trade contractors. Contractors pay for software; it competes with Togal.AI, STACK and manual estimating tools. (Funding and ARR not stated beyond the posting.)",
-   "context_source": "posting",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Sets direction for the core takeoff platform and new 0-to-1 products as a senior IC; mentors PMs.",
-   "source": "posting",
-   "why": [
-    "0-to-1 and staff-level scope",
-    "Construction, no data/energy axis",
-    "In-person SF; $170-190K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager",
-  "url": "https://jobs.ashbyhq.com/bobyard/5e635c75-9555-4fad-9e80-14293ef417a4",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c4661ba40a9d&co=Bobyard&ti=Staff%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c4661ba40a9d&co=Bobyard&ti=Staff%20Product%20Manager",
-  "company_about": "Bobyard sells AI takeoff software that reads construction drawings and aerial imagery to produce quantities and bids for trade contractors. Contractors pay for software; it competes with Togal.AI, STACK and manual estimating tools. (Funding and ARR not stated beyond the posting.)",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Bobyard&network=%5B%22S%22%5D"
  },
  {
   "about": "",
