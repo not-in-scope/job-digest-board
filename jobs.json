@@ -13309,46 +13309,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Product-Led Growth",
-  "company": "headway",
-  "location": "Remote",
-  "url": "https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5",
-  "posted": "2026-12-17T04:21:00.040000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$265K \u2013 $331K",
-  "bucket": "Remote (US)",
-  "sector": "health",
-  "blurb": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "role_pts": -10,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T14:04:39.658418+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Headway",
   "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "signals": [],
-  "id": "4bf81211da0c",
-  "score": 22,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns first-visit-to-ongoing-care conversion and the experiment roadmap for the consumer funnel.",
+  "bucket": "Remote (US)",
+  "comp": "$265K \u2013 $331K",
+  "company": "headway",
+  "company_display": "Headway",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match -10",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T14:04:39.658418+00:00",
   "fit_tags": [
    [
-    "health",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Consumer growth, no data-platform axis",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "Health-access mission is a plus",
+    "hi"
+   ],
+   [
+    "Remote, $265K-$331K base",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "4bf81211da0c",
+  "last_seen": "2026-12-17",
+  "location": "Remote",
+  "posted": "2026-12-17T04:21:00.040000+00:00",
+  "role10": 0,
+  "role_pts": -10,
+  "score": 22,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match -10",
+  "sector": "health",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-17T14:46:00Z",
+   "company": "Mental health platform automating insurance billing for therapists; Series D, $325M+ raised, 90,000+ providers.",
+   "context": "Headway sells practice software (credentialing, claims, payment reconciliation) to therapists and matches insured patients to them. Buyers are providers; patients pay through insurance. It competes with Alma, Grow Therapy, Rula and SimplePractice.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns first-visit-to-ongoing-care conversion and the experiment roadmap for the consumer funnel.",
+   "source": "posting",
+   "why": [
+    "Consumer growth, no data-platform axis",
+    "Health-access mission is a plus",
+    "Remote, $265K-$331K base"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Product-Led Growth",
+  "url": "https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4bf81211da0c&co=Headway&ti=Staff%20Product%20Manager%2C%20Product-Led%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4bf81211da0c&co=Headway&ti=Staff%20Product%20Manager%2C%20Product-Led%20Growth",
-  "company_about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "company_about": "Headway sells practice software (credentialing, claims, payment reconciliation) to therapists and matches insured patients to them. Buyers are providers; patients pay through insurance. It competes with Alma, Grow Therapy, Rula and SimplePractice.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
  },
  {
