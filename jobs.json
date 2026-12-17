@@ -3426,72 +3426,58 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hopper&network=%5B%22S%22%5D"
  },
  {
-  "about": "We are always looking for people who will bring something new to the table!",
-  "blurb": "Owns Trust Hub, Twilio's KYC platform and registration gateway, balancing onboarding UX with KYC standards.",
-  "bucket": "Remote (US)",
-  "comp": "$188\u2013277K",
-  "company": "twilio",
-  "company_display": "Twilio",
-  "company_line": null,
+  "title": "Senior Product Manager, Derivatives",
+  "company": "coinbase",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
+  "posted": "2026-12-17T13:02:43-05:00",
+  "source": "greenhouse",
   "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-26T19:57:17.575781+00:00",
+  "comp": "$207\u2013244K",
+  "bucket": "Remote (US)",
+  "sector": "fintech",
+  "blurb": "As a Senior Product Manager on the FCM team within the Institutional group, you'll own the platform capabilities that every derivatives product depends on, including collateral, books and records, risk management, and international market expansion. You'll \u2026",
+  "role_pts": 13,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T18:35:04.301067+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Coinbase",
+  "about": "Coinbase is a remote-first, but not remote-only company.",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "id": "e9a5b893024b",
+  "score": 53,
+  "role10": 3,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
   "fit_tags": [
    [
-    "fit 6/10",
-    "amber"
+    "fintech",
+    "mid"
    ],
    [
-    "KYC/compliance product, Staff",
+    "compliance",
     "hi"
    ],
    [
-    "Remote US, $188-277K",
-    "hi"
+    "AI/LLM",
+    "mid"
    ],
    [
-    "Customer-facing, less data-platform",
+    "you liked similar",
     "hi"
    ]
   ],
-  "hidden": false,
-  "id": "92595d4c4502",
-  "last_seen": "2026-12-17",
-  "liked": true,
-  "location": "Remote - US",
-  "posted": "2026-11-17T13:26:09-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 55,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +24",
-  "sector": "devtools",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-06T21:08:25.465Z",
-  "summary": {
-   "at": "2026-10-26T22:46:56Z",
-   "company": "Twilio is a remote-first communications API platform for developers.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Trust Hub, Twilio's KYC platform and registration gateway, balancing onboarding UX with KYC standards.",
-   "source": "posting",
-   "why": [
-    "KYC/compliance product, Staff",
-    "Remote US, $188-277K",
-    "Customer-facing, less data-platform"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8393928",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92595d4c4502&co=Twilio&ti=Staff%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92595d4c4502&co=Twilio&ti=Staff%20Product%20Manager",
-  "company_about": "Twilio is a remote-first communications API platform for developers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Twilio&network=%5B%22S%22%5D"
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
+  "company_about": "Ready to be pushed beyond what you think you\u2019re capable of?",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -4107,6 +4093,56 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0cd2da5e2a02&co=Adyen&ti=Senior%20Product%20Manager%2C%20Capital",
   "company_about": "Adyen: global payments and financial platform; building Capital (lending) within its Financial OS.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr Product Manager - Connected Devices",
+  "company": "gomotive",
+  "location": "United States - Remote",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8953002002",
+  "posted": "2026-12-17T11:30:15-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$150\u2013200K",
+  "bucket": "Remote (US)",
+  "sector": "iot",
+  "blurb": "About the role Motive is investing in Connected Devices as the physical backbone of its platform. The Vehicle Gateway and the AI Dashcam are the devices customers install in their vehicles, and every safety and fleet feature we ship depends on them working \u2026",
+  "role_pts": 19,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T18:35:04.301067+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Motive",
+  "about": "",
+  "signals": [
+   "energy",
+   "compliance"
+  ],
+  "id": "bba770aa9b0f",
+  "score": 51,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 19",
+  "summary": null,
+  "fit_tags": [
+   [
+    "iot",
+    "hi"
+   ],
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
+  "company_about": "Motive provides an integrated platform to help improve the safety, productivity, and profitability of fleet operations for the physical economy.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
  },
  {
   "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
