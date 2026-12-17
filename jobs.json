@@ -13309,6 +13309,49 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Product-Led Growth",
+  "company": "headway",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5",
+  "posted": "2026-12-17T04:21:00.040000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$265K \u2013 $331K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T14:04:39.658418+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Headway",
+  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "signals": [],
+  "id": "4bf81211da0c",
+  "score": 22,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match -10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4bf81211da0c&co=Headway&ti=Staff%20Product%20Manager%2C%20Product-Led%20Growth",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4bf81211da0c&co=Headway&ti=Staff%20Product%20Manager%2C%20Product-Led%20Growth",
+  "company_about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns Omni, the embeddable hotel-booking API and low-code storefront used by partner engineering teams.",
   "bucket": "Remote (US)",
