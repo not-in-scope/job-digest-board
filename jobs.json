@@ -207,61 +207,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "title": "Applied Product Manager, AI Agents",
-  "company": "samsara",
-  "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
-  "url": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071",
-  "posted": "2026-12-17T14:18:01-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$100\u2013168K",
-  "bucket": "SF / Bay",
-  "sector": "iot",
-  "blurb": "Working at Samsara means you\u2019ll help define the future of physical operations and be on a team that\u2019s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As \u2026",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T23:04:49.248128+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Samsara",
   "about": "At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy.",
+  "blurb": "Embeds on-site with customers to build and configure AI agents and automations on Samsara Agent Studio, feeding product gaps back.",
+  "bucket": "SF / Bay",
+  "comp": "$100\u2013168K",
+  "company": "samsara",
+  "company_display": "Samsara",
+  "company_line": "Physical-operations IoT data; knows Zack Barnett-Howell + Chase Turay",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
+  "fit_tags": [
+   [
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Customer-facing, frequent travel",
+    "hi"
+   ],
+   [
+    "1+ yr PM bar; under-leveled for him",
+    "hi"
+   ],
+   [
+    "Comp $100-168K below target",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "9b77f4c328d7",
+  "last_seen": "2026-12-17",
+  "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+  "posted": "2026-12-17T14:18:01-05:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 60,
+  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +8",
+  "sector": "iot",
   "signals": [
    "ai",
    "energy"
   ],
-  "id": "9b77f4c328d7",
-  "score": 60,
-  "role10": 4,
-  "tier": "network",
-  "target": "b",
-  "company_line": "Physical-operations IoT data; knows Zack Barnett-Howell + Chase Turay",
-  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "iot",
-    "hi"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-17T23:46:06Z",
+   "company": "Samsara (NYSE: IOT) sells an IoT 'Connected Operations' cloud for fleets and physical operations.",
+   "context": "Samsara sells telematics, video safety and equipment monitoring subscriptions to fleet-heavy industries like transportation, construction and field services. It earns recurring SaaS plus hardware revenue and competes with Motive and Geotab.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Embeds on-site with customers to build and configure AI agents and automations on Samsara Agent Studio, feeding product gaps back.",
+   "source": "posting",
+   "why": [
+    "Customer-facing, frequent travel",
+    "1+ yr PM bar; under-leveled for him",
+    "Comp $100-168K below target"
    ]
-  ],
+  },
+  "target": "b",
+  "tier": "network",
+  "title": "Applied Product Manager, AI Agents",
+  "url": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9b77f4c328d7&co=Samsara&ti=Applied%20Product%20Manager%2C%20AI%20Agents",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9b77f4c328d7&co=Samsara&ti=Applied%20Product%20Manager%2C%20AI%20Agents",
-  "company_about": "Samsara's connected operations platform helps 20,000+ operations improve safety, cut costs, and run smarter \u2014 built with operators.",
+  "company_about": "Samsara sells telematics, video safety and equipment monitoring subscriptions to fleet-heavy industries like transportation, construction and field services. It earns recurring SaaS plus hardware revenue and competes with Motive and Geotab.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Samsara&network=%5B%22S%22%5D"
  },
  {
@@ -3485,7 +3495,7 @@
  },
  {
   "about": "Coinbase is a remote-first, but not remote-only company.",
-  "blurb": "As a Senior Product Manager on the FCM team within the Institutional group, you'll own the platform capabilities that every derivatives product depends on, including collateral, books and records, risk management, and international market expansion. You'll \u2026",
+  "blurb": "Owns FCM platform capabilities: USDC collateral, books and records ledger, risk controls, and international expansion.",
   "bucket": "Remote (US)",
   "comp": "$207\u2013244K",
   "company": "coinbase",
@@ -3496,25 +3506,26 @@
   "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
-    "fintech",
-    "mid"
+    "fit 7/10",
+    "amber"
    ],
    [
-    "compliance",
+    "Ledger, books and records, CFTC/NFA",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "Needs 8+ yrs, derivatives expertise",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Remote US, $207-244K base",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "e9a5b893024b",
   "last_seen": "2026-12-17",
+  "liked": true,
   "location": "Remote - USA",
   "posted": "2026-12-17T13:02:43-05:00",
   "role10": 3,
@@ -3527,17 +3538,30 @@
    "AI/LLM"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "status": "interested",
+  "status_at": "2026-12-17T19:36:10.155Z",
+  "summary": {
+   "at": "2026-12-17T23:46:06Z",
+   "company": "Coinbase Financial Markets is the regulated futures commission merchant behind Coinbase derivatives and prediction markets.",
+   "context": "Coinbase is a crypto exchange earning mostly trading fees, plus stablecoin and custody revenue; CFM adds regulated futures clearing for retail and institutions. It competes with Robinhood, CME-linked brokers and Kalshi-style prediction venues.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns FCM platform capabilities: USDC collateral, books and records ledger, risk controls, and international expansion.",
+   "source": "posting",
+   "why": [
+    "Ledger, books and records, CFTC/NFA",
+    "Needs 8+ yrs, derivatives expertise",
+    "Remote US, $207-244K base"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Senior Product Manager, Derivatives",
   "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-17T19:36:10.155Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
-  "company_about": "Ready to be pushed beyond what you think you\u2019re capable of?",
+  "company_about": "Coinbase is a crypto exchange earning mostly trading fees, plus stablecoin and custody revenue; CFM adds regulated futures clearing for retail and institutions. It competes with Robinhood, CME-linked brokers and Kalshi-style prediction venues.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
@@ -3606,72 +3630,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b6b10e139212&co=Mcghealth&ti=Senior%20Product%20Manager",
   "company_about": "MCG (a Hearst company) sells evidence-based clinical guidelines and software for payer utilization management.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mcghealth&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re a team that thrives on solving complex problems with innovative solutions that advance our mission.",
-  "blurb": "Owns roadmap for Drug & Occupational Health testing, with pricing and attach/conversion metrics.",
-  "bucket": "SF / Bay",
-  "comp": "$144\u2013200K",
-  "company": "checkr",
-  "company_display": "Checkr",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-19T19:57:12.768704+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Commercial testing, not data platform",
-    "hi"
-   ],
-   [
-    "Regulated space but growth-metrics focus",
-    "hi"
-   ],
-   [
-    "Denver/SF; $144-200K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "09479b9737d6",
-  "last_seen": "2026-11-23",
-  "location": "Denver, Colorado, United States; San Francisco, California, United States",
-  "posted": "2026-11-17T18:15:04-05:00",
-  "role10": 4,
-  "role_pts": 18,
-  "score": 53,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 18",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "data platform"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Checkr is a background-check data platform used by 140,000+ companies; Forbes Cloud 100, YC.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap for Drug & Occupational Health testing, with pricing and attach/conversion metrics.",
-   "source": "posting",
-   "why": [
-    "Commercial testing, not data platform",
-    "Regulated space but growth-metrics focus",
-    "Denver/SF; $144-200K below target"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Verifications",
-  "url": "https://job-boards.greenhouse.io/checkr/jobs/8397792",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=09479b9737d6&co=Checkr&ti=Senior%20Product%20Manager%2C%20Verifications",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=09479b9737d6&co=Checkr&ti=Senior%20Product%20Manager%2C%20Verifications",
-  "company_about": "Checkr is a background-check data platform used by 140,000+ companies; Forbes Cloud 100, YC.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
  },
  {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
@@ -4157,7 +4115,7 @@
  },
  {
   "about": "",
-  "blurb": "About the role Motive is investing in Connected Devices as the physical backbone of its platform. The Vehicle Gateway and the AI Dashcam are the devices customers install in their vehicles, and every safety and fleet feature we ship depends on them working \u2026",
+  "blurb": "Owns the roadmap for the Vehicle Gateway and AI Dashcam hardware, firmware, field reliability, and new product introduction.",
   "bucket": "Remote (US)",
   "comp": "$150\u2013200K",
   "company": "gomotive",
@@ -4168,15 +4126,19 @@
   "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
-    "iot",
+    "fit 2/10",
+    "amber"
+   ],
+   [
+    "Hardware-first device PM, EVT/DVT/PVT",
     "hi"
    ],
    [
-    "energy",
+    "Needs shipped connected hardware",
     "hi"
    ],
    [
-    "compliance",
+    "Remote US, $150-200K below target",
     "hi"
    ]
   ],
@@ -4195,14 +4157,28 @@
    "compliance"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-17T23:46:06Z",
+   "company": "Motive sells a fleet management platform to ~100,000 customers: AI dashcams, telematics, spend and safety tools.",
+   "context": "Motive sells subscriptions and in-vehicle hardware to fleets in logistics, construction, energy and the public sector. It competes with Samsara and Geotab in telematics and video safety.",
+   "context_source": "posting",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the roadmap for the Vehicle Gateway and AI Dashcam hardware, firmware, field reliability, and new product introduction.",
+   "source": "posting",
+   "why": [
+    "Hardware-first device PM, EVT/DVT/PVT",
+    "Needs shipped connected hardware",
+    "Remote US, $150-200K below target"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Sr Product Manager - Connected Devices",
   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8953002002",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
-  "company_about": "Motive provides an integrated platform to help improve the safety, productivity, and profitability of fleet operations for the physical economy.",
+  "company_about": "Motive sells subscriptions and in-vehicle hardware to fleets in logistics, construction, energy and the public sector. It competes with Samsara and Geotab in telematics and video safety.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
  },
  {
@@ -8887,6 +8863,73 @@
  },
  {
   "about": "",
+  "blurb": "Defines strategy for a new Blue Team Agents platform and its first two AI security agents, as a senior IC.",
+  "bucket": "SF / Bay",
+  "comp": "$256\u2013301K",
+  "company": "horizon3ai",
+  "company_display": "Horizon3Ai",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "0-to-1 platform scope, principal IC",
+    "hi"
+   ],
+   [
+    "Comp $256-301K, top of target",
+    "hi"
+   ],
+   [
+    "Cybersecurity domain, no data/energy",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "8e6bb10972d7",
+  "last_seen": "2026-12-17",
+  "location": "San Francisco, California / New York City, NY",
+  "posted": "2026-12-17T19:12:14.574000+00:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 13,
+  "score_why": "unknown sector 10 \u00b7 role match 3",
+  "sector": "",
+  "signals": [
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-17T23:46:06Z",
+   "company": "Horizon3.ai sells NodeZero, an autonomous pentesting platform, to IT and security teams.",
+   "context": "Horizon3 sells NodeZero subscriptions to enterprises, government, MSSPs and consulting pentesters, who use it to find and verify exploitable attack paths. It competes with Pentera, Rapid7 and other automated security validation vendors.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Defines strategy for a new Blue Team Agents platform and its first two AI security agents, as a senior IC.",
+   "source": "posting",
+   "why": [
+    "0-to-1 platform scope, principal IC",
+    "Comp $256-301K, top of target",
+    "Cybersecurity domain, no data/energy"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Principal Product Manager, Blue Team Agents",
+  "url": "https://jobs.ashbyhq.com/horizon3ai/5fb6e5a5-f123-42cb-b356-2daf6bcb6f70",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
+  "company_about": "Horizon3 sells NodeZero subscriptions to enterprises, government, MSSPs and consulting pentesters, who use it to find and verify exploitable attack paths. It competes with Pentera, Rapid7 and other automated security validation vendors.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "PM for HIE data, AI suspecting and care-gap management in a clinical-data platform.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -9730,6 +9773,51 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
   "company_about": "GE Aerospace builds jet engines and aviation systems.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Geaerospace&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Technical Product Manager, Care Programs",
+  "company": "aledade",
+  "location": "Remote, United States",
+  "url": "https://jobs.lever.co/aledade/d487b2a7-37c4-4fcb-8694-601dd79fd141",
+  "posted": "2026-12-17T23:42:29.063000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": "$162\u2013210K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "As Senior Technical Product Manager for Care Programs, you will lead product for the teams that build much of the technology behind them: the back-end services that identify, enroll and track patients, and the practice-facing tools in the Aledade App and \u2026",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-17T23:46:20.830209+00:00",
+  "last_seen": "2026-12-17",
+  "company_display": "Aledade",
+  "about": "Aledade is building new and growing care programs that support Medicare patients between visits with their primary care practice.",
+  "signals": [
+   "technical"
+  ],
+  "id": "b49ceaeddfaf",
+  "score": 42,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "technical",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b49ceaeddfaf&co=Aledade&ti=Senior%20Technical%20Product%20Manager%2C%20Care%20Programs",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b49ceaeddfaf&co=Aledade&ti=Senior%20Technical%20Product%20Manager%2C%20Care%20Programs",
+  "company_about": "Aledade is dedicated to transforming value-based care through innovative technology.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Aledade&network=%5B%22S%22%5D"
  },
  {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
@@ -13333,50 +13421,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gen-Digital&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Ads Ranking",
-  "company": "reddit",
-  "location": "Remote - United States",
-  "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
-  "posted": "2026-12-17T17:37:39-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$191\u2013267K",
-  "bucket": "Remote (US)",
-  "sector": "consumer",
-  "blurb": "About the Role Reddit is the \"front page of the internet,\" home to thousands of communities, endless conversation, and authentic human connection. As our platform scales, our Ads monetization engine must scale with it\u2014delivering highly relevant ads to users \u2026",
-  "role_pts": -10,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T23:04:49.248128+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Reddit",
   "about": "",
-  "signals": [],
-  "id": "a5cc7b7b2cfa",
-  "score": 20,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns strategy and roadmap for lower-funnel ad prediction models (purchase, lead, install) with ML Eng and Data Science.",
+  "bucket": "Remote (US)",
+  "comp": "$191\u2013267K",
+  "company": "reddit",
+  "company_display": "Reddit",
   "company_line": null,
-  "score_why": "consumer sector 10 \u00b7 sector feedback +4 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-17T23:04:49.248128+00:00",
   "fit_tags": [
    [
-    "consumer",
-    "mid"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Remote US, $191-267K base",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Ads ML ranking, no data/energy axis",
+    "hi"
+   ],
+   [
+    "Seniority fits; 0 regulated-data link",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "a5cc7b7b2cfa",
+  "last_seen": "2026-12-17",
+  "location": "Remote - United States",
+  "posted": "2026-12-17T17:37:39-05:00",
+  "role10": 0,
+  "role_pts": -10,
+  "score": 20,
+  "score_why": "consumer sector 10 \u00b7 sector feedback +4 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
+  "sector": "consumer",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-17T23:46:06Z",
+   "company": "Reddit is a public social platform of 100,000+ communities with ~130M daily active unique visitors.",
+   "context": "Reddit sells advertising to brands and performance advertisers, and that ad revenue is its main income. It competes with Meta, Google, Pinterest and TikTok for ad budgets, and this role sits in the ads ranking and delivery stack.",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns strategy and roadmap for lower-funnel ad prediction models (purchase, lead, install) with ML Eng and Data Science.",
+   "source": "posting",
+   "why": [
+    "Remote US, $191-267K base",
+    "Ads ML ranking, no data/energy axis",
+    "Seniority fits; 0 regulated-data link"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Ads Ranking",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a5cc7b7b2cfa&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a5cc7b7b2cfa&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
-  "company_about": "Reddit is a proprietary American social news website, news aggregator, forum and social media platform.",
+  "company_about": "Reddit sells advertising to brands and performance advertisers, and that ad revenue is its main income. It competes with Meta, Google, Pinterest and TikTok for ad budgets, and this role sits in the ads ranking and delivery stack.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
@@ -14289,51 +14395,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=575c8d349c7e&co=Poshmark&ti=Staff%20Growth%20Product%20Manager",
   "company_about": "Poshmark is a fashion resale marketplace with 165M members.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Poshmark&network=%5B%22S%22%5D"
- },
- {
-  "title": "Principal Product Manager, Blue Team Agents",
-  "company": "horizon3ai",
-  "location": "San Francisco, California / New York City, NY",
-  "url": "https://jobs.ashbyhq.com/horizon3ai/5fb6e5a5-f123-42cb-b356-2daf6bcb6f70",
-  "posted": "2026-12-17T19:12:14.574000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$256\u2013301K",
-  "bucket": "SF / Bay",
-  "sector": "",
-  "blurb": "The opportunity We\u2019re looking for a Principal Product Manager to build Blue Team Agents , a new product area at the intersection of cybersecurity and AI. You will define and drive the product strategy for an agentic security platform that helps customers move \u2026",
-  "role_pts": 3,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-17T23:04:49.248128+00:00",
-  "last_seen": "2026-12-17",
-  "company_display": "Horizon3Ai",
-  "about": "",
-  "signals": [
-   "0\u21921"
-  ],
-  "id": "8e6bb10972d7",
-  "score": 13,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 3",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "0\u21921",
-    "mid"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
-  "company_about": "Horizon3 uses real-world attacks to safely show what attackers can actually do in your environment\u2014so you can fix and prove what matters.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
  },
  {
   "about": "",
