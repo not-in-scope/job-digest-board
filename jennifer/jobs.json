@@ -3,6 +3,7 @@
   "about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
   "blurb": "Radiation oncology RN coordinating nursing care and patient/family education; part-time days, 32 hours a week.",
   "bucket": "San Francisco",
+  "city": "San Francisco, CA",
   "comp": "$87\u2013$118/hr",
   "company": "jobs.sutterhealth.org",
   "company_display": "Sutter Health",
@@ -31,6 +32,7 @@
   "hidden": false,
   "id": "de0e2ad2a85c",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "San Francisco, California, United States of America",
   "posted": "2026-10-20T00:00:00+00:00",
   "role10": 4,
@@ -44,6 +46,8 @@
    "0.8 FTE"
   ],
   "source": "phenom",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.219Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "Sutter Health is a nonprofit integrated health system in Northern California, with hospitals, medical foundations and outpatient clinics.",
@@ -63,10 +67,6 @@
   "tier": "strong",
   "title": "Staff Nurse II, Radiation Oncology",
   "url": "https://jobs.sutterhealth.org/us/en/job/R-135338/Staff-Nurse-II-Radiation-Oncology",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:58.219Z",
-  "city": "San Francisco, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=de0e2ad2a85c&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Radiation%20Oncology",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=de0e2ad2a85c&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Radiation%20Oncology",
   "company_about": "Nonprofit integrated health network across Northern California, funded by patient care revenue, with affiliated medical foundations (PAMF, East Bay, CPMC). Competes with Kaiser Permanente, UCSF Health and Stanford Health Care. This site is CPMC's Pacific Campus radiation oncology department in San Francisco.",
@@ -77,6 +77,7 @@
   "about": "",
   "blurb": "RN IV in a Fremont hematology-oncology clinic: assessments, care plans, patient and family education.",
   "bucket": "East Bay",
+  "city": "Fremont, CA",
   "comp": "$85\u2013$110/hr",
   "company": "jobs.sutterhealth.org",
   "company_display": "Sutter Health",
@@ -105,6 +106,7 @@
   "hidden": false,
   "id": "7fc01bbadc22",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "Fremont, California, United States of America",
   "posted": "2026-12-04T00:00:00+00:00",
   "role10": 2,
@@ -118,6 +120,8 @@
    "full-time"
   ],
   "source": "phenom",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.221Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "Sutter Health is a nonprofit integrated health system in Northern California, with hospitals, medical foundations and outpatient clinics.",
@@ -137,10 +141,6 @@
   "tier": "strong",
   "title": "Registered Nurse IV, Oncology Hematology",
   "url": "https://jobs.sutterhealth.org/us/en/job/R-138642/Registered-Nurse-IV-Oncology-Hematology",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:58.221Z",
-  "city": "Fremont, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7fc01bbadc22&co=Sutter%20Health&ti=Registered%20Nurse%20IV%2C%20Oncology%20Hematology",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7fc01bbadc22&co=Sutter%20Health&ti=Registered%20Nurse%20IV%2C%20Oncology%20Hematology",
   "company_about": "Nonprofit integrated health network across Northern California, funded by patient care revenue, with affiliated medical foundations (PAMF, East Bay, CPMC). Competes with Kaiser Permanente, UCSF Health and Stanford Health Care. This site is the Palo Alto Medical Foundation's Fremont hematology-oncology clinic.",
@@ -223,6 +223,7 @@
   "about": "",
   "blurb": "Inpatient RN on a 75-bed heme/onc/BMT and cellular therapy unit at Parnassus, giving chemo and transplant care.",
   "bucket": "San Francisco",
+  "city": "San Francisco, CA",
   "comp": null,
   "company": "iazuqy",
   "company_display": "UCSF Health",
@@ -251,6 +252,7 @@
   "hidden": false,
   "id": "f4ee6c7143ab",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "San Francisco, CA, United States",
   "posted": "2026-12-14T00:00:00+00:00",
   "role10": 2,
@@ -265,6 +267,8 @@
    "inpatient"
   ],
   "source": "oracle",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.187Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "UCSF Health is the clinical enterprise of UC San Francisco, an academic medical center with an NCI-designated cancer center.",
@@ -284,10 +288,6 @@
   "tier": "strong",
   "title": "Registered Nurse - Hematology/Oncology/Blood and Marrow",
   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12445",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:58.187Z",
-  "city": "San Francisco, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f4ee6c7143ab&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Hematology%2FOncology%2FBlood%20and%20Marrow",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f4ee6c7143ab&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Hematology%2FOncology%2FBlood%20and%20Marrow",
   "company_about": "Academic medical center of the University of California, funded by patient revenue, research and state support; its cancer center is NCI-designated. Competes with Stanford Health Care, Sutter and Kaiser.",
@@ -442,6 +442,7 @@
   "about": "",
   "blurb": "Radiation oncology nurse coordinator for pediatric patients at Mission Bay: patient contact point, education, procedure recovery.",
   "bucket": "San Francisco",
+  "city": "San Francisco, CA",
   "comp": "$93\u2013$121/hr",
   "company": "iazuqy",
   "company_display": "UCSF Health",
@@ -470,6 +471,7 @@
   "hidden": false,
   "id": "dddb71cd0ba5",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "San Francisco, CA, United States / Berkeley, CA, United States",
   "posted": "2026-12-01T00:00:00+00:00",
   "role10": 2,
@@ -482,6 +484,8 @@
    "full-time"
   ],
   "source": "oracle",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.185Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "UCSF Health is the clinical enterprise of UC San Francisco, an academic medical center with an NCI-designated cancer center.",
@@ -501,10 +505,6 @@
   "tier": "strong",
   "title": "Registered Nurse - Radiation Oncology",
   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11895",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:58.185Z",
-  "city": "San Francisco, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dddb71cd0ba5&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Radiation%20Oncology",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dddb71cd0ba5&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Radiation%20Oncology",
   "company_about": "Academic medical center of the University of California, funded by patient revenue, research and state support; its cancer center is NCI-designated. Competes with Stanford Health Care, Sutter and Kaiser.",
@@ -515,6 +515,7 @@
   "about": "We are recruiting a Clinical Nurse II to deliver holistic, patient-centered care in the Oncology Complex Care team.",
   "blurb": "Clinic RN delivering direct care, care plans and patient/family education in an Oakland oncology complex care clinic.",
   "bucket": "East Bay",
+  "city": "Oakland, CA",
   "comp": "$86\u2013$121/hr",
   "company": "jobs.sutterhealth.org",
   "company_display": "Sutter Health",
@@ -543,6 +544,7 @@
   "hidden": false,
   "id": "4bc998ae81db",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "Oakland, California, United States of America",
   "posted": "2026-12-15T00:00:00+00:00",
   "role10": 0,
@@ -556,6 +558,8 @@
    "off-hours"
   ],
   "source": "phenom",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:59.610Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "Sutter Health is a nonprofit integrated health system in Northern California, with hospitals, medical foundations and outpatient clinics.",
@@ -575,10 +579,6 @@
   "tier": "strong",
   "title": "Clinical Nurse II - Oncology Complex Care",
   "url": "https://jobs.sutterhealth.org/us/en/job/R-143364/Clinical-Nurse-II-Oncology-Complex-Care",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:59.610Z",
-  "city": "Oakland, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4bc998ae81db&co=Sutter%20Health&ti=Clinical%20Nurse%20II%20-%20Oncology%20Complex%20Care",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4bc998ae81db&co=Sutter%20Health&ti=Clinical%20Nurse%20II%20-%20Oncology%20Complex%20Care",
   "company_about": "Nonprofit integrated health network across Northern California, funded by patient care revenue, with affiliated medical foundations (PAMF, East Bay, CPMC). Competes with Kaiser Permanente, UCSF Health and Stanford Health Care. This site is the East Bay Medical Foundation's Complex Care Center in Oakland.",
@@ -659,6 +659,7 @@
   "about": "We are recruiting a Clinical Nurse (RN) to provide hands-on care in a medical oncology clinic, supporting patient and family education, and coordinating comprehensive nursing care.",
   "blurb": "Clinic RN in medical oncology: hands-on care, patient and family education, and coordination of nursing care.",
   "bucket": "East Bay",
+  "city": "Pleasanton, CA",
   "comp": "$96\u2013$111/hr",
   "company": "careers.stanfordhealthcare.org",
   "company_display": "Stanford Health Care",
@@ -687,6 +688,7 @@
   "hidden": false,
   "id": "c27becfbf0ee",
   "last_seen": "2026-12-18",
+  "liked": true,
   "location": "PLEASANTON, California, United States of America / EMERYVILLE, California, United States of America",
   "posted": "2026-12-08T00:00:00+00:00",
   "role10": 1,
@@ -699,6 +701,8 @@
    "full-time"
   ],
   "source": "phenom",
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.197Z",
   "summary": {
    "at": "2026-12-18T21:33:21Z",
    "company": "Stanford Health Care is an academic health system; this role is in its medical oncology clinic at the Pleasanton or Emeryville site.",
@@ -718,10 +722,6 @@
   "tier": "strong",
   "title": "Clinical Nurse (RN), Medical Oncology - 8hr Days .90",
   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662086/Clinical-Nurse-RN-Medical-Oncology-8hr-Days-90",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-18T22:30:58.197Z",
-  "city": "Pleasanton, CA",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c27becfbf0ee&co=Stanford%20Health%20Care&ti=Clinical%20Nurse%20%28RN%29%2C%20Medical%20Oncology%20-%208hr%20Days%20.90",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c27becfbf0ee&co=Stanford%20Health%20Care&ti=Clinical%20Nurse%20%28RN%29%2C%20Medical%20Oncology%20-%208hr%20Days%20.90",
   "company_about": "Academic health system affiliated with Stanford Medicine, funded by patient revenue and research; Stanford Cancer Institute is NCI-designated. Competes with UCSF Health, Sutter and Kaiser in the Bay Area.",
@@ -729,24 +729,45 @@
   "where": "East Bay \u00b7 Pleasanton, CA"
  },
  {
-  "title": "Case Manager, Registered Nurse (Oncology experience required)",
-  "company": "jobs.cvshealth.com",
-  "location": "Work\u00a0at Home, Texas, United States / Work At Home, Alabama, United States / Work At Home, Arkansas, United States / Work At Home, Arizona, United States / Work At Home, California, United States / Work At Home, Colorado, United States / Work At Home, Connecticut, United States / Work At Home, District of Columbia, United States / Work At Home, Delaware, United States / Work At Home, Florida, United States / Work At Home, Georgia, United States / Work At Home, Iowa, United States / Work At Home, Idaho, United States / Work At Home, Illinois, United States / Work At Home, Indiana, United States / Work At Home, Kansas, United States / Work At Home, Kentucky, United States / Work At Home, Louisiana, United States / Work At Home, Massachusetts, United States / Work At Home, Maryland, United States / Work At Home, Maine, United States / Work At Home, Michigan, United States / Work At Home, Minnesota, United States / Work At Home, Missouri, United States / Work At Home, Mississippi, United States / Work At Home, Montana, United States / Work At Home, North Carolina, United States / Work At Home, North Dakota, United States / Work At Home, Nebraska, United States / Work At Home, New Hampshire, United States / Work At Home, New Jersey, United States / Work At Home, New Mexico, United States / Work At Home, Nevada, United States / Work At Home, New York, United States / Work At Home, Ohio, United States / Work At Home, Oklahoma, United States / Work At Home, Oregon, United States / Work At Home, Pennsylvania, United States / Work At Home, Rhode Island, United States / Work At Home, South Carolina, United States / Work At Home, South Dakota, United States / Work At Home, Tennessee, United States / Work At Home, Utah, United States / Work At Home, Virginia, United States / Work At Home, Vermont, United States / Work At Home, Washington, United States / Work At Home, Wisconsin, United States / Work At Home, West Virginia, United States / Work At Home, Wyoming, United States",
-  "url": "https://jobs.cvshealth.com/us/en/job/R1125632/Case-Manager-Registered-Nurse-Oncology-experience-required",
-  "posted": "2026-12-18T00:00:00+00:00",
-  "source": "phenom",
-  "company_name": "",
-  "comp": "$54\u2013156K",
-  "bucket": "Remote (US)",
-  "sector": "navigator or triage role",
-  "blurb": "We are seeking a registered nurse with oncology experience to manage telephonic cases for members across multiple states. Key responsibilities include applying clinical guidelines and collaborating with care teams.",
-  "role_pts": 18,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "last_seen": "2026-12-18",
-  "company_display": "CVS Health (Aetna)",
   "about": "Founded in 1993, AHH is URAC accredited in Case Management, Disease Management and Utilization Management.",
+  "blurb": "Telephonic RN case manager for members with oncology needs, doing assessments, care plans and medical necessity reviews.",
+  "bucket": "Remote (US)",
+  "city": "48 states",
+  "comp": "$54\u2013156K",
+  "company": "jobs.cvshealth.com",
+  "company_display": "CVS Health (Aetna)",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T23:04:51.015792+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Navigation/UR family; full-time 40 hrs",
+    "hi"
+   ],
+   [
+    "Needs 5+ yrs RN, 1 yr hospital; NLC or CA license",
+    "hi"
+   ],
+   [
+    "Remote incl. California; payer, not clinic",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7ff9d0629342",
+  "last_seen": "2026-12-18",
+  "location": "Work\u00a0at Home, Texas, United States / Work At Home, Alabama, United States / Work At Home, Arkansas, United States / Work At Home, Arizona, United States / Work At Home, California, United States / Work At Home, Colorado, United States / Work At Home, Connecticut, United States / Work At Home, District of Columbia, United States / Work At Home, Delaware, United States / Work At Home, Florida, United States / Work At Home, Georgia, United States / Work At Home, Iowa, United States / Work At Home, Idaho, United States / Work At Home, Illinois, United States / Work At Home, Indiana, United States / Work At Home, Kansas, United States / Work At Home, Kentucky, United States / Work At Home, Louisiana, United States / Work At Home, Massachusetts, United States / Work At Home, Maryland, United States / Work At Home, Maine, United States / Work At Home, Michigan, United States / Work At Home, Minnesota, United States / Work At Home, Missouri, United States / Work At Home, Mississippi, United States / Work At Home, Montana, United States / Work At Home, North Carolina, United States / Work At Home, North Dakota, United States / Work At Home, Nebraska, United States / Work At Home, New Hampshire, United States / Work At Home, New Jersey, United States / Work At Home, New Mexico, United States / Work At Home, Nevada, United States / Work At Home, New York, United States / Work At Home, Ohio, United States / Work At Home, Oklahoma, United States / Work At Home, Oregon, United States / Work At Home, Pennsylvania, United States / Work At Home, Rhode Island, United States / Work At Home, South Carolina, United States / Work At Home, South Dakota, United States / Work At Home, Tennessee, United States / Work At Home, Utah, United States / Work At Home, Virginia, United States / Work At Home, Vermont, United States / Work At Home, Washington, United States / Work At Home, Wisconsin, United States / Work At Home, West Virginia, United States / Work At Home, Wyoming, United States",
+  "posted": "2026-12-18T00:00:00+00:00",
+  "role10": 4,
+  "role_pts": 18,
+  "score": 58,
+  "score_why": "navigator or triage role sector 40 \u00b7 role match 18",
+  "sector": "navigator or triage role",
   "signals": [
    "navigation",
    "remote",
@@ -754,215 +775,242 @@
    "CA or compact license",
    "full-time"
   ],
-  "city": "48 states",
-  "id": "7ff9d0629342",
-  "score": 58,
-  "role10": 4,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "navigator or triage role sector 40 \u00b7 role match 18",
-  "summary": null,
-  "fit_tags": [
-   [
-    "navigator or triage role",
-    "hi"
-   ],
-   [
-    "navigation",
-    "hi"
-   ],
-   [
-    "remote",
-    "mid"
-   ],
-   [
-    "utilization review",
-    "mid"
-   ],
-   [
-    "CA or compact license",
-    "mid"
-   ],
-   [
-    "full-time",
-    "mid"
+  "source": "phenom",
+  "summary": {
+   "at": "2026-12-18T23:46:08Z",
+   "company": "American Health Holding, an Aetna/CVS Health division, provides case management and utilization management for payers.",
+   "context": "American Health Holding is a medical management company inside Aetna/CVS Health, founded 1993 and URAC accredited. It runs case management, disease management and utilization management for insured and self-funded clients.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Telephonic RN case manager for members with oncology needs, doing assessments, care plans and medical necessity reviews.",
+   "source": "posting",
+   "why": [
+    "Navigation/UR family; full-time 40 hrs",
+    "Needs 5+ yrs RN, 1 yr hospital; NLC or CA license",
+    "Remote incl. California; payer, not clinic"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Case Manager, Registered Nurse (Oncology experience required)",
+  "url": "https://jobs.cvshealth.com/us/en/job/R1125632/Case-Manager-Registered-Nurse-Oncology-experience-required",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7ff9d0629342&co=CVS%20Health%20%28Aetna%29&ti=Case%20Manager%2C%20Registered%20Nurse%20%28Oncology%20experience%20required%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7ff9d0629342&co=CVS%20Health%20%28Aetna%29&ti=Case%20Manager%2C%20Registered%20Nurse%20%28Oncology%20experience%20required%29",
-  "company_about": "Founded in 1993, AHH is URAC accredited in Case Management, Disease Management and Utilization Management.",
+  "company_about": "American Health Holding is a medical management company inside Aetna/CVS Health, founded 1993 and URAC accredited. It runs case management, disease management and utilization management for insured and self-funded clients.",
   "li2": "",
   "where": "Remote (US) \u00b7 48 states"
  },
  {
-  "title": "Medical Science Liaison/Senior Medical Science Liaison - Oncology - West",
-  "company": "eversana1",
-  "location": "Los Angeles, CA, United States / Remote",
-  "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000156073059",
-  "posted": "2026-10-16T19:53:41.939000+00:00",
-  "source": "smartrecruiters",
-  "company_name": "EVERSANA",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "industry role",
-  "blurb": "The role engages healthcare professionals and scientific stakeholders in compliant, peer-to-peer scientific exchange related to the relevant evidence base, standards of care, clinical research, and the patient journey. Following regulatory, legal, corporate \u2026",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "last_seen": "2026-12-18",
-  "company_display": "EVERSANA",
   "about": "",
+  "blurb": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
+  "bucket": "Remote (US)",
+  "city": "",
+  "comp": null,
+  "company": "eversana1",
+  "company_display": "EVERSANA",
+  "company_line": null,
+  "company_name": "EVERSANA",
+  "emailed": false,
+  "first_seen": "2026-12-18T23:04:51.015792+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "MSL family: not yet ruled on",
+    "hi"
+   ],
+   [
+    "MSN accepted among advanced degrees",
+    "hi"
+   ],
+   [
+    "50% travel; listing shows Los Angeles/remote",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e087625b7fc0",
+  "last_seen": "2026-12-18",
+  "location": "Los Angeles, CA, United States / Remote",
+  "posted": "2026-10-16T19:53:41.939000+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 52,
+  "score_why": "industry role sector 32 \u00b7 role match 20",
+  "sector": "industry role",
   "signals": [
    "research",
    "MSN",
    "remote",
    "industry"
   ],
-  "city": "",
-  "id": "e087625b7fc0",
-  "score": 52,
-  "role10": 4,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "industry role sector 32 \u00b7 role match 20",
-  "summary": null,
-  "fit_tags": [
-   [
-    "industry role",
-    "hi"
-   ],
-   [
-    "research",
-    "hi"
-   ],
-   [
-    "MSN",
-    "mid"
-   ],
-   [
-    "remote",
-    "mid"
-   ],
-   [
-    "industry",
-    "mid"
+  "source": "smartrecruiters",
+  "summary": {
+   "at": "2026-12-18T23:46:08Z",
+   "company": "EVERSANA is a life-sciences commercial services firm; this role serves a client in NMIBC (bladder cancer).",
+   "context": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
+   "context_source": "homepage",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
+   "source": "posting",
+   "why": [
+    "MSL family: not yet ruled on",
+    "MSN accepted among advanced degrees",
+    "50% travel; listing shows Los Angeles/remote"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Medical Science Liaison/Senior Medical Science Liaison - Oncology - West",
+  "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000156073059",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
-  "company_about": "The life sciences sector is changing by the minute. That\u2019s why we\u2019ve built the integrated commercial services platform to solve drug pricing, access, reimbursement, adherence, and \u2026",
+  "company_about": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
   "li2": "",
   "where": "Remote (US)"
  },
  {
-  "title": "Senior Safety Scientist",
-  "company": "summittherapeutics",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4522087009",
-  "posted": "2026-11-30T10:20:42-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$135\u2013155K",
-  "bucket": "Remote (US)",
-  "sector": "industry role",
-  "blurb": "This role involves collaborating with cross-functional teams to ensure the safety of patients and compliance with regulatory requirements. Role and Responsibilities: Supports pharmacovigilance activities for products developed or commercialized in partnership \u2026",
-  "role_pts": 16,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "last_seen": "2026-12-18",
-  "company_display": "Summit Therapeutics",
   "about": "",
+  "blurb": "Supports drug safety work: signal detection, safety listings, and PV compliance with partners and a safety vendor.",
+  "bucket": "Remote (US)",
+  "city": "",
+  "comp": "$135\u2013155K",
+  "company": "summittherapeutics",
+  "company_display": "Summit Therapeutics",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T23:04:51.015792+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Drug-safety family: not yet ruled on",
+    "hi"
+   ],
+   [
+    "Nursing only one accepted degree; MSN preferred",
+    "hi"
+   ],
+   [
+    "Remote; $135-155K; little nursing practice",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "549a5989b145",
+  "last_seen": "2026-12-18",
+  "location": "Remote",
+  "posted": "2026-11-30T10:20:42-05:00",
+  "role10": 3,
+  "role_pts": 16,
+  "score": 48,
+  "score_why": "industry role sector 32 \u00b7 role match 16",
+  "sector": "industry role",
   "signals": [
    "research",
    "MSN",
    "industry"
   ],
-  "city": "",
-  "id": "549a5989b145",
-  "score": 48,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "industry role sector 32 \u00b7 role match 16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "industry role",
-    "hi"
-   ],
-   [
-    "research",
-    "hi"
-   ],
-   [
-    "MSN",
-    "mid"
-   ],
-   [
-    "industry",
-    "mid"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-18T23:46:08Z",
+   "company": "Summit Therapeutics is a clinical-stage oncology biopharma running phase 3 trials of ivonescimab, HQ in Miami.",
+   "context": "Summit is a biopharmaceutical company developing ivonescimab, an investigational bispecific antibody, in lung, colorectal and genitourinary cancers. It is funded by capital markets and a licensing deal and competes with Merck (pembrolizumab) in lung cancer.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Supports drug safety work: signal detection, safety listings, and PV compliance with partners and a safety vendor.",
+   "source": "posting",
+   "why": [
+    "Drug-safety family: not yet ruled on",
+    "Nursing only one accepted degree; MSN preferred",
+    "Remote; $135-155K; little nursing practice"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Safety Scientist",
+  "url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4522087009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=549a5989b145&co=Summit%20Therapeutics&ti=Senior%20Safety%20Scientist",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=549a5989b145&co=Summit%20Therapeutics&ti=Senior%20Safety%20Scientist",
-  "company_about": "",
+  "company_about": "Summit is a biopharmaceutical company developing ivonescimab, an investigational bispecific antibody, in lung, colorectal and genitourinary cancers. It is funded by capital markets and a licensing deal and competes with Merck (pembrolizumab) in lung cancer.",
   "li2": "",
   "where": "Remote (US)"
  },
  {
-  "title": "Senior Clinical Reimbursement Specialist",
-  "company": "veracyte",
-  "location": "Remote ",
-  "url": "https://veracyte.com/job-detail?gh_jid=5298743007",
-  "posted": "2026-11-19T19:13:02-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$86\u2013138K",
-  "bucket": "Remote (US)",
-  "sector": "utilization review role",
-  "blurb": "The Position: We are seeking an experienced Senior Clinical Reimbursement Specialist to serve as a clinical subject matter expert on our Clinical Reimbursement Operations team. In this role, you will independently manage complex pre- and post-service appeals \u2026",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "last_seen": "2026-12-18",
-  "company_display": "Veracyte",
   "about": "At Veracyte, we offer exciting career opportunities for those interested in joining a pioneering team that is committed to transforming cancer care for patients across the globe.",
+  "blurb": "Writes and manages complex payer appeals and external reviews for test coverage, and mentors junior specialists.",
+  "bucket": "Remote (US)",
+  "city": "",
+  "comp": "$86\u2013138K",
+  "company": "veracyte",
+  "company_display": "Veracyte",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T23:04:51.015792+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Reimbursement family: not yet ruled on",
+    "hi"
+   ],
+   [
+    "Requires \"Active clinical licensure (e.g., RN, NP)\"",
+    "hi"
+   ],
+   [
+    "Remote US; $86-138K; CA eligibility unclear",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "07892b1d4ad8",
+  "last_seen": "2026-12-18",
+  "location": "Remote ",
+  "posted": "2026-11-19T19:13:02-05:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 41,
+  "score_why": "utilization review role sector 28 \u00b7 role match 13",
+  "sector": "utilization review role",
   "signals": [
    "specialist",
    "utilization review"
   ],
-  "city": "",
-  "id": "07892b1d4ad8",
-  "score": 41,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "utilization review role sector 28 \u00b7 role match 13",
-  "summary": null,
-  "fit_tags": [
-   [
-    "utilization review role",
-    "hi"
-   ],
-   [
-    "specialist",
-    "mid"
-   ],
-   [
-    "utilization review",
-    "mid"
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-18T23:46:08Z",
+   "company": "Veracyte makes molecular diagnostic tests that help clinicians guide cancer care.",
+   "context": "Veracyte develops genomic tests used in cancer diagnosis and treatment decisions, billed to insurers and Medicare. The Clinical Reimbursement team appeals payer denials of those tests. It competes with other genomic diagnostics firms such as Exact Sciences and Natera.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Writes and manages complex payer appeals and external reviews for test coverage, and mentors junior specialists.",
+   "source": "posting",
+   "why": [
+    "Reimbursement family: not yet ruled on",
+    "Requires \"Active clinical licensure (e.g., RN, NP)\"",
+    "Remote US; $86-138K; CA eligibility unclear"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Clinical Reimbursement Specialist",
+  "url": "https://veracyte.com/job-detail?gh_jid=5298743007",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=07892b1d4ad8&co=Veracyte&ti=Senior%20Clinical%20Reimbursement%20Specialist",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=07892b1d4ad8&co=Veracyte&ti=Senior%20Clinical%20Reimbursement%20Specialist",
-  "company_about": "Veracyte serves as an ally in the race against cancer, providing clinicians and patients with molecular tests that reveal key insights into tumor biology.",
+  "company_about": "Veracyte develops genomic tests used in cancer diagnosis and treatment decisions, billed to insurers and Medicare. The Clinical Reimbursement team appeals payer denials of those tests. It competes with other genomic diagnostics firms such as Exact Sciences and Natera.",
   "li2": "",
   "where": "Remote (US)"
  }
