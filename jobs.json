@@ -140,73 +140,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
-  "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
-  "blurb": "Hands-on TPM owning GRC systems: data models, integrations and workflows that produce audit evidence.",
-  "bucket": "SF / Bay",
-  "comp": "$401K \u2013 $445K",
-  "company": "openai",
-  "company_display": "OpenAI",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "Audit-grade compliance data",
-    "hi"
-   ],
-   [
-    "0-to-1 systems, matches EAC Ledger",
-    "hi"
-   ],
-   [
-    "$401-445K, SF/Remote",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4908c1e662f8",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco / Remote",
-  "posted": "2026-11-18T17:12:19.954000+00:00",
-  "role10": 6,
-  "role_pts": 28,
-  "score": 70,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 28 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "technical",
-   "compliance",
-   "data platform"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "OpenAI's Security org runs a GRC team connecting obligations to controls and audit evidence.",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "Hands-on TPM owning GRC systems: data models, integrations and workflows that produce audit evidence.",
-   "source": "posting",
-   "why": [
-    "Audit-grade compliance data",
-    "0-to-1 systems, matches EAC Ledger",
-    "$401-445K, SF/Remote"
-   ]
-  },
-  "target": "b",
-  "tier": "network",
-  "title": "Technical Product Manager, GRC Systems",
-  "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4908c1e662f8&co=OpenAI&ti=Technical%20Product%20Manager%2C%20GRC%20Systems",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4908c1e662f8&co=OpenAI&ti=Technical%20Product%20Manager%2C%20GRC%20Systems",
-  "company_about": "OpenAI's Security org runs a GRC team connecting obligations to controls and audit evidence.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
- },
- {
   "about": "At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy.",
   "blurb": "Embeds on-site with customers to build and configure AI agents and automations on Samsara Agent Studio, feeding product gaps back.",
   "bucket": "SF / Bay",
@@ -2033,73 +1966,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f05e6dfda55d&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20",
   "company_about": "Coinbase is a public crypto exchange; Shared Platforms builds internal CX and financial-crimes ops tools.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere.",
-  "blurb": "Owns the core platform: documents, sheets, permissions, integrations and the agent infrastructure under every product.",
-  "bucket": "SF / Bay",
-  "comp": "$225K \u2013 $315K",
-  "company": "fieldguide",
-  "company_display": "Fieldguide",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-14T02:38:11.503281+00:00",
-  "fit_tags": [
-   [
-    "fit 9/10",
-    "amber"
-   ],
-   [
-    "Platform scope, audit-grade domain",
-    "hi"
-   ],
-   [
-    "Auditor fluency from BDO/tax work",
-    "hi"
-   ],
-   [
-    "Principal/Staff, $225-315K, Remote US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "da865bd5f399",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco, CA or Remote (USA) / Remote",
-  "posted": "2026-11-18T16:32:37.515000+00:00",
-  "role10": 4,
-  "role_pts": 22,
-  "score": 65,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 22 \u00b7 your \ud83d\udc4d +8",
-  "sector": "compliance",
-  "signals": [
-   "platform",
-   "compliance",
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-14T14:46:12Z",
-   "company": "Fieldguide makes AI-native software for audit and risk advisory firms, used by most top-100 CPA firms.",
-   "fit": 9,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the core platform: documents, sheets, permissions, integrations and the agent infrastructure under every product.",
-   "source": "posting",
-   "why": [
-    "Platform scope, audit-grade domain",
-    "Auditor fluency from BDO/tax work",
-    "Principal/Staff, $225-315K, Remote US"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Principal/Staff Product Manager, Platform",
-  "url": "https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=da865bd5f399&co=Fieldguide&ti=Principal%2FStaff%20Product%20Manager%2C%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=da865bd5f399&co=Fieldguide&ti=Principal%2FStaff%20Product%20Manager%2C%20Platform",
-  "company_about": "Fieldguide makes AI-native software for audit and risk advisory firms, used by most top-100 CPA firms.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Fieldguide&network=%5B%22S%22%5D"
  },
  {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
@@ -9632,6 +9498,100 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Geaerospace&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior/Staff Product Manager, Billing and Insights",
+  "company": "harvey",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
+  "posted": "2026-12-18T17:11:06.529000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$177.7K \u2013 $244.3K",
+  "bucket": "SF / Bay",
+  "sector": "ai",
+  "blurb": "Why Harvey At Harvey, we\u2019re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we\u2019re reshaping how critical knowledge work gets done for decades to come.",
+  "role_pts": 3,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T18:18:28.021681+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Harvey",
+  "about": "We\u2019re scaling fast and defining a new category in real time.",
+  "signals": [
+   "B2B"
+  ],
+  "id": "3650b9ce5e49",
+  "score": 41,
+  "role10": 1,
+  "tier": "other",
+  "target": "c",
+  "company_line": "Lenny 100; legal AI; big PM hiring wave",
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "ai",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "company_about": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Harvey&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Prescribers",
+  "company": "headway",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee",
+  "posted": "2026-12-18T16:56:09.593000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$265K \u2013 $331K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T18:18:28.021681+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Headway",
+  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "d8f080963e7d",
+  "score": 41,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
+  "company_about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
   "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
   "bucket": "Remote (US)",
@@ -11514,72 +11474,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
   "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
- },
- {
-  "about": "Cloaked is building a cyber expert at your side - one that watches, advises, and acts to keep you safe and private in the age of AI.",
-  "blurb": "Owns the AI agents and automation that handle member privacy tasks in the background.",
-  "bucket": "Remote (US)",
-  "comp": "$200K \u2013 $250K",
-  "company": "cloaked",
-  "company_display": "Cloaked",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "AI/agents, consumer privacy",
-    "hi"
-   ],
-   [
-    "Remote, $200-250K",
-    "hi"
-   ],
-   [
-    "No energy or audit-grade data axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "6200970c9f89",
-  "last_seen": "2026-12-18",
-  "location": "New York, NY / Remote",
-  "posted": "2026-11-18T17:23:07.685000+00:00",
-  "role10": 3,
-  "role_pts": 14,
-  "score": 32,
-  "score_why": "unknown sector 10 \u00b7 role match 14 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "ai",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "Cloaked sells consumer privacy tools (masked emails, data removal); ~1M paying members, $375M Series B.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the AI agents and automation that handle member privacy tasks in the background.",
-   "source": "posting",
-   "why": [
-    "AI/agents, consumer privacy",
-    "Remote, $200-250K",
-    "No energy or audit-grade data axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, AI & Agents",
-  "url": "https://jobs.ashbyhq.com/cloaked/5b9f55bd-3802-4e39-850d-282bfbaa3207",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6200970c9f89&co=Cloaked&ti=Senior%20Product%20Manager%2C%20AI%20%26%20Agents",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6200970c9f89&co=Cloaked&ti=Senior%20Product%20Manager%2C%20AI%20%26%20Agents",
-  "company_about": "Cloaked sells consumer privacy tools (masked emails, data removal); ~1M paying members, $375M Series B.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Cloaked&network=%5B%22S%22%5D"
  },
  {
   "about": "",
