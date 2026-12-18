@@ -2256,7 +2256,7 @@
   "company_display": "Headway",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T18:18:28.021681+00:00",
   "fit_tags": [
    [
@@ -6028,7 +6028,7 @@
   "company_display": "Harvey",
   "company_line": "Lenny 100; legal AI; big PM hiring wave",
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T18:18:28.021681+00:00",
   "fit_tags": [
    [
@@ -6948,7 +6948,7 @@
   "company_display": "Faire",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:58.309059+00:00",
   "fit_tags": [
    [
@@ -7793,7 +7793,7 @@
   "tier": "good",
   "title": "Staff Product Manager, Accounting",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
+  "verified_at": "2026-12-18T21:38:21.438127+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
   "company_about": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
@@ -8528,7 +8528,7 @@
   "company_display": "Affirm",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:58.309059+00:00",
   "fit_tags": [
    [
@@ -10710,7 +10710,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-18T06:40:35.907254+00:00",
+  "verified_at": "2026-12-18T21:38:21.438127+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -10785,73 +10785,6 @@
  },
  {
   "about": "",
-  "blurb": "Lead digital PM; scope not visible beyond the title (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "humana",
-  "company_display": "Humana",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Remote nationwide, health/regulated",
-    "hi"
-   ],
-   [
-    "digital/consumer, likely no data",
-    "hi"
-   ],
-   [
-    "'Lead' title; comp not stated",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "89785e11342a",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "Remote Nationwide",
-  "posted": "2026-11-20T23:15:12.795694+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-25T00:29:29.791Z",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Humana (Workday listing, Remote Nationwide); health insurer; posting text unavailable.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Lead digital PM; scope not visible beyond the title (unclear).",
-   "source": "fallback",
-   "why": [
-    "Remote nationwide, health/regulated",
-    "digital/consumer, likely no data",
-    "'Lead' title; comp not stated"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Digital Product Manager",
-  "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Nationwide/Lead-Digital-Product-Manager_R-437938-1",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=89785e11342a&co=Humana&ti=Lead%20Digital%20Product%20Manager",
-  "company_about": "Humana (Workday listing, Remote Nationwide); health insurer; posting text unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Humana&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Lead product for agentic cyber operations and platforms, per the title only.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -10911,7 +10844,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-18T06:40:35.907254+00:00",
+  "verified_at": "2026-12-18T21:38:21.438127+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -12841,7 +12774,7 @@
   "company_display": "Hi Rasmus",
   "company_line": null,
   "company_name": "Hi Rasmus",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:58.309059+00:00",
   "fit_tags": [
    [
@@ -12973,7 +12906,7 @@
   "company_display": "Instacart",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:30:02.149242+00:00",
   "fit_tags": [
    [
@@ -13038,7 +12971,7 @@
   "company_display": "CDW",
   "company_line": null,
   "company_name": "CDW",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T14:04:52.516111+00:00",
   "fit_tags": [
    [

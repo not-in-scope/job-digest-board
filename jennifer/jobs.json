@@ -8,7 +8,7 @@
   "company_display": "Thyme Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -79,7 +79,7 @@
   "company_display": "Thyme Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -150,7 +150,7 @@
   "company_display": "Thyme Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -221,7 +221,7 @@
   "company_display": "Thyme Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -290,7 +290,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -359,7 +359,7 @@
   "company_display": "Stanford Health Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -427,7 +427,7 @@
   "company_display": "UCSF Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -497,7 +497,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -566,7 +566,7 @@
   "company_display": "UCSF Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -634,7 +634,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
