@@ -2248,6 +2248,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
  },
  {
+  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
+  "blurb": "Founding PM for the prescriber segment: owns e-prescribe after early-2027 launch, DEA/state rule tracking, EHR gaps and roadmap.",
+  "bucket": "Remote (US)",
+  "comp": "$265K \u2013 $331K",
+  "company": "headway",
+  "company_display": "Headway",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T18:18:28.021681+00:00",
+  "fit_tags": [
+   [
+    "fit 8/10",
+    "amber"
+   ],
+   [
+    "Regulated health data; access mission",
+    "hi"
+   ],
+   [
+    "Staff, remote, $265-331K",
+    "hi"
+   ],
+   [
+    "Prescribing rules, not data platform",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "d8f080963e7d",
+  "last_seen": "2026-12-18",
+  "location": "Remote",
+  "posted": "2026-12-18T16:56:09.593000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 41,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "sector": "health",
+  "signals": [
+   "compliance"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Headway is a Series D mental health platform handling insurance credentialing, claims and practice software for 90,000+ providers.",
+   "context": "Headway earns fees on insurance-covered therapy visits and software for providers, with $325M+ raised. It aims to widen access to mental healthcare and competes with Alma, Grow Therapy and SimplePractice.",
+   "context_source": "posting",
+   "fit": 8,
+   "model": "claude-sonnet-5-5",
+   "role": "Founding PM for the prescriber segment: owns e-prescribe after early-2027 launch, DEA/state rule tracking, EHR gaps and roadmap.",
+   "source": "posting",
+   "why": [
+    "Regulated health data; access mission",
+    "Staff, remote, $265-331K",
+    "Prescribing rules, not data platform"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Staff Product Manager, Prescribers",
+  "url": "https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
+  "company_about": "Headway earns fees on insurance-covered therapy visits and software for providers, with $325M+ raised. It aims to widen access to mental healthcare and competes with Alma, Grow Therapy and SimplePractice.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "First technical PM, owning the 0-to-1 reservoir simulation platform, roadmap, and enterprise deployment features with the CEO.",
   "bucket": "SF / Bay",
@@ -6022,6 +6089,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Deepgram&network=%5B%22S%22%5D"
  },
  {
+  "about": "We\u2019re scaling fast and defining a new category in real time.",
+  "blurb": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
+  "bucket": "SF / Bay",
+  "comp": "$177.7K \u2013 $244.3K",
+  "company": "harvey",
+  "company_display": "Harvey",
+  "company_line": "Lenny 100; legal AI; big PM hiring wave",
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T18:18:28.021681+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Billing/usage data platform, Staff-level",
+    "hi"
+   ],
+   [
+    "SF; $177.7-244.3K, below target",
+    "hi"
+   ],
+   [
+    "Legal AI; target-list company",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "3650b9ce5e49",
+  "last_seen": "2026-12-18",
+  "location": "San Francisco",
+  "posted": "2026-12-18T17:11:06.529000+00:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 41,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 target company +4",
+  "sector": "ai",
+  "signals": [
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Harvey builds AI agents for law firms and corporate legal teams, and is hiring a PM for usage, credits and billing.",
+   "context": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
+   "source": "posting",
+   "why": [
+    "Billing/usage data platform, Staff-level",
+    "SF; $177.7-244.3K, below target",
+    "Legal AI; target-list company"
+   ]
+  },
+  "target": "c",
+  "tier": "good",
+  "title": "Senior/Staff Product Manager, Billing and Insights",
+  "url": "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "company_about": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Harvey&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We're building the operating system for modern healthcare organizations.",
   "blurb": "Owns a product area for chart-review AI end to end, from customer discovery to launch and roadmap.",
   "bucket": "SF / Bay",
@@ -6873,6 +7007,75 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
+  "blurb": "Founding PM for an AI assistant in the Brand Portal and an MCP connector, owning scope, evals and safe rollout of catalog edits.",
+  "bucket": "SF / Bay",
+  "comp": "$220\u2013302K",
+  "company": "faire",
+  "company_display": "Faire",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T21:28:58.309059+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "0-to-1 AI/LLM, human-approval flow",
+    "hi"
+   ],
+   [
+    "SF, Staff, $220-302K",
+    "hi"
+   ],
+   [
+    "Marketplace; no public-good mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "fd00158e4403",
+  "last_seen": "2026-12-18",
+  "location": "San Francisco, CA",
+  "posted": "2026-12-18T15:31:09-05:00",
+  "role10": 3,
+  "role_pts": 17,
+  "score": 33,
+  "score_why": "marketplace sector 14 \u00b7 sector feedback +2 \u00b7 role match 17",
+  "sector": "marketplace",
+  "signals": [
+   "ai",
+   "AI/LLM",
+   "0\u21921"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Faire is a wholesale marketplace connecting independent retailers with brands; this team builds a 0-to-1 AI assistant for brands.",
+   "context": "Faire runs an online wholesale marketplace taking commission and payments revenue from brands and retailers. Venture-backed, based in San Francisco; competes with Amazon Business, Alibaba and Ankorstore.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Founding PM for an AI assistant in the Brand Portal and an MCP connector, owning scope, evals and safe rollout of catalog edits.",
+   "source": "posting",
+   "why": [
+    "0-to-1 AI/LLM, human-approval flow",
+    "SF, Staff, $220-302K",
+    "Marketplace; no public-good mission"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Brand AI Assistant",
+  "url": "https://boards.greenhouse.io/faire/jobs/8993480002?gh_jid=8993480002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fd00158e4403&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20AI%20Assistant",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fd00158e4403&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20AI%20Assistant",
+  "company_about": "Faire runs an online wholesale marketplace taking commission and payments revenue from brands and retailers. Venture-backed, based in San Francisco; competes with Amazon Business, Alibaba and Ankorstore.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Faire&network=%5B%22S%22%5D"
  },
  {
   "about": "Freenome is proud to be an equal-opportunity employer, and we value diversity.",
@@ -8386,6 +8589,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mozilla&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
+  "blurb": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
+  "bucket": "Remote (US)",
+  "comp": "$204\u2013290K",
+  "company": "affirm",
+  "company_display": "Affirm",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T21:28:58.309059+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Staff PM, platform + data; $204-290K",
+    "hi"
+   ],
+   [
+    "Credit-risk data is regulated-adjacent",
+    "hi"
+   ],
+   [
+    "Consumer lending, no public-good mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "28e5ee64d128",
+  "last_seen": "2026-12-18",
+  "location": "Remote US",
+  "posted": "2026-12-18T14:12:18-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 16,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "fintech",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Affirm is a public US fintech offering buy-now-pay-later installment loans at checkout and in its app.",
+   "context": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
+   "context_source": "knowledge",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
+   "source": "posting",
+   "why": [
+    "Staff PM, platform + data; $204-290K",
+    "Credit-risk data is regulated-adjacent",
+    "Consumer lending, no public-good mission"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Open Banking",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
+  "company_about": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Affirm&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
   "bucket": "Remote (US)",
@@ -9297,169 +9565,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Sr Staff Technical PM; posting text unavailable.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "geaerospace",
-  "company_display": "Geaerospace",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Hardware-first aerospace company",
-    "hi"
-   ],
-   [
-    "Remote option, staff level",
-    "hi"
-   ],
-   [
-    "No energy/data axis visible",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "63b88b87dea0",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "W Chester AEROSPACE OH US / Livonia / Remote",
-  "posted": "2026-11-18T21:33:38.228314+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 44,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "technical"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-18T22:59:03.637Z",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "GE Aerospace builds jet engines and aviation systems.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Sr Staff Technical PM; posting text unavailable.",
-   "source": "fallback",
-   "why": [
-    "Hardware-first aerospace company",
-    "Remote option, staff level",
-    "No energy/data axis visible"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr Staff Technical Product Manager",
-  "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/W-Chester-AEROSPACE-OH-US/Sr-Staff-Technical-Product-Manager_R5042647-2",
-  "verified_at": "2026-12-18T06:40:35.907254+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
-  "company_about": "GE Aerospace builds jet engines and aviation systems.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Geaerospace&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re scaling fast and defining a new category in real time.",
-  "blurb": "Why Harvey At Harvey, we\u2019re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we\u2019re reshaping how critical knowledge work gets done for decades to come.",
-  "bucket": "SF / Bay",
-  "comp": "$177.7K \u2013 $244.3K",
-  "company": "harvey",
-  "company_display": "Harvey",
-  "company_line": "Lenny 100; legal AI; big PM hiring wave",
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-18T18:18:28.021681+00:00",
-  "fit_tags": [
-   [
-    "ai",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "hidden": false,
-  "id": "3650b9ce5e49",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco",
-  "posted": "2026-12-18T17:11:06.529000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 41,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 target company +4",
-  "sector": "ai",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": "c",
-  "tier": "other",
-  "title": "Senior/Staff Product Manager, Billing and Insights",
-  "url": "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
-  "company_about": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Harvey&network=%5B%22S%22%5D"
- },
- {
-  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "blurb": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "bucket": "Remote (US)",
-  "comp": "$265K \u2013 $331K",
-  "company": "headway",
-  "company_display": "Headway",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-18T18:18:28.021681+00:00",
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "d8f080963e7d",
-  "last_seen": "2026-12-18",
-  "location": "Remote",
-  "posted": "2026-12-18T16:56:09.593000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 41,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "health",
-  "signals": [
-   "compliance"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Prescribers",
-  "url": "https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d8f080963e7d&co=Headway&ti=Staff%20Product%20Manager%2C%20Prescribers",
-  "company_about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
- },
- {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
   "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
   "bucket": "Remote (US)",
@@ -10204,75 +10309,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Adobe&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Principal Technical PM for a User Terminal; likely hardware product.",
-  "bucket": "Seattle",
-  "comp": null,
-  "company": "blueorigin",
-  "company_display": "Blueorigin",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T21:31:46.026983+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Seattle fits location",
-    "hi"
-   ],
-   [
-    "Hardware-first, dealbreaker-ish",
-    "hi"
-   ],
-   [
-    "No data-platform axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7b93e224156b",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "Greater Seattle Area / Cupertino, CA",
-  "posted": "2026-11-18T21:32:22.082950+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 36,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [
-   "technical"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-12-01T15:58:57.869046+00:00",
-  "summary": {
-   "at": "2026-11-18T23:47:18Z",
-   "company": "Blue Origin builds rockets and space systems.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal Technical PM for a User Terminal; likely hardware product.",
-   "source": "fallback",
-   "why": [
-    "Seattle fits location",
-    "Hardware-first, dealbreaker-ish",
-    "No data-platform axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Technical Product Manager - User Terminal",
-  "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Principal-Technical-Product-Manager---User-Terminal_R75993-1",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7b93e224156b&co=Blueorigin&ti=Principal%20Technical%20Product%20Manager%20-%20User%20Terminal",
-  "company_about": "Blue Origin builds rockets and space systems.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Blueorigin&network=%5B%22S%22%5D"
- },
- {
   "about": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
   "blurb": "Acts as GM for the kids and family business: sign-up, family accounts, parental controls and revenue.",
   "bucket": "Seattle",
@@ -11015,61 +11051,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=095df68c40d2&co=Smartsheet&ti=Senior%20Product%20Manager%2C%20Field%20Systems%20%28Salesforce%29",
   "company_about": "Smartsheet makes work-management software; this team covers Salesforce-based field systems (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Smartsheet&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
-  "blurb": "We\u2019re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours.",
-  "bucket": "SF / Bay",
-  "comp": "$220\u2013302K",
-  "company": "faire",
-  "company_display": "Faire",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-18T21:28:58.309059+00:00",
-  "fit_tags": [
-   [
-    "marketplace",
-    "mid"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "0\u21921",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "fd00158e4403",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco, CA",
-  "posted": "2026-12-18T15:31:09-05:00",
-  "role10": 3,
-  "role_pts": 17,
-  "score": 33,
-  "score_why": "marketplace sector 14 \u00b7 sector feedback +2 \u00b7 role match 17",
-  "sector": "marketplace",
-  "signals": [
-   "ai",
-   "AI/LLM",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Brand AI Assistant",
-  "url": "https://boards.greenhouse.io/faire/jobs/8993480002?gh_jid=8993480002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fd00158e4403&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20AI%20Assistant",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fd00158e4403&co=Faire&ti=Staff%20Product%20Manager%2C%20Brand%20AI%20Assistant",
-  "company_about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Faire&network=%5B%22S%22%5D"
  },
  {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
@@ -12922,7 +12903,7 @@
  },
  {
   "about": "",
-  "blurb": "Product",
+  "blurb": "Likely owns product integrations with third-party systems, but the posting text was unavailable.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "hi-rasmus",
@@ -12933,12 +12914,20 @@
   "first_seen": "2026-12-18T21:28:58.309059+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "integrations",
-    "mid"
+    "Senior PM, remote US",
+    "hi"
+   ],
+   [
+    "Sector and comp unknown",
+    "hi"
+   ],
+   [
+    "Could not read posting",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -12955,14 +12944,28 @@
    "integrations"
   ],
   "source": "wwr",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Hi Rasmus is a company hiring a remote Senior PM for integrations (unclear)",
+   "context": "Posting text could not be retrieved; the listing came via We Work Remotely and the company line is empty. Nothing else is known about what it does (unclear).",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Likely owns product integrations with third-party systems, but the posting text was unavailable.",
+   "source": "fallback",
+   "why": [
+    "Senior PM, remote US",
+    "Sector and comp unknown",
+    "Could not read posting"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager, Integrations",
   "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fb381d5e26b0&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Integrations",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fb381d5e26b0&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Integrations",
-  "company_about": "",
+  "company_about": "Posting text could not be retrieved; the listing came via We Work Remotely and the company line is empty. Nothing else is known about what it does (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Hi+Rasmus&network=%5B%22S%22%5D"
  },
  {
@@ -13031,47 +13034,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager - Order Quality",
-  "company": "instacart",
-  "location": "United States - Remote",
-  "url": "https://instacart.careers/job/?gh_jid=8499294",
-  "posted": "2026-12-17T15:17:58-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$184\u2013233K",
-  "bucket": "Remote (US)",
-  "sector": "marketplace",
-  "blurb": "Owns new ad formats and non-endemic advertiser bets, partnered with sales.",
-  "role_pts": 4,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-18T21:30:02.149242+00:00",
-  "last_seen": "2026-12-18",
-  "company_display": "Instacart",
   "about": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more \u2026",
-  "signals": [
-   "AI/LLM"
-  ],
-  "id": "7ca467317532",
-  "score": 20,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns new ad formats and non-endemic advertiser bets, partnered with sales.",
+  "bucket": "Remote (US)",
+  "comp": "$184\u2013233K",
+  "company": "instacart",
+  "company_display": "Instacart",
   "company_line": null,
-  "score_why": "marketplace sector 14 \u00b7 sector feedback +2 \u00b7 role match 4",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Instacart is a grocery delivery marketplace with a retail media ads business.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns new ad formats and non-endemic advertiser bets, partnered with sales.",
-   "source": "posting",
-   "why": [
-    "Ad formats, no data axis",
-    "0-to-1 bets but revenue-driven",
-    "Remote US; $158-200K"
-   ]
-  },
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-18T21:30:02.149242+00:00",
   "fit_tags": [
    [
     "fit 2/10",
@@ -13090,6 +13062,37 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "7ca467317532",
+  "last_seen": "2026-12-18",
+  "location": "United States - Remote",
+  "posted": "2026-12-17T15:17:58-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 20,
+  "score_why": "marketplace sector 14 \u00b7 sector feedback +2 \u00b7 role match 4",
+  "sector": "marketplace",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Instacart is a grocery delivery marketplace with a retail media ads business.",
+   "fit": 2,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns new ad formats and non-endemic advertiser bets, partnered with sales.",
+   "source": "posting",
+   "why": [
+    "Ad formats, no data axis",
+    "0-to-1 bets but revenue-driven",
+    "Remote US; $158-200K"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager - Order Quality",
+  "url": "https://instacart.careers/job/?gh_jid=8499294",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7ca467317532&co=Instacart&ti=Senior%20Product%20Manager%20-%20Order%20Quality",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7ca467317532&co=Instacart&ti=Senior%20Product%20Manager%20-%20Order%20Quality",
   "company_about": "Instacart is a grocery delivery marketplace with a retail media ads business.",
@@ -13673,49 +13676,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
   "company_about": "Outreach sells subscriptions to sales organizations for prospecting, conversation intelligence and forecasting. It competes with Salesloft, Gong and Clari.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Outreach&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
-  "blurb": "About the role Open Banking at Affirm powers access to financial data used in credit, risk, and payments. As a Staff Product Manager, you will create experiences and own the platform that helps customers connect and leverage their financial data to enrich \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$204\u2013290K",
-  "company": "affirm",
-  "company_display": "Affirm",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-18T21:28:58.309059+00:00",
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "hidden": false,
-  "id": "28e5ee64d128",
-  "last_seen": "2026-12-18",
-  "location": "Remote US",
-  "posted": "2026-12-18T14:12:18-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 16,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "fintech",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Open Banking",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
-  "company_about": "Buy now pay later without the fees. Flexible payment options with longer plans, lower payments, and no fees. Pay in 4 interest-free or get more time and see your total cost \u2026",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Affirm&network=%5B%22S%22%5D"
  },
  {
   "about": "",
