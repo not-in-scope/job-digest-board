@@ -2600,7 +2600,7 @@
   "about": "",
   "blurb": "Owns GPU fleet management: provisioning, validation, health monitoring and repair, growing into the inference compute platform.",
   "bucket": "SF / Bay",
-  "comp": null,
+  "comp": "$260K",
   "company": "togetherai",
   "company_display": "Together AI",
   "company_line": "AI cloud infra (Lenny 100)",
@@ -8254,6 +8254,74 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Netboxlabs&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
+  "blurb": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
+  "bucket": "Remote (US)",
+  "comp": "$204\u2013290K",
+  "company": "affirm",
+  "company_display": "Affirm",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-18T21:28:58.309059+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Staff PM, platform + data; $204-290K",
+    "hi"
+   ],
+   [
+    "Credit-risk data is regulated-adjacent",
+    "hi"
+   ],
+   [
+    "Consumer lending, no public-good mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "28e5ee64d128",
+  "last_seen": "2026-12-18",
+  "location": "Remote US",
+  "posted": "2026-12-18T14:12:18-05:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 24,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Affirm is a public US fintech offering buy-now-pay-later installment loans at checkout and in its app.",
+   "context": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
+   "context_source": "knowledge",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
+   "source": "posting",
+   "why": [
+    "Staff PM, platform + data; $204-290K",
+    "Credit-risk data is regulated-adjacent",
+    "Consumer lending, no public-good mission"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Open Banking",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-18T22:30:58.311Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
+  "company_about": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Affirm&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Principal PM setting direction for large government product initiatives, plus advisory work.",
   "bucket": "Remote (US)",
@@ -8518,71 +8586,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4a054639022c&co=Mozilla&ti=Staff%20Product%20Manager%2C%20Agentic%20Browsing",
   "company_about": "Mozilla builds Firefox and related privacy-focused products; revenue comes mainly from search-engine placement deals, notably with Google. It competes with Chrome, Safari, Edge and AI-first browsers. Its nonprofit ownership underpins a public-interest mission.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mozilla&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
-  "blurb": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
-  "bucket": "Remote (US)",
-  "comp": "$204\u2013290K",
-  "company": "affirm",
-  "company_display": "Affirm",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-18T21:28:58.309059+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Staff PM, platform + data; $204-290K",
-    "hi"
-   ],
-   [
-    "Credit-risk data is regulated-adjacent",
-    "hi"
-   ],
-   [
-    "Consumer lending, no public-good mission",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "28e5ee64d128",
-  "last_seen": "2026-12-18",
-  "location": "Remote US",
-  "posted": "2026-12-18T14:12:18-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 16,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "fintech",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-18T21:33:21Z",
-   "company": "Affirm is a public US fintech offering buy-now-pay-later installment loans at checkout and in its app.",
-   "context": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
-   "context_source": "knowledge",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Open Banking platform that lets customers link bank accounts and feeds financial data into credit, risk and payments.",
-   "source": "posting",
-   "why": [
-    "Staff PM, platform + data; $204-290K",
-    "Credit-risk data is regulated-adjacent",
-    "Consumer lending, no public-good mission"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Open Banking",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28e5ee64d128&co=Affirm&ti=Staff%20Product%20Manager%2C%20Open%20Banking",
-  "company_about": "Affirm earns interchange, merchant fees and interest on installment loans it funds or sells to capital partners. It serves consumers and retailers and competes with Klarna, Afterpay and PayPal Pay Later.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Affirm&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9569,7 +9572,7 @@
   "about": "We're trusted by more than 12,000 companies worldwide, including Bolt, GoCardless, and Fabletics, and we're tackling the 7 hours of lost productivity per employee each week, a \u2026",
   "blurb": "Data product partner for Spend: shapes the data roadmap, defines metrics, and routes work to data crafts. A partner role, not a classic PM.",
   "bucket": "Remote (US)",
-  "comp": null,
+  "comp": "\u20ac61.5K \u2013 \u20ac78K",
   "company": "perk",
   "company_display": "Perk",
   "company_line": null,
@@ -9641,7 +9644,7 @@
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
   "blurb": "Owns consumer-side weight, hormone and GLP-1 care journeys end to end, execution-heavy.",
   "bucket": "SF / Bay",
-  "comp": null,
+  "comp": "$187\u2013220K",
   "company": "mavenclinic",
   "company_display": "Maven Clinic",
   "company_line": null,
@@ -11116,132 +11119,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=34f04cc4466f&co=Vetcove&ti=Senior%20Product%20Manager",
   "company_about": "Vetcove runs a veterinary procurement marketplace, e-commerce and practice management; YC-backed.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Vetcove&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is a company driven by invention and continuous change - we are constantly reimagining our industries, building new products, and refining how we operate.",
-  "blurb": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Consumer ops, no data axis",
-    "hi"
-   ],
-   [
-    "Onsite Mountain View, not SF",
-    "hi"
-   ],
-   [
-    "$224-272K base is on target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4dfbe2069118",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T18:02:24-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 32,
-  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns courier app v2: onboarding, scheduling, payments and support flows for delivery couriers.",
-   "source": "posting",
-   "why": [
-    "Consumer ops, no data axis",
-    "Onsite Mountain View, not SF",
-    "$224-272K base is on target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Courier Lifecycle",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950640002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4dfbe2069118&co=Atoms&ti=Product%20Manager%2C%20Courier%20Lifecycle",
-  "company_about": "Picnic, the Atoms food brand, delivers packed restaurant lunches to offices.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
- },
- {
-  "about": "Atoms is building the machines that power the next era of progress.",
-  "blurb": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-  "bucket": "SF / Bay",
-  "comp": "$224\u2013272K",
-  "company": "cssmerge",
-  "company_display": "Atoms",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Likely onsite, Peninsula-area",
-    "hi"
-   ],
-   [
-    "No mission or regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "55a0b2c46bb4",
-  "last_seen": "2026-12-18",
-  "location": "San Francisco, CA",
-  "posted": "2026-11-18T17:26:06-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 32,
-  "score_why": "iot sector 24 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "iot",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the eater ordering experience: checkout, discovery, repeat ordering, personalization.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "Likely onsite, Peninsula-area",
-    "No mission or regulated data"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Product Manager, Marketplace and Eater Experience",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950641002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=55a0b2c46bb4&co=Atoms&ti=Product%20Manager%2C%20Marketplace%20and%20Eater%20Experience",
-  "company_about": "Picnic, the Atoms consumer food brand, delivers office lunches; grew 6x last year.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Atoms&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -14729,7 +14606,7 @@
   "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
   "blurb": "Owns the ads bidding product that gives brands control over spend and placement on Faire.",
   "bucket": "SF / Bay",
-  "comp": null,
+  "comp": "$220K",
   "company": "faire",
   "company_display": "Faire",
   "company_line": null,
