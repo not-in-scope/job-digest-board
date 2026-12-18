@@ -13210,6 +13210,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager - AI Services",
+  "company": "cdw",
+  "location": "Remote (US Only)",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+  "posted": "2026-12-17T14:00:07+00:00",
+  "source": "remoteok",
+  "company_name": "CDW",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T14:04:52.516111+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "CDW",
+  "about": "",
+  "signals": [
+   "ai"
+  ],
+  "id": "ef5dacaa417d",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ef5dacaa417d&co=CDW&ti=Senior%20Product%20Manager%20-%20AI%20Services",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ef5dacaa417d&co=CDW&ti=Senior%20Product%20Manager%20-%20AI%20Services",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=CDW&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Lead product for AI agents at LawnStarter; posting text unavailable, so scope is unclear.",
   "bucket": "Remote (US)",
