@@ -1,0 +1,803 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Digest · Jennifer</title><style>
+body{margin:0;padding:28px 20px;background:#F3F6F8;font-family:'Segoe UI',system-ui,sans-serif;color:#22303C}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font-size:22px;margin:0;color:#16232E}
+.stamp{font-family:Consolas,monospace;font-size:12px;color:#5A6B7A}
+.head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}
+.tile{background:#fff;border:1px solid #E4EAEF;border-radius:8px;padding:12px 14px}
+.tile .n{font-size:24px;font-weight:650;color:#16232E}
+.tile.hot .n{color:#0E6E5C}
+.tile .l{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5A6B7A;margin-top:2px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+input[type=search]{flex:1 1 200px;border:1px solid #D8E0E6;border-radius:6px;padding:7px 12px;font-size:13px}
+.chip{border:1px solid #D8E0E6;border-radius:999px;padding:5px 14px;font-size:13px;color:#33424F;background:#fff;cursor:pointer}
+.chip.on{background:#0E6E5C;border-color:#0E6E5C;color:#fff}
+.chip.net.on{background:#8A6116;border-color:#8A6116}
+.tblwrap{overflow-x:auto;border:1px solid #E4EAEF;border-radius:8px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:13px}
+th{text-align:left;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#5A6B7A;background:#F5F8FA;padding:9px 12px;border-bottom:1px solid #E4EAEF;white-space:nowrap}
+td{padding:9px 12px;border-bottom:1px solid #F0F3F6;vertical-align:top;white-space:nowrap}
+td.role{white-space:normal;min-width:260px}
+td.role a{color:#0E6E5C;font-weight:600;text-decoration:none}
+.blurb{font-size:11px;color:#66757F;margin-top:3px;line-height:1.4;max-width:52ch}
+.about{font-size:11px;color:#5A6B7A;margin-top:2px;max-width:52ch}
+.w{display:inline-block;margin:3px 5px 0 0;padding:0 6px;border-radius:999px;font-size:10px;background:#F1F4F6;color:#6B7A87}
+.w.hi{background:#E9F6F1;color:#0E6E5C;font-weight:700}
+.w.mid{background:#EEF3F7;color:#3F5566}
+.w.amber{background:#FBF3E4;color:#8A6116;font-weight:700}
+.w.dim{color:#9AA6B0}
+.li2{font-size:10px;color:#8896A2;text-decoration:none;margin-left:6px}
+.fb{font-size:11px;margin-top:3px}.fb a{margin-right:8px;color:#8896A2;text-decoration:none}
+.fb.done{color:#0E6E5C;font-weight:600}tr.dim{opacity:.45}
+.badge{display:inline-block;margin-left:7px;padding:1px 7px;border-radius:4px;background:#0E6E5C;color:#fff;font-size:10px;font-weight:700}
+.tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;font-size:10px;font-weight:700;background:#FBF3E4;color:#8A6116}
+.pill{display:inline-block;min-width:34px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:12px}
+.pill.s{background:#E9F6F1;color:#0E6E5C}
+.pill.g{background:#F5F8FA;color:#33424F;border:1px solid #E4EAEF}
+.pill.o{background:#F5F8FA;color:#A5B1BB}
+.mono{font-family:Consolas,monospace;font-size:12px;color:#5A6B7A}
+.tag.rm{background:#E9F6F1;color:#0E6E5C}
+.tag.tg{background:#FDF3E7;color:#9A5B13}
+.cline{font-size:12px;color:#9A5B13;margin-top:2px}
+th[data-sort]{cursor:pointer;user-select:none;text-decoration:underline dotted}
+.searches{margin-top:22px;background:#fff;border:1px solid #E4EAEF;border-radius:8px;padding:14px 18px}
+.searches h2{font-size:13px;margin:0 0 10px;color:#16232E}
+.shint{font-weight:400;color:#8896A2;font-size:11px}
+.srow{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;padding:4px 0;font-size:12px}
+.slabel{min-width:210px;color:#33424F;font-weight:600}
+.srow a{color:#0E6E5C;text-decoration:none;border:1px solid #E4EAEF;border-radius:4px;padding:2px 8px}
+.na{color:#A5B1BB}
+.pill.q{background:#F5F8FA;color:#33424F;border:1px solid #E4EAEF;min-width:0}
+.pill.q.interested{background:#FBF3E4;color:#8A6116;border-color:#EAD9B0}
+.pill.q.applied{background:#E9F6F1;color:#0E6E5C;border-color:#CDE9DD}
+.pill.q.heard{background:#0E6E5C;color:#fff;border-color:#0E6E5C}
+.pill.q.rejected{color:#A5B1BB}
+#queue{margin-bottom:18px}#queue table{min-width:0}
+.acts a.qb{display:inline-block;margin-right:6px;padding:2px 9px;border:1px solid #D8E0E6;border-radius:999px;font-size:11px;color:#33424F;text-decoration:none;background:#fff}
+.acts a.qb.prep{border-color:#0E6E5C;color:#0E6E5C}.acts a.qb.done{opacity:.6;pointer-events:none}
+</style></head>
+<body><div class="wrap">
+<div class="head"><h1>Job Digest · Jennifer</h1>
+<div class="stamp">updated Fri Dec 18, 01:28 PM · 2 boards unreachable</div></div>
+<div class="tiles">
+<div class="tile hot"><div class="n">0</div><div class="l">New (48h)</div></div>
+<div class="tile"><div class="n">0</div><div class="l">★ Network</div></div>
+<div class="tile"><div class="n">4</div><div class="l">Strong fit</div></div>
+<div class="tile"><div class="n">10</div><div class="l">Open matches</div></div>
+<div class="tile"><div class="n" id="qcount">0</div><div class="l">Queue</div></div>
+</div>
+
+<div class="filters">
+<input type="search" id="q" placeholder="Search title or company…">
+<span class="chip on" data-group="tier" data-val="All">All</span>
+<span class="chip net" data-group="tier" data-val="Network">★ Network</span>
+<span class="chip" data-group="tier" data-val="Strong">Strong</span>
+<span class="chip" data-group="tier" data-val="Good">Good</span>
+<span class="chip on" data-group="loc" data-val="All">All locations</span>
+<span class="chip" data-group="loc" data-val="Remote (US)">Remote</span>
+<span class="chip" data-group="loc" data-val="San Francisco">San Francisco</span>
+<span class="chip" data-group="loc" data-val="East Bay">East Bay</span>
+<span class="chip on" data-group="sort" data-val="rank">Best fit</span>
+<span class="chip" data-group="sort" data-val="posted">Most recent</span>
+<span class="mono"><span id="count">0</span> shown · <a id="skipped" href="#"></a></span>
+</div>
+<div class="tblwrap"><table>
+<thead><tr><th data-sort="rank" data-label="Fit">Fit</th><th>Role</th><th>Company</th><th>Location</th>
+<th>Comp</th><th>Source</th><th data-sort="posted" data-label="Posted">Posted</th></tr></thead>
+<tbody></tbody></table></div>
+<div class="searches"><h2>Full-market manual search <span class="shint">(beyond the watched boards — engine × recency, Brian’s-style)</span></h2><div class="srow"><span class="slabel">Manual watch (unpollable boards)</span><a href="https://careers.johnmuirhealth.com/search-jobs/oncology">John Muir Health</a><a href="https://www.alamedahealthsystem.org/careers/">Alameda Health System</a><a href="https://www.governmentjobs.com/careers/contracosta?keywords=nurse">Contra Costa Health</a><a href="https://epic-care.com/careers/">Epic Care</a><a href="https://recruiting.paylocity.com/recruiting/jobs/All/6e012b8f-cb05-4bed-aef4-04c30ee2da3b/Bass-Medical-Group">BASS Medical Group</a><a href="https://www.color.com/careers">Color Health</a><a href="https://reimaginecare.applytojob.com/apply">Reimagine Care</a><a href="https://guardanthealth.com/careers/jobs/">Guardant Health</a><a href="https://www.linkedin.com/jobs/search/?keywords=%22oncology%20nurse%20navigator%22&f_TPR=r86400&location=San%20Francisco%20Bay%20Area">LinkedIn: oncology nurse navigator, SF Bay, 24h</a></div><div class="srow"><span class="slabel">Oncology Nurse Navigator</span><a href="https://www.google.com/search?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:d">G 24h</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=d">DDG 24h</a><a href="https://www.google.com/search?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:w">G week</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=w">DDG week</a><a href="https://www.google.com/search?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:m">G month</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Navigator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=m">DDG month</a></div><div class="srow"><span class="slabel">Oncology Research Nurse</span><a href="https://www.google.com/search?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:d">G 24h</a><a href="https://duckduckgo.com/?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=d">DDG 24h</a><a href="https://www.google.com/search?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:w">G week</a><a href="https://duckduckgo.com/?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=w">DDG week</a><a href="https://www.google.com/search?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:m">G month</a><a href="https://duckduckgo.com/?q=%22Oncology+Research+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=m">DDG month</a></div><div class="srow"><span class="slabel">Oncology Triage Nurse</span><a href="https://www.google.com/search?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:d">G 24h</a><a href="https://duckduckgo.com/?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=d">DDG 24h</a><a href="https://www.google.com/search?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:w">G week</a><a href="https://duckduckgo.com/?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=w">DDG week</a><a href="https://www.google.com/search?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:m">G month</a><a href="https://duckduckgo.com/?q=%22Oncology+Triage+Nurse%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=m">DDG month</a></div><div class="srow"><span class="slabel">Oncology Nurse Educator</span><a href="https://www.google.com/search?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:d">G 24h</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=d">DDG 24h</a><a href="https://www.google.com/search?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:w">G week</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=w">DDG week</a><a href="https://www.google.com/search?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&tbs=qdr:m">G month</a><a href="https://duckduckgo.com/?q=%22Oncology+Nurse+Educator%22+%28%22san+francisco%22+OR+oakland+OR+%22east+bay%22+OR+remote%29+jobs&df=m">DDG month</a></div></div>
+</div><script>const JOBS=[
+ {
+  "title": "Oncology Triage Nurse (8:30AM - 5PM EST Shift)",
+  "company": "thyme-care",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/thyme-care/5d5193b8-0821-4039-a4d2-d0f047c47ef4",
+  "posted": "2026-10-14T14:37:42.057000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "navigator or triage role",
+  "blurb": "As a Thyme Care Oncology Nurse Navigator, you'll be a vital clinical resource for our members and their care network, offering triage, support, and education during their cancer journey via phone, email, and video communication. Under the guidance of our \u2026",
+  "role_pts": 38,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Thyme Care",
+  "about": "OUR MISSION Imagine building a better healthcare journey for cancer patients, where individuals and their loved ones feel seen, supported, and heard by their care team \u2013 both in \u2026",
+  "signals": [
+   "triage",
+   "navigation",
+   "outpatient",
+   "OCN",
+   "full-time"
+  ],
+  "id": "0d4ec3227ce3",
+  "score": 78,
+  "role10": 8,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "navigator or triage role sector 40 \u00b7 role match 38",
+  "summary": null,
+  "fit_tags": [
+   [
+    "navigator or triage role",
+    "hi"
+   ],
+   [
+    "triage",
+    "hi"
+   ],
+   [
+    "navigation",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "OCN",
+    "mid"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0d4ec3227ce3&co=Thyme%20Care&ti=Oncology%20Triage%20Nurse%20%288%3A30AM%20-%205PM%20EST%20Shift%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0d4ec3227ce3&co=Thyme%20Care&ti=Oncology%20Triage%20Nurse%20%288%3A30AM%20-%205PM%20EST%20Shift%29",
+  "company_about": "Thyme Care enhances the cancer journey with expert oncology navigation and an oncology care team, partnering to improve access, outcomes, and costs.",
+  "li2": ""
+ },
+ {
+  "title": "Palliative Oncology Nurse Navigator (11:30am - 8:00pm EST)",
+  "company": "thyme-care",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/thyme-care/ea304c7e-8180-4c7c-ba34-ef4d0438cd9e",
+  "posted": "2026-10-07T21:01:54.556000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "navigator or triage role",
+  "blurb": "YOUR ROLE As a Thyme Care Palliative Care Nurse Navigator, you'll be a vital clinical resource for our members with serious illness and their care network, conducting conversations about goals and values, advance care planning, and palliative care via phone \u2026",
+  "role_pts": 30,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Thyme Care",
+  "about": "OUR MISSION We exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them.",
+  "signals": [
+   "navigator",
+   "navigation",
+   "outpatient",
+   "OCN",
+   "full-time"
+  ],
+  "id": "2b11ff1501ba",
+  "score": 70,
+  "role10": 6,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "navigator or triage role sector 40 \u00b7 role match 30",
+  "summary": null,
+  "fit_tags": [
+   [
+    "navigator or triage role",
+    "hi"
+   ],
+   [
+    "navigator",
+    "mid"
+   ],
+   [
+    "navigation",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "OCN",
+    "mid"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=2b11ff1501ba&co=Thyme%20Care&ti=Palliative%20Oncology%20Nurse%20Navigator%20%2811%3A30am%20-%208%3A00pm%20EST%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=2b11ff1501ba&co=Thyme%20Care&ti=Palliative%20Oncology%20Nurse%20Navigator%20%2811%3A30am%20-%208%3A00pm%20EST%29",
+  "company_about": "Thyme Care enhances the cancer journey with expert oncology navigation and an oncology care team, partnering to improve access, outcomes, and costs.",
+  "li2": ""
+ },
+ {
+  "title": "Palliative Oncology Nurse Navigator (8:30am - 5:00pm EST)",
+  "company": "thyme-care",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/thyme-care/c255230d-e195-4f26-822e-e12526a2c778",
+  "posted": "2026-10-05T18:44:39.275000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "navigator or triage role",
+  "blurb": "YOUR ROLE As a Thyme Care Palliative Care Nurse Navigator, you'll be a vital clinical resource for our members with serious illness and their care network, conducting conversations about goals and values, advance care planning, and palliative care via phone \u2026",
+  "role_pts": 30,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Thyme Care",
+  "about": "OUR MISSION We exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them.",
+  "signals": [
+   "navigator",
+   "navigation",
+   "outpatient",
+   "OCN",
+   "full-time"
+  ],
+  "id": "cc807972a103",
+  "score": 70,
+  "role10": 6,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "navigator or triage role sector 40 \u00b7 role match 30",
+  "summary": null,
+  "fit_tags": [
+   [
+    "navigator or triage role",
+    "hi"
+   ],
+   [
+    "navigator",
+    "mid"
+   ],
+   [
+    "navigation",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "OCN",
+    "mid"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cc807972a103&co=Thyme%20Care&ti=Palliative%20Oncology%20Nurse%20Navigator%20%288%3A30am%20-%205%3A00pm%20EST%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cc807972a103&co=Thyme%20Care&ti=Palliative%20Oncology%20Nurse%20Navigator%20%288%3A30am%20-%205%3A00pm%20EST%29",
+  "company_about": "Thyme Care enhances the cancer journey with expert oncology navigation and an oncology care team, partnering to improve access, outcomes, and costs.",
+  "li2": ""
+ },
+ {
+  "title": "Oncology Nurse Team Lead",
+  "company": "thyme-care",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/thyme-care/20483de1-db58-48e0-a0c3-c9df22a55f00",
+  "posted": "2026-12-14T15:33:50.475000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$105\u2013116K",
+  "bucket": "Remote (US)",
+  "sector": "navigator or triage role",
+  "blurb": "WHAT YOU\u2019LL DO As an Oncology Nurse Team Lead, you will oversee and manage one or more of our frontline nurse teams, ensuring their ability to deliver the highest standards of clinical care and operational efficiency as they advocate, coach, and provide \u2026",
+  "role_pts": 26,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Thyme Care",
+  "about": "OUR MISSION We exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them.",
+  "signals": [
+   "lead",
+   "navigation",
+   "OCN"
+  ],
+  "id": "16fe51ddab5b",
+  "score": 66,
+  "role10": 5,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "navigator or triage role sector 40 \u00b7 role match 26",
+  "summary": null,
+  "fit_tags": [
+   [
+    "navigator or triage role",
+    "hi"
+   ],
+   [
+    "lead",
+    "mid"
+   ],
+   [
+    "navigation",
+    "hi"
+   ],
+   [
+    "OCN",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=16fe51ddab5b&co=Thyme%20Care&ti=Oncology%20Nurse%20Team%20Lead",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16fe51ddab5b&co=Thyme%20Care&ti=Oncology%20Nurse%20Team%20Lead",
+  "company_about": "Thyme Care enhances the cancer journey with expert oncology navigation and an oncology care team, partnering to improve access, outcomes, and costs.",
+  "li2": ""
+ },
+ {
+  "title": "Staff Nurse II, Radiation Oncology",
+  "company": "jobs.sutterhealth.org",
+  "location": "San Francisco, California, United States of America",
+  "url": "https://jobs.sutterhealth.org/us/en/job/R-135338/Staff-Nurse-II-Radiation-Oncology",
+  "posted": "2026-10-20T00:00:00+00:00",
+  "source": "phenom",
+  "company_name": "",
+  "comp": null,
+  "bucket": "San Francisco",
+  "sector": "clinic role",
+  "blurb": "Key responsibilities include coordinating and evaluating nursing care and supporting patient and family education. Ideal candidates will have recent oncology experience and strong communication skills.",
+  "role_pts": 22,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Sutter Health",
+  "about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "signals": [
+   "radiation",
+   "part-time or per diem",
+   "0.8 FTE"
+  ],
+  "id": "de0e2ad2a85c",
+  "score": 58,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match 22",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "radiation",
+    "mid"
+   ],
+   [
+    "part-time or per diem",
+    "hi"
+   ],
+   [
+    "0.8 FTE",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=de0e2ad2a85c&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Radiation%20Oncology",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=de0e2ad2a85c&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Radiation%20Oncology",
+  "company_about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "li2": ""
+ },
+ {
+  "title": "Registered Nurse - Hematology/Oncology/Blood and Marrow",
+  "company": "iazuqy",
+  "location": "San Francisco, CA, United States",
+  "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12445",
+  "posted": "2026-12-14T00:00:00+00:00",
+  "source": "oracle",
+  "company_name": "",
+  "comp": null,
+  "bucket": "San Francisco",
+  "sector": "clinic role",
+  "blurb": "Carries out legal responsibilities within the scope of the Nurse Practice Act. Accountable to the NURSE SVC SUPV 2 for overall work performance.",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "UCSF Health",
+  "about": "",
+  "signals": [
+   "research",
+   "outpatient",
+   "part-time or per diem",
+   "inpatient"
+  ],
+  "id": "f4ee6c7143ab",
+  "score": 48,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match 12",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "research",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "part-time or per diem",
+    "hi"
+   ],
+   [
+    "inpatient",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f4ee6c7143ab&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Hematology%2FOncology%2FBlood%20and%20Marrow",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f4ee6c7143ab&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Hematology%2FOncology%2FBlood%20and%20Marrow",
+  "company_about": "",
+  "li2": ""
+ },
+ {
+  "title": "Registered Nurse IV, Oncology Hematology",
+  "company": "jobs.sutterhealth.org",
+  "location": "Fremont, California, United States of America",
+  "url": "https://jobs.sutterhealth.org/us/en/job/R-138642/Registered-Nurse-IV-Oncology-Hematology",
+  "posted": "2026-12-04T00:00:00+00:00",
+  "source": "phenom",
+  "company_name": "",
+  "comp": null,
+  "bucket": "East Bay",
+  "sector": "clinic role",
+  "blurb": "Become part of our team by delivering direct and indirect patient care in an oncology hematology setting. Provide comprehensive assessments, develop and implement care plans, and educate patients and families.",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Sutter Health",
+  "about": "",
+  "signals": [
+   "outpatient",
+   "part-time or per diem",
+   "full-time"
+  ],
+  "id": "7fc01bbadc22",
+  "score": 48,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match 12",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "part-time or per diem",
+    "hi"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7fc01bbadc22&co=Sutter%20Health&ti=Registered%20Nurse%20IV%2C%20Oncology%20Hematology",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7fc01bbadc22&co=Sutter%20Health&ti=Registered%20Nurse%20IV%2C%20Oncology%20Hematology",
+  "company_about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "li2": ""
+ },
+ {
+  "title": "Registered Nurse - Radiation Oncology",
+  "company": "iazuqy",
+  "location": "San Francisco, CA, United States / Berkeley, CA, United States",
+  "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11895",
+  "posted": "2026-12-01T00:00:00+00:00",
+  "source": "oracle",
+  "company_name": "",
+  "comp": null,
+  "bucket": "San Francisco",
+  "sector": "clinic role",
+  "blurb": "Specific daily responsibilities include triaging patient calls and lab results, coordinating studies and specialty referrals, notifying Providers of any upcoming orders needed, providing initial and ongoing patient education. Directing the coordination of \u2026",
+  "role_pts": 8,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "UCSF Health",
+  "about": "",
+  "signals": [
+   "radiation",
+   "full-time"
+  ],
+  "id": "dddb71cd0ba5",
+  "score": 44,
+  "role10": 2,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match 8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "radiation",
+    "mid"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dddb71cd0ba5&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Radiation%20Oncology",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dddb71cd0ba5&co=UCSF%20Health&ti=Registered%20Nurse%20-%20Radiation%20Oncology",
+  "company_about": "",
+  "li2": ""
+ },
+ {
+  "title": "Clinical Nurse (RN), Medical Oncology - 8hr Days .90",
+  "company": "careers.stanfordhealthcare.org",
+  "location": "PLEASANTON, California, United States of America / EMERYVILLE, California, United States of America",
+  "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662086/Clinical-Nurse-RN-Medical-Oncology-8hr-Days-90",
+  "posted": "2026-12-08T00:00:00+00:00",
+  "source": "phenom",
+  "company_name": "",
+  "comp": null,
+  "bucket": "East Bay",
+  "sector": "clinic role",
+  "blurb": "The role requires experience in nursing and oncology, with a focus on evidence-based practice and collaboration. Ideal for registered nurses with strong clinical and communication skills.",
+  "role_pts": 4,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Stanford Health Care",
+  "about": "We are recruiting a Clinical Nurse (RN) to provide hands-on care in a medical oncology clinic, supporting patient and family education, and coordinating comprehensive nursing care.",
+  "signals": [
+   "outpatient",
+   "full-time"
+  ],
+  "id": "c27becfbf0ee",
+  "score": 40,
+  "role10": 1,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match 4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "full-time",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c27becfbf0ee&co=Stanford%20Health%20Care&ti=Clinical%20Nurse%20%28RN%29%2C%20Medical%20Oncology%20-%208hr%20Days%20.90",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c27becfbf0ee&co=Stanford%20Health%20Care&ti=Clinical%20Nurse%20%28RN%29%2C%20Medical%20Oncology%20-%208hr%20Days%20.90",
+  "company_about": "We are recruiting a Clinical Nurse (RN) to provide hands-on care in a medical oncology clinic, supporting patient and family education, and coordinating comprehensive nursing care.",
+  "li2": ""
+ },
+ {
+  "title": "Clinical Nurse II - Oncology Complex Care",
+  "company": "jobs.sutterhealth.org",
+  "location": "Oakland, California, United States of America",
+  "url": "https://jobs.sutterhealth.org/us/en/job/R-143364/Clinical-Nurse-II-Oncology-Complex-Care",
+  "posted": "2026-12-15T00:00:00+00:00",
+  "source": "phenom",
+  "company_name": "",
+  "comp": null,
+  "bucket": "East Bay",
+  "sector": "clinic role",
+  "blurb": "We are recruiting a Clinical Nurse II to deliver holistic, patient-centered care in the Oncology Complex Care team. Provide direct and indirect nursing care, develop and implement care plans, and foster collaborative relationships.",
+  "role_pts": -2,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-18T21:28:35.991948+00:00",
+  "last_seen": "2026-12-18",
+  "company_display": "Sutter Health",
+  "about": "We are recruiting a Clinical Nurse II to deliver holistic, patient-centered care in the Oncology Complex Care team.",
+  "signals": [
+   "outpatient",
+   "full-time",
+   "off-hours"
+  ],
+  "id": "4bc998ae81db",
+  "score": 34,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "clinic role sector 36 \u00b7 role match -2",
+  "summary": null,
+  "fit_tags": [
+   [
+    "clinic role",
+    "hi"
+   ],
+   [
+    "outpatient",
+    "hi"
+   ],
+   [
+    "full-time",
+    "mid"
+   ],
+   [
+    "off-hours",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4bc998ae81db&co=Sutter%20Health&ti=Clinical%20Nurse%20II%20-%20Oncology%20Complex%20Care",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4bc998ae81db&co=Sutter%20Health&ti=Clinical%20Nurse%20II%20-%20Oncology%20Complex%20Care",
+  "company_about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "li2": ""
+ }
+];
+const state={q:'',loc:'All',tier:'All',sort:'rank',dir:'desc',skipped:false};
+let VOTES={};try{VOTES=JSON.parse(localStorage.getItem('jd_votes')||'{}')}catch(e){}
+function vote(id,how,url){
+  VOTES[id]=how;try{localStorage.setItem('jd_votes',JSON.stringify(VOTES))}catch(e){}
+  if(how==='up')fetch(url,{mode:'no-cors',credentials:'omit'}).catch(()=>{});
+  render();
+}
+function render(){
+  const now=Date.now();
+  let list=JOBS.filter(j=>{
+    if(VOTES[j.id]==='down'&&!state.skipped)return false;
+    if(state.loc!=='All'&&j.bucket!==state.loc)return false;
+    if(state.tier==='Network'&&j.tier!=='network')return false;
+    if(state.tier==='Strong'&&j.tier!=='strong'&&j.tier!=='network')return false;
+    if(state.tier==='Good'&&j.tier==='other')return false;
+    const q=state.q.toLowerCase();
+    return !q||j.title.toLowerCase().includes(q)||j.company.toLowerCase().includes(q);
+  });
+  if(state.sort==='posted'){
+    list=list.slice().sort((a,b)=>(Date.parse(b.posted)||0)-(Date.parse(a.posted)||0));
+    if(state.dir==='asc')list.reverse();
+  }else if(state.dir==='asc'){
+    list=list.slice().reverse();
+  }
+  document.querySelectorAll('th[data-sort]').forEach(h=>{
+    const on=h.dataset.sort===state.sort;
+    h.textContent=h.dataset.label+(on?(state.dir==='desc'?' \u25be':' \u25b4'):'');
+  });
+  document.querySelectorAll('.chip[data-group=sort]').forEach(c=>c.classList.toggle('on',c.dataset.val===state.sort));
+  const rows=list.map(j=>{
+    const isNew=(now-Date.parse(j.posted))<48*3600*1000;
+    const cls=j.score>=65?'s':(j.score>=45?'g':'o');
+    const tag=j.tier==='network'?'<span class="tag">\u2605 network</span>':'';
+    const rm=j.role10>=8?`<span class="tag rm" title="This job description closely matches your resume — worth applying even outside your usual sectors.">resume match</span>`:'';
+    const tgt=j.target?`<span class="tag tg" title="On your target-company list (tier ${esc(j.target).toUpperCase()}).">\u25ce target</span>`:'';
+    const comp=j.comp?esc(j.comp):'<span class="na">\u2014</span>';
+    const v=VOTES[j.id];
+    const fb=!j.yes?'':v==='up'?'<div class="fb done">\ud83d\udc4d interested \u2713</div>':
+      v==='down'?'<div class="fb done">\u2715 skipped</div>':
+      `<div class="fb"><a href="${att(j.yes)}" data-vote="up" data-id="${att(j.id)}">\ud83d\udc4d interested</a>`+
+      `<a href="${att(j.no)}" data-vote="down" data-id="${att(j.id)}" target="_blank" rel="noopener">\u2715 skip</a></div>`;
+    return `<tr class="${v==='down'?'dim':''}"><td><span class="pill ${cls}" title="${att(j.score_why||'sector weight + title/JD signals + feedback + target boost')}">${j.score}</span></td>`+
+      `<td class="role"><a href="${att(j.url)}">${esc(j.title)}</a>`+
+      `${isNew?'<span class="badge">NEW</span>':''}${tag}${rm}${tgt}`+
+      `${j.company_line?`<div class="cline">\u25ce ${esc(j.company_line)}</div>`:''}`+
+      `${j.company_about?`<div class="about">${esc(j.company_about)}</div>`:''}`+
+      `<div class="blurb">${esc(j.blurb)}</div>`+
+      `<div>${(j.fit_tags||[]).map(t=>`<span class="w ${att(t[1])}">${esc(t[0])}</span>`).join('')}</div>${fb}</td>`+
+      `<td>${esc(j.company_display||cap(j.company))}${j.li2?`<a class="li2" href="${att(j.li2)}" title="2nd-degree connections at this company">2nd\u00b0</a>`:''}</td><td>${esc(j.bucket)}</td><td>${comp}</td>`+
+      `<td class="mono">${esc(j.source)}</td><td class="mono">${ago(j.posted,now)}</td></tr>`;
+  });
+  document.querySelector('tbody').innerHTML=rows.join('')||
+    '<tr><td colspan="7" style="color:#5A6B7A">No matches for this filter.</td></tr>';
+  document.getElementById('count').textContent=rows.length;
+  const nSkip=JOBS.filter(j=>VOTES[j.id]==='down').length;
+  document.getElementById('skipped').textContent=nSkip?`${nSkip} skipped (${state.skipped?'hide':'show'})`:'';
+}
+function esc(s){const d=document.createElement('div');d.textContent=s||'';return d.innerHTML}
+function att(s){return esc(s).replace(/"/g,'&quot;')}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function ago(iso,now){if(!iso)return '\u2014';const h=(now-Date.parse(iso))/3600000;
+  return h<48?`${Math.floor(h)}h ago`:`${Math.floor(h/24)}d ago`}
+document.getElementById('q').addEventListener('input',e=>{state.q=e.target.value;render()});
+document.querySelectorAll('th[data-sort]').forEach(h=>h.addEventListener('click',()=>{
+  const s=h.dataset.sort;
+  if(state.sort===s){state.dir=state.dir==='desc'?'asc':'desc'}
+  else{state.sort=s;state.dir='desc'}
+  render();
+}));
+document.getElementById('skipped').addEventListener('click',e=>{e.preventDefault();state.skipped=!state.skipped;render()});
+document.querySelector('tbody').addEventListener('click',e=>{
+  const a=e.target.closest('a[data-vote]');if(!a)return;
+  if(a.dataset.vote==='up')e.preventDefault();
+  vote(a.dataset.id,a.dataset.vote,a.href);
+});
+document.querySelectorAll('.chip:not([data-group=qtier])').forEach(c=>c.addEventListener('click',()=>{
+  const grp=c.dataset.group;state[grp]=c.dataset.val;
+  if(grp==='sort')state.dir='desc';
+  document.querySelectorAll(`.chip[data-group=${grp}]`).forEach(x=>x.classList.toggle('on',x===c));
+  render();
+}));
+let STATUS={};try{STATUS=JSON.parse(localStorage.getItem('jd_status')||'{}')}catch(e){}
+function saveStatus(){try{localStorage.setItem('jd_status',JSON.stringify(STATUS))}catch(e){}}
+const QACT={interested:['applied','passed'],applied:['heard','rejected','passed'],heard:['rejected','passed'],rejected:[],passed:[]};
+const QLABEL={interested:'interested',applied:'applied',heard:'heard back',rejected:'rejected',passed:'passed'};
+const qEl=document.getElementById('queue');
+function countQueue(){
+  const el=document.getElementById('qcount');if(!el)return;
+  let n=0;document.querySelectorAll('#queue tr[data-id]').forEach(tr=>{if(['interested','applied','heard'].includes(tr.dataset.status))n++});
+  el.textContent=n;
+}
+function paintQueue(tr,st){
+  tr.dataset.status=st;const pill=tr.querySelector('.pill.q');
+  pill.className='pill q '+st;pill.textContent=QLABEL[st]||st;
+  tr.querySelectorAll('a.qb[data-status]').forEach(a=>{if(!(QACT[st]||[]).includes(a.dataset.status))a.remove()});
+  if(st!=='interested')tr.querySelectorAll('a.qb.prep').forEach(a=>a.remove());
+  if(st==='passed'){tr.remove();if(qEl&&!qEl.querySelector('tbody tr'))qEl.style.display='none'}
+}
+function markPrepped(a){a.textContent='Prep \u2713';a.classList.add('done')}
+document.querySelectorAll('#queue tr[data-id]').forEach(tr=>{
+  try{
+    const s=STATUS[tr.dataset.id];if(!s)return;
+    // The pipeline wins once status_at is at least as new as the local click. Otherwise a legal forward move repaints.
+    if(tr.dataset.at&&tr.dataset.at>=s.at){delete STATUS[tr.dataset.id].status;delete STATUS[tr.dataset.id].at;saveStatus()}
+    else if(s.status&&(QACT[tr.dataset.status]||[]).includes(s.status))paintQueue(tr,s.status);
+    if(s.prepped){const p=tr.querySelector('a.qb.prep');if(p)markPrepped(p)}
+  }catch(e){}
+});
+countQueue();
+let QFILTER='all';try{const v=localStorage.getItem('jd_queue_filter');QFILTER=(v==='good')?'good':'all'}catch(e){}
+function applyQueueFilter(){
+  document.querySelectorAll('#queue tr[data-id]').forEach(tr=>{tr.style.display=(QFILTER==='good'&&tr.dataset.tier==='other')?'none':''});
+  document.querySelectorAll('.chip[data-group=qtier]').forEach(c=>c.classList.toggle('on',c.dataset.val===QFILTER));
+}
+document.querySelectorAll('.chip[data-group=qtier]').forEach(c=>c.addEventListener('click',()=>{
+  QFILTER=c.dataset.val;try{localStorage.setItem('jd_queue_filter',QFILTER)}catch(e){}applyQueueFilter();
+}));
+applyQueueFilter();
+if(qEl)qEl.addEventListener('click',e=>{
+  const a=e.target.closest('a.qb');if(!a)return;e.preventDefault();
+  const tr=a.closest('tr');const id=tr.dataset.id;const cur=STATUS[id]||{};
+  if(a.classList.contains('prep')){
+    const cmd=a.dataset.cmd;
+    const done=()=>{markPrepped(a);STATUS[id]={...cur,prepped:true};saveStatus()};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(cmd).then(done,()=>{prompt('Copy this command:',cmd);done()});
+    else{prompt('Copy this command:',cmd);done()}
+    return;
+  }
+  fetch(a.href,{mode:'no-cors',credentials:'omit'}).catch(()=>{});
+  STATUS[id]={...cur,status:a.dataset.status,at:new Date().toISOString()};saveStatus();
+  paintQueue(tr,a.dataset.status);
+  countQueue();
+});
+render();
+</script></body></html>
