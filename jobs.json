@@ -215,7 +215,7 @@
   "company_display": "Samsara",
   "company_line": "Physical-operations IoT data; knows Zack Barnett-Howell + Chase Turay",
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T23:04:49.248128+00:00",
   "fit_tags": [
    [
@@ -1203,77 +1203,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4e96ab7b97ba&co=Crusoe&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
   "company_about": "Crusoe builds data centers and sells GPU cloud compute for AI training and inference, siting capacity near cheap or stranded energy. It competes with CoreWeave, Lambda and the hyperscalers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Crusoe&network=%5B%22S%22%5D"
- },
- {
-  "about": "We are a hybrid team with a 2-3 days in office policy.",
-  "blurb": "Owns AI products (assistants, integrations, workflow automation) and the shared AI capabilities and evals behind them.",
-  "bucket": "Remote (US)",
-  "comp": "$175K \u2013 $190K",
-  "company": "cambio",
-  "company_display": "Cambio",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-18T03:48:19.652673+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Decarbonization mission, building data",
-    "hi"
-   ],
-   [
-    "LLM pipelines/evals match his work",
-    "hi"
-   ],
-   [
-    "Senior, $175-190K; Waterloo/Remote",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7185aa15fe26",
-  "last_seen": "2026-12-18",
-  "liked": true,
-  "location": "Waterloo / Remote",
-  "posted": "2026-11-18T03:04:21.467000+00:00",
-  "role10": 5,
-  "role_pts": 27,
-  "score": 78,
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 27 \u00b7 your \ud83d\udc4d +8",
-  "sector": "energy",
-  "signals": [
-   "ai",
-   "energy",
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-11-18T21:51:26.960Z",
-  "summary": {
-   "at": "2026-11-18T14:46:57Z",
-   "company": "Cambio builds AI software that helps commercial real estate owners improve building performance and decarbonize.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns AI products (assistants, integrations, workflow automation) and the shared AI capabilities and evals behind them.",
-   "source": "posting",
-   "why": [
-    "Decarbonization mission, building data",
-    "LLM pipelines/evals match his work",
-    "Senior, $175-190K; Waterloo/Remote"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Senior Product Manager, AI",
-  "url": "https://jobs.ashbyhq.com/cambio/dfdb0559-954d-4539-a340-159957736ad3",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7185aa15fe26&co=Cambio&ti=Senior%20Product%20Manager%2C%20AI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7185aa15fe26&co=Cambio&ti=Senior%20Product%20Manager%2C%20AI",
-  "company_about": "Cambio builds AI software that helps commercial real estate owners improve building performance and decarbonize.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Cambio&network=%5B%22S%22%5D"
  },
  {
   "about": "Crusoe is on a mission to accelerate the abundance of energy and intelligence .",
@@ -3433,7 +3362,7 @@
   "company_display": "Coinbase",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
@@ -4053,7 +3982,7 @@
   "company_display": "Motive",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T18:35:04.301067+00:00",
   "fit_tags": [
    [
@@ -5265,7 +5194,7 @@
   "tier": "good",
   "title": "Senior Product Manager, AI Physics",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Product-Manager--AI-Physics_JR2021069",
-  "verified_at": "2026-12-10T19:04:37.443135+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=71c2326c1f6a&co=Nvidia&ti=Senior%20Product%20Manager%2C%20AI%20Physics",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=71c2326c1f6a&co=Nvidia&ti=Senior%20Product%20Manager%2C%20AI%20Physics",
   "company_about": "Nvidia is a chip and AI computing company.",
@@ -5477,76 +5406,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c91620faa7c6&co=Wheel&ti=Senior%20Product%20Manager",
   "company_about": "Wheel provides a virtual care platform that enterprise partners use to run telehealth programs.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Wheel&network=%5B%22S%22%5D"
- },
- {
-  "about": "Our mission is to democratize finance for all.",
-  "blurb": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
-  "bucket": "Seattle",
-  "comp": "$150\u2013225K",
-  "company": "robinhood",
-  "company_display": "Robinhood",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T23:13:27.614011+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Bellevue ok, 3 days in office",
-    "hi"
-   ],
-   [
-    "platform + LLM eval, regulated",
-    "hi"
-   ],
-   [
-    "needs dev-platform PM history",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b43a01591d69",
-  "last_seen": "2026-12-18",
-  "liked": true,
-  "location": "Bellevue, WA; Menlo Park, CA",
-  "posted": "2026-11-17T23:23:39-05:00",
-  "role10": 5,
-  "role_pts": 23,
-  "score": 47,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 23 \u00b7 your \ud83d\udc4d +8",
-  "sector": "fintech",
-  "signals": [
-   "ai",
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-25T00:18:35.613Z",
-  "summary": {
-   "at": "2026-11-24T23:47:04Z",
-   "company": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns an internal AI/developer-productivity platform and defines how agents are evaluated.",
-   "source": "posting",
-   "why": [
-    "Bellevue ok, 3 days in office",
-    "platform + LLM eval, regulated",
-    "needs dev-platform PM history"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, AI",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b43a01591d69&co=Robinhood&ti=Staff%20Product%20Manager%2C%20AI",
-  "company_about": "Robinhood: retail brokerage and fintech; this team builds AI models, agents and platforms.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Robinhood&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8801,7 +8660,7 @@
   "company_display": "Horizon3Ai",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T23:04:49.248128+00:00",
   "fit_tags": [
    [
@@ -9699,7 +9558,7 @@
   "tier": "other",
   "title": "Sr Staff Technical Product Manager",
   "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/W-Chester-AEROSPACE-OH-US/Sr-Staff-Technical-Product-Manager_R5042647-2",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=63b88b87dea0&co=Geaerospace&ti=Sr%20Staff%20Technical%20Product%20Manager",
   "company_about": "GE Aerospace builds jet engines and aviation systems.",
@@ -9714,7 +9573,7 @@
   "company_display": "Aledade",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T23:46:20.830209+00:00",
   "fit_tags": [
    [
@@ -10488,7 +10347,7 @@
   "tier": "other",
   "title": "Sr. Product Manager, Customer Journey & Engagement Platform",
   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Sr-Product-Manager--Customer-Journey---Engagement-Platform_R173565",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
   "company_about": "Adobe, large software company; this is its customer journey and engagement platform team (unclear).",
@@ -10937,7 +10796,7 @@
   ],
   "hidden": false,
   "id": "9f442e4cfcbf",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-18",
   "liked": true,
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-11-26T06:02:20+00:00",
@@ -10967,6 +10826,7 @@
   "tier": "other",
   "title": "Senior Product Manager I (Remote Eligible)",
   "url": "https://weworkremotely.com/remote-jobs/smartsheet-senior-product-manager-i-remote-eligible",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9f442e4cfcbf&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%28Remote%20Eligible%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9f442e4cfcbf&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%28Remote%20Eligible%29",
   "company_about": "Work-management software company moving into AI agents; posting gives no size or stage.",
@@ -11033,7 +10893,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-10T19:03:11.189626+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -11070,7 +10930,7 @@
   ],
   "hidden": false,
   "id": "141b0313ef05",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-18",
   "liked": true,
   "location": "Washington - Seattle Campus",
   "posted": "2026-11-24T22:32:03.585902+00:00",
@@ -11100,7 +10960,7 @@
   "tier": "other",
   "title": "Senior Product Manager, Search & Recommendations Quality",
   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Senior-Product-Manager--Search---Recommendations-Quality_R-109927",
-  "verified_at": "2026-12-10T14:46:45.271880+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=141b0313ef05&co=Expedia&ti=Senior%20Product%20Manager%2C%20Search%20%26%20Recommendations%20Quality",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=141b0313ef05&co=Expedia&ti=Senior%20Product%20Manager%2C%20Search%20%26%20Recommendations%20Quality",
   "company_about": "Expedia is a large online travel company; no posting text available.",
@@ -11234,7 +11094,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-10T19:06:36.049889+00:00",
+  "verified_at": "2026-12-18T06:40:35.907254+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -12960,73 +12820,6 @@
  },
  {
   "about": "",
-  "blurb": "Principal PM for Firefly Builder; posting text unavailable.",
-  "bucket": "SF / Bay",
-  "comp": null,
-  "company": "adobe",
-  "company_display": "Adobe",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-23T03:00:12.819339+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Creative AI, no regulated-data axis",
-    "hi"
-   ],
-   [
-    "San Jose/SF location",
-    "hi"
-   ],
-   [
-    "Principal level matches",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "1dd62938c61b",
-  "last_seen": "2026-12-01",
-  "liked": true,
-  "location": "San Jose / San Francisco",
-  "posted": "2026-11-18T03:00:27.201699+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-23T04:46:38.944Z",
-  "summary": {
-   "at": "2026-11-23T14:47:07Z",
-   "company": "Adobe is a large software company; this is the Firefly Builder AI product (details unstated).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for Firefly Builder; posting text unavailable.",
-   "source": "fallback",
-   "why": [
-    "Creative AI, no regulated-data axis",
-    "San Jose/SF location",
-    "Principal level matches"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Firefly Builder",
-  "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Manager--Emerging-Design-Experiences_R170683-1",
-  "verified_at": "2026-12-17T07:21:33.076252+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1dd62938c61b&co=Adobe&ti=Principal%20Product%20Manager%2C%20Firefly%20Builder",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1dd62938c61b&co=Adobe&ti=Principal%20Product%20Manager%2C%20Firefly%20Builder",
-  "company_about": "Adobe is a large software company; this is the Firefly Builder AI product (details unstated).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Adobe&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Owns strategy and roadmap to grow Snap's ads marketplace: new inventory, demand, and monetization models.",
   "bucket": "Seattle",
   "comp": null,
@@ -13167,7 +12960,7 @@
   "company_display": "Headway",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T14:04:39.658418+00:00",
   "fit_tags": [
    [
@@ -13360,7 +13153,7 @@
   "company_display": "Reddit",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-17T23:04:49.248128+00:00",
   "fit_tags": [
    [
@@ -13809,74 +13602,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00b88c1dbd80&co=Roo&ti=Senior%20Product%20Manager%20%28Relief%20to%20Hire%29",
   "company_about": "Roo runs a veterinary staffing and careers marketplace: 30,000+ vet professionals, 10,000+ animal hospitals.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Roo&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Posting text unavailable; the role likely owns product for the Catalyze360 platform (unclear).",
-  "bucket": "SF / Bay",
-  "comp": null,
-  "company": "lilly",
-  "company_display": "Lilly",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-10T19:03:11.189626+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Posting unreadable, little to judge",
-    "hi"
-   ],
-   [
-    "Staff level, SF or Remote US",
-    "hi"
-   ],
-   [
-    "Pharma, regulated-data possible",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "dc76123634da",
-  "last_seen": "2026-12-10",
-  "liked": true,
-  "location": "US, San Francisco CA / US, Remote",
-  "posted": "2026-12-10T19:03:29.865880+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 18,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-12-10T20:05:06.047Z",
-  "summary": {
-   "at": "2026-12-10T23:46:19Z",
-   "company": "Eli Lilly is a large pharmaceutical company; Catalyze360 appears to be its biotech support program (unclear).",
-   "context": "Lilly develops and sells prescription drugs globally. Catalyze360 is, to my knowledge, a Lilly offering that gives early biotechs lab and services access (unclear).",
-   "context_source": "knowledge",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Posting text unavailable; the role likely owns product for the Catalyze360 platform (unclear).",
-   "source": "fallback",
-   "why": [
-    "Posting unreadable, little to judge",
-    "Staff level, SF or Remote US",
-    "Pharma, regulated-data possible"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Catalyze360",
-  "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Staff-Product-Manager--Catalyze360_R-112029",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dc76123634da&co=Lilly&ti=Staff%20Product%20Manager%2C%20Catalyze360",
-  "company_about": "Lilly develops and sells prescription drugs globally. Catalyze360 is, to my knowledge, a Lilly offering that gives early biotechs lab and services access (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lilly&network=%5B%22S%22%5D"
  },
  {
   "about": "",
