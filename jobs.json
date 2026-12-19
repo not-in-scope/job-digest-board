@@ -680,69 +680,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns product requirements for AI safeguards, risk readiness reviews and trusted-access programs.",
-  "bucket": "SF / Bay",
-  "comp": "$347K \u2013 $445K",
-  "company": "openai",
-  "company_display": "OpenAI",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Safety/compliance-style scope",
-    "hi"
-   ],
-   [
-    "SF hybrid 3 days, $347-445K",
-    "hi"
-   ],
-   [
-    "Bio/cyber risk, needs AI-safety depth",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "bf97a13d481b",
-  "last_seen": "2026-12-19",
-  "location": "San Francisco / Remote",
-  "posted": "2026-11-19T18:32:37.856000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 42,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "OpenAI's Frontier Risks Safety team sets safety requirements for frontier model launches.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product requirements for AI safeguards, risk readiness reviews and trusted-access programs.",
-   "source": "posting",
-   "why": [
-    "Safety/compliance-style scope",
-    "SF hybrid 3 days, $347-445K",
-    "Bio/cyber risk, needs AI-safety depth"
-   ]
-  },
-  "target": "b",
-  "tier": "network",
-  "title": "Product Manager, Frontier Risks Safety",
-  "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bf97a13d481b&co=OpenAI&ti=Product%20Manager%2C%20Frontier%20Risks%20Safety",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bf97a13d481b&co=OpenAI&ti=Product%20Manager%2C%20Frontier%20Risks%20Safety",
-  "company_about": "OpenAI's Frontier Risks Safety team sets safety requirements for frontier model launches.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
- },
- {
   "about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers.",
   "blurb": "Own the next-gen corporate ordering and reporting platform covering 25%+ of fresh food ordered in the US.",
   "bucket": "Remote (US)",
@@ -5687,71 +5624,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Akasa&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns roadmap and productization for 1-2 areas: spacecraft platform, data path, on-board compute, or instruments.",
-  "bucket": "Remote (US)",
-  "comp": "$182\u2013260K",
-  "company": "muonspace",
-  "company_display": "Muon Space",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-15T23:04:36.297084+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Staff IC, remote US, $182-260K",
-    "hi"
-   ],
-   [
-    "Space hardware; data path is partial",
-    "hi"
-   ],
-   [
-    "Hardware-heavy, weak data fit",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c9165f797052",
-  "last_seen": "2026-12-19",
-  "location": "Remote",
-  "posted": "2026-11-19T16:59:43-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 43,
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "energy",
-  "signals": [],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-15T23:45:58Z",
-   "company": "Muon Space: Silicon Valley satellite maker and operator building Earth-observation constellations.",
-   "context": "Builds spacecraft platforms and instruments and sells satellite data and missions to government and commercial customers, such as climate monitoring. Competes with Planet, Maxar and BlackSky.",
-   "context_source": "knowledge",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmap and productization for 1-2 areas: spacecraft platform, data path, on-board compute, or instruments.",
-   "source": "posting",
-   "why": [
-    "Staff IC, remote US, $182-260K",
-    "Space hardware; data path is partial",
-    "Hardware-heavy, weak data fit"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Clearance",
-  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5302668007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c9165f797052&co=Muon%20Space&ti=Staff%20Product%20Manager%2C%20Clearance",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c9165f797052&co=Muon%20Space&ti=Staff%20Product%20Manager%2C%20Clearance",
-  "company_about": "Builds spacecraft platforms and instruments and sells satellite data and missions to government and commercial customers, such as climate monitoring. Competes with Planet, Maxar and BlackSky.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Muon+Space&network=%5B%22S%22%5D"
- },
- {
   "about": "Aledade is building new and growing care programs that support Medicare patients between visits with their primary care practice.",
   "blurb": "Leads product for back-end services and practice tools that identify, enroll and track patients in Aledade Access, an AI care program.",
   "bucket": "Remote (US)",
@@ -8651,69 +8523,6 @@
  },
  {
   "about": "",
-  "blurb": "Staff PM for privacy; scope not visible (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "lithic",
-  "company_display": "Lithic",
-  "company_line": null,
-  "company_name": "Lithic",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Privacy = compliance-adjacent",
-    "hi"
-   ],
-   [
-    "Remote, Staff level",
-    "hi"
-   ],
-   [
-    "Fintech, no energy axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "ca4e9255bfc2",
-  "last_seen": "2026-12-19",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-19T18:30:55+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "Lithic is a card-issuing payments API provider (from company name only; unclear).",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Staff PM for privacy; scope not visible (unclear).",
-   "source": "fallback",
-   "why": [
-    "Privacy = compliance-adjacent",
-    "Remote, Staff level",
-    "Fintech, no energy axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Privacy",
-  "url": "https://weworkremotely.com/remote-jobs/lithic-staff-product-manager-privacy",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=ca4e9255bfc2&co=Lithic&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ca4e9255bfc2&co=Lithic&ti=Staff%20Product%20Manager%2C%20Privacy",
-  "company_about": "Lithic is a card-issuing payments API provider (from company name only; unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lithic&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Customer-embedded PM shaping Glean deployments for manufacturing accounts.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -9784,70 +9593,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=320190a22528&co=Lattice&ti=Staff%20AI%20Product%20Manager",
   "company_about": "Lattice sells subscription HR software to companies' people teams: performance reviews, engagement surveys, compensation and now AI tools. Revenue is per-employee SaaS. It competes with Workday, Culture Amp and 15Five.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM on the customer journey and engagement platform; marketing-tech scope likely.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "adobe",
-  "company_display": "Adobe",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Marketing-tech, no data axis",
-    "hi"
-   ],
-   [
-    "Remote only in listed states",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "fdf2a7bb0aee",
-  "last_seen": "2026-12-10",
-  "liked": true,
-  "location": "New York / Remote New Jersey / McLean / Remote North Carolina / Remote Massachusetts",
-  "posted": "2026-11-19T21:43:59.112587+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 36,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [
-   "platform"
-  ],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-11-19T23:10:37.689Z",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "Adobe, large software company; this is its customer journey and engagement platform team (unclear).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM on the customer journey and engagement platform; marketing-tech scope likely.",
-   "source": "fallback",
-   "why": [
-    "Marketing-tech, no data axis",
-    "Remote only in listed states"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager, Customer Journey & Engagement Platform",
-  "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Sr-Product-Manager--Customer-Journey---Engagement-Platform_R173565",
-  "verified_at": "2026-12-18T23:46:29.576148+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fdf2a7bb0aee&co=Adobe&ti=Sr.%20Product%20Manager%2C%20Customer%20Journey%20%26%20Engagement%20Platform",
-  "company_about": "Adobe, large software company; this is its customer journey and engagement platform team (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Adobe&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
@@ -15095,64 +14840,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=77e77e020ee4&co=6sense&ti=Sr.%20Product%20Manager",
   "company_about": "B2B revenue platform (\"Agentic GTM\") for marketing and sales teams.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=6sense&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM role; scope not visible (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "yubico-inc",
-  "company_display": "Yubico Inc.",
-  "company_line": null,
-  "company_name": "Yubico Inc.",
-  "emailed": true,
-  "first_seen": "2026-11-19T21:43:39.515773+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Hardware-first company",
-    "hi"
-   ],
-   [
-    "Remote anywhere, may be non-US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "bba4f0f4b26b",
-  "last_seen": "2026-12-16",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-19T18:30:55+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-19T23:46:13Z",
-   "company": "Yubico, a hardware security key maker (from company name only).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM role; scope not visible (unclear).",
-   "source": "fallback",
-   "why": [
-    "Hardware-first company",
-    "Remote anywhere, may be non-US"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/yubico-inc-senior-product-manager",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=bba4f0f4b26b&co=Yubico%20Inc.&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bba4f0f4b26b&co=Yubico%20Inc.&ti=Senior%20Product%20Manager",
-  "company_about": "Yubico, a hardware security key maker (from company name only).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Yubico+Inc.&network=%5B%22S%22%5D"
  },
  {
   "about": "",
