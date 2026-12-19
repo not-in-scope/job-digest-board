@@ -7669,73 +7669,6 @@
  },
  {
   "about": "",
-  "blurb": "Appears to own the accounting product area at Staff level.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "servicetitan",
-  "company_display": "Servicetitan",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "accounting ties to finance background",
-    "hi"
-   ],
-   [
-    "Staff, US Remote",
-    "hi"
-   ],
-   [
-    "no data-platform axis visible",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "6ec2a317c317",
-  "last_seen": "2026-12-09",
-  "liked": true,
-  "location": "US Remote",
-  "posted": "2026-12-01T04:07:15.579600+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "workday",
-  "status": "interested",
-  "status_at": "2026-12-01T05:43:31.610Z",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Appears to own the accounting product area at Staff level.",
-   "source": "fallback",
-   "why": [
-    "accounting ties to finance background",
-    "Staff, US Remote",
-    "no data-platform axis visible"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Accounting",
-  "url": "https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
-  "verified_at": "2026-12-18T23:46:29.576148+00:00",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6ec2a317c317&co=Servicetitan&ti=Staff%20Product%20Manager%2C%20Accounting",
-  "company_about": "ServiceTitan; posting text unavailable, so details are inferred from the title (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Servicetitan&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Owns product vision for financial-crime prevention and compliance products sold to banks, fintechs and payment providers.",
   "bucket": "Remote (US)",
   "comp": null,
@@ -8122,71 +8055,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d761cd3e8621&co=Interface-Ai&ti=Principal%20Product%20Manager%20-%20Domain%20PM",
   "company_about": "Interface.ai sells agentic AI to 100+ banks and credit unions; Series A $30M, cash-flow positive.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Interface-Ai&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Runs product for NetBox Core: data model evolution, release cadence, triage of requests and open source community.",
-  "bucket": "Remote (US)",
-  "comp": "$180K \u2013 $195K",
-  "company": "netboxlabs",
-  "company_display": "Netboxlabs",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-19T03:46:39.598682+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Platform/data-model PM scope",
-    "hi"
-   ],
-   [
-    "Technical, API and schema ownership",
-    "hi"
-   ],
-   [
-    "No energy or compliance axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "05bad3f45b48",
-  "last_seen": "2026-12-19",
-  "location": "US Remote / Remote",
-  "posted": "2026-11-19T03:29:15.100000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 25,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 3",
-  "sector": "devtools",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-19T14:46:24Z",
-   "company": "NetBox Labs makes NetBox, open source network source-of-truth software, with cloud and enterprise editions.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Runs product for NetBox Core: data model evolution, release cadence, triage of requests and open source community.",
-   "source": "posting",
-   "why": [
-    "Platform/data-model PM scope",
-    "Technical, API and schema ownership",
-    "No energy or compliance axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, NetBox Core",
-  "url": "https://jobs.ashbyhq.com/netboxlabs/dc58961a-2dd2-42e8-a67b-32c7dbc1eb15",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=05bad3f45b48&co=Netboxlabs&ti=Senior%20Product%20Manager%2C%20NetBox%20Core",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=05bad3f45b48&co=Netboxlabs&ti=Senior%20Product%20Manager%2C%20NetBox%20Core",
-  "company_about": "NetBox Labs makes NetBox, open source network source-of-truth software, with cloud and enterprise editions.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Netboxlabs&network=%5B%22S%22%5D"
  },
  {
   "about": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
@@ -10782,7 +10650,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-18T23:46:29.576148+00:00",
+  "verified_at": "2026-12-19T06:18:57.902418+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -13280,7 +13148,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-11T16:28:11.349625+00:00",
+  "verified_at": "2026-12-19T06:18:57.902418+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
