@@ -9,7 +9,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -83,7 +83,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -157,7 +157,7 @@
   "company_display": "UCSF Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -232,7 +232,7 @@
   "company_display": "CVS Health (Aetna)",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T23:04:51.015792+00:00",
   "fit_tags": [
    [
@@ -308,7 +308,7 @@
   "company_display": "UCSF Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -381,7 +381,7 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -455,7 +455,7 @@
   "company_display": "EVERSANA",
   "company_line": null,
   "company_name": "EVERSANA",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T23:04:51.015792+00:00",
   "fit_tags": [
    [
@@ -530,7 +530,7 @@
   "company_display": "Stanford Health Care",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T21:28:35.991948+00:00",
   "fit_tags": [
    [
@@ -603,7 +603,7 @@
   "company_display": "Veracyte",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T23:04:51.015792+00:00",
   "fit_tags": [
    [
@@ -676,7 +676,7 @@
   "company_display": "Summit Therapeutics",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-18T23:04:51.015792+00:00",
   "fit_tags": [
    [

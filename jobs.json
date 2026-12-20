@@ -344,73 +344,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "about": "We are exploring how learning, practice, assessment, and evidence of capability can become part of the product experience for people using ChatGPT, Codex, and other OpenAI \u2026",
-  "blurb": "Defines and builds a new 0-to-1 product for in-product AI learning, assessment, and credentials for enterprises.",
-  "bucket": "SF / Bay",
-  "comp": "$347K \u2013 $445K",
-  "company": "openai",
-  "company_display": "OpenAI",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-20T03:40:33.042520+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "0-to-1 product area",
-    "hi"
-   ],
-   [
-    "Learning/edtech, no data axis",
-    "hi"
-   ],
-   [
-    "SF hybrid 3 days; $347-445K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "03e93e6189e8",
-  "last_seen": "2026-12-20",
-  "location": "San Francisco / Remote",
-  "posted": "2026-11-20T02:27:47.532000+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 52,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 10 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "AI/LLM",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-11-20T14:46:41Z",
-   "company": "OpenAI, AI research lab and maker of ChatGPT and Codex.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Defines and builds a new 0-to-1 product for in-product AI learning, assessment, and credentials for enterprises.",
-   "source": "posting",
-   "why": [
-    "0-to-1 product area",
-    "Learning/edtech, no data axis",
-    "SF hybrid 3 days; $347-445K"
-   ]
-  },
-  "target": "b",
-  "tier": "network",
-  "title": "Product Manager, Native Learning and Credentials",
-  "url": "https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=03e93e6189e8&co=OpenAI&ti=Product%20Manager%2C%20Native%20Learning%20and%20Credentials",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=03e93e6189e8&co=OpenAI&ti=Product%20Manager%2C%20Native%20Learning%20and%20Credentials",
-  "company_about": "OpenAI, AI research lab and maker of ChatGPT and Codex.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
- },
- {
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
   "blurb": "Owns strategy for the ChatGPT mobile assistant and the developer ecosystem, including Android device-maker partnerships.",
   "bucket": "Seattle",
@@ -2605,75 +2538,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eaec2e2c1f3f&co=Lyft&ti=Product%20Manager%2C%20Rider%20App",
   "company_about": "Lyft earns a take rate on rides booked by riders and matched with drivers, plus memberships and ads. Competes mainly with Uber. Posting mentions AV, memberships and ads as partner areas.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
- },
- {
-  "about": "We're the regulated backbone behind global payments: not by accident, but by design.",
-  "blurb": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
-  "bucket": "SF / Bay",
-  "comp": "$190K \u2013 $270K",
-  "company": "airwallex",
-  "company_display": "Airwallex",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-20T03:40:33.042520+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Growth/marketing PM, no data axis",
-    "hi"
-   ],
-   [
-    "Staff level, $190-270K",
-    "hi"
-   ],
-   [
-    "SF office 3 days a week",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "85590855887a",
-  "last_seen": "2026-12-20",
-  "liked": true,
-  "location": "US - San Francisco / Remote",
-  "posted": "2026-11-20T02:16:38.379000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 60,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +16",
-  "sector": "compliance",
-  "signals": [
-   "energy",
-   "compliance"
-  ],
-  "source": "ashby",
-  "status": "interested",
-  "status_at": "2026-12-02T15:48:38.772Z",
-  "summary": {
-   "at": "2026-11-20T14:46:41Z",
-   "company": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns growth: site navigation, sign-up conversion, SEO and lead gen via experiments with a cross-functional team.",
-   "source": "posting",
-   "why": [
-    "Growth/marketing PM, no data axis",
-    "Staff level, $190-270K",
-    "SF office 3 days a week"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Growth",
-  "url": "https://jobs.ashbyhq.com/airwallex/616eda6b-59cc-46e1-a210-2b042644b374",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=85590855887a&co=Airwallex&ti=Staff%20Product%20Manager%2C%20Growth",
-  "company_about": "Airwallex, regulated global payments platform with 85+ licenses, 2,700+ people, 675K businesses.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Airwallex&network=%5B%22S%22%5D"
  },
  {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
@@ -10065,7 +9929,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-18T23:46:29.576148+00:00",
+  "verified_at": "2026-12-20T06:27:07.061459+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -10199,7 +10063,7 @@
   "tier": "other",
   "title": "Lead Digital Product Manager \u2013 Agentic Cyber Operations & Platforms",
   "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Digital-Product-Manager---Agentic-Cyber-Operations---Platforms_R36880-1",
-  "verified_at": "2026-12-19T06:18:57.902418+00:00",
+  "verified_at": "2026-12-20T06:27:07.061459+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=051f201c9849&co=Allstate&ti=Lead%20Digital%20Product%20Manager%20%E2%80%93%20Agentic%20Cyber%20Operations%20%26%20Platforms",
   "company_about": "Allstate is a large US insurer; the posting text was not retrievable (unclear).",
@@ -11013,74 +10877,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=ZoomInfo+Technologies+LLC&network=%5B%22S%22%5D"
  },
  {
-  "about": "At Axon, we\u2019re on a mission to Protect Life.",
-  "blurb": "Owns the Evidence.com experience for registering, updating, and maintaining fleets of TASER devices.",
-  "bucket": "Seattle",
-  "comp": "$131\u2013210K",
-  "company": "axon",
-  "company_display": "Axon",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-20T03:40:33.042520+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Hardware-linked, fleet device mgmt",
-    "hi"
-   ],
-   [
-    "Public safety mission, small data team",
-    "hi"
-   ],
-   [
-    "Seattle hybrid 4 days; $131-210K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "633a26dd3b28",
-  "last_seen": "2026-12-20",
-  "liked": true,
-  "location": "Seattle, Washington, United States",
-  "posted": "2026-11-19T20:54:11-05:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 28,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "energy"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-11-20T04:44:00.141Z",
-  "summary": {
-   "at": "2026-11-20T14:46:41Z",
-   "company": "Axon, maker of TASER devices and Evidence.com cloud software for public safety.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Evidence.com experience for registering, updating, and maintaining fleets of TASER devices.",
-   "source": "posting",
-   "why": [
-    "Hardware-linked, fleet device mgmt",
-    "Public safety mission, small data team",
-    "Seattle hybrid 4 days; $131-210K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, TASER Fleet",
-  "url": "https://job-boards.greenhouse.io/axon/jobs/8038248003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=633a26dd3b28&co=Axon&ti=Senior%20Product%20Manager%2C%20TASER%20Fleet",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=633a26dd3b28&co=Axon&ti=Senior%20Product%20Manager%2C%20TASER%20Fleet",
-  "company_about": "Axon, maker of TASER devices and Evidence.com cloud software for public safety.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Axon&network=%5B%22S%22%5D"
- },
- {
   "about": "Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.",
   "blurb": "Owns the expert-network marketplace: onboarding, project allocation and identity for contributors.",
   "bucket": "SF / Bay",
@@ -11631,7 +11427,7 @@
   ],
   "hidden": false,
   "id": "b904926b1795",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-20",
   "liked": true,
   "location": "Sunnyvale, California / San Francisco, California / Los Angeles, California / Bellevue, Washington",
   "posted": "2026-11-21T03:26:06.375181+00:00",
@@ -11661,7 +11457,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Marketplace Growth",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Sunnyvale-California/Staff-Product-Manager--Spotlight-Monetization---Ad-Marketplace-Growth_R0046922",
-  "verified_at": "2026-12-12T15:38:54.319211+00:00",
+  "verified_at": "2026-12-20T06:27:07.061459+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b904926b1795&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Marketplace%20Growth",
   "company_about": "Snap Inc. runs Snapchat, Bitmoji and Specs; this role sits in its Ads Platform org.",
@@ -11927,45 +11723,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gen-Digital&network=%5B%22S%22%5D"
  },
  {
-  "title": "Sr. Product Manager, Gated Communities",
-  "company": "butterflymx",
-  "location": "US Remote  / Remote",
-  "url": "https://jobs.ashbyhq.com/butterflymx/c8501de8-1729-4e79-ae0c-b2e2e14c57dc",
-  "posted": "2026-12-02T16:33:20.150000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$180\u2013195K",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "Owns the Gated Communities roadmap, working with sales and channel partners.",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-20T01:20:30.310134+00:00",
-  "last_seen": "2026-12-20",
-  "company_display": "Butterflymx",
   "about": "Our Mission ButterflyMX is on a mission to empower people to automate property access, operations, and security from a single platform.",
-  "signals": [],
-  "id": "092e8447146f",
-  "score": 22,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
+  "blurb": "Owns the Gated Communities roadmap, working with sales and channel partners.",
+  "bucket": "Remote (US)",
+  "comp": "$180\u2013195K",
+  "company": "butterflymx",
+  "company_display": "Butterflymx",
   "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "summary": {
-   "at": "2026-10-20T22:47:27Z",
-   "company": "ButterflyMX sells smart building-access hardware and software to 20,000+ properties.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Gated Communities roadmap, working with sales and channel partners.",
-   "source": "posting",
-   "why": [
-    "Remote US, $180-195K",
-    "Access-control hardware, no data axis",
-    "Commercial real estate, no mission"
-   ]
-  },
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-20T01:20:30.310134+00:00",
   "fit_tags": [
    [
     "fit 3/10",
@@ -11984,6 +11751,35 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "092e8447146f",
+  "last_seen": "2026-12-20",
+  "location": "US Remote  / Remote",
+  "posted": "2026-12-02T16:33:20.150000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 22,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "devtools",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-10-20T22:47:27Z",
+   "company": "ButterflyMX sells smart building-access hardware and software to 20,000+ properties.",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the Gated Communities roadmap, working with sales and channel partners.",
+   "source": "posting",
+   "why": [
+    "Remote US, $180-195K",
+    "Access-control hardware, no data axis",
+    "Commercial real estate, no mission"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Sr. Product Manager, Gated Communities",
+  "url": "https://jobs.ashbyhq.com/butterflymx/c8501de8-1729-4e79-ae0c-b2e2e14c57dc",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=092e8447146f&co=Butterflymx&ti=Sr.%20Product%20Manager%2C%20Gated%20Communities",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=092e8447146f&co=Butterflymx&ti=Sr.%20Product%20Manager%2C%20Gated%20Communities",
   "company_about": "ButterflyMX sells smart building-access hardware and software to 20,000+ properties.",
@@ -14777,132 +14573,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e93232363baf&co=MetaMask&ti=Senior%20Product%20Manager%20%E2%80%93%20Universal%20KYC%20%28MetaMask%20Passport%29",
   "company_about": "MetaMask is a crypto wallet (Consensys); posting text unavailable.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=MetaMask&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM role with scope unknown; only the title was visible.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "tebra",
-  "company_display": "Tebra",
-  "company_line": null,
-  "company_name": "Tebra",
-  "emailed": true,
-  "first_seen": "2026-11-20T21:27:16.745213+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Healthcare SaaS, no stated data axis",
-    "hi"
-   ],
-   [
-    "Remote, location unclear",
-    "hi"
-   ],
-   [
-    "Posting unavailable, low confidence",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "4b87a80d0def",
-  "last_seen": "2026-12-01",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-20T06:01:44+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-20T23:46:43Z",
-   "company": "Tebra is a healthcare practice-management software company; details not retrievable (unclear).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM role with scope unknown; only the title was visible.",
-   "source": "fallback",
-   "why": [
-    "Healthcare SaaS, no stated data axis",
-    "Remote, location unclear",
-    "Posting unavailable, low confidence"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/tebra-senior-product-manager",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4b87a80d0def&co=Tebra&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4b87a80d0def&co=Tebra&ti=Senior%20Product%20Manager",
-  "company_about": "Tebra is a healthcare practice-management software company; details not retrievable (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Tebra&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns Audience & Discovery: segment/list building, account/contact exploration, handoff to activation channels.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "6sense",
-  "company_display": "6sense",
-  "company_line": null,
-  "company_name": "6sense",
-  "emailed": true,
-  "first_seen": "2026-11-21T20:12:58.984388+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Adtech/GTM, no energy or compliance",
-    "hi"
-   ],
-   [
-    "Remote US, IC senior scope",
-    "hi"
-   ],
-   [
-    "Comp $80-160K, below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "77e77e020ee4",
-  "last_seen": "2026-11-24",
-  "location": "Remote (US Only)",
-  "posted": "2026-11-20T05:15:14+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "remoteok",
-  "summary": {
-   "at": "2026-11-21T23:46:26Z",
-   "company": "B2B revenue platform (\"Agentic GTM\") for marketing and sales teams.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Audience & Discovery: segment/list building, account/contact exploration, handoff to activation channels.",
-   "source": "posting",
-   "why": [
-    "Adtech/GTM, no energy or compliance",
-    "Remote US, IC senior scope",
-    "Comp $80-160K, below target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager",
-  "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-6sense-1137886",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=77e77e020ee4&co=6sense&ti=Sr.%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=77e77e020ee4&co=6sense&ti=Sr.%20Product%20Manager",
-  "company_about": "B2B revenue platform (\"Agentic GTM\") for marketing and sales teams.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=6sense&network=%5B%22S%22%5D"
  },
  {
   "about": "",
