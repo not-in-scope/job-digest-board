@@ -2757,6 +2757,61 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Withwisdom&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager, Client Activation & Onboarding (Truv Government)",
+  "company": "checkr",
+  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/checkr/jobs/8506852",
+  "posted": "2026-12-21T12:54:45-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$207\u2013244K",
+  "bucket": "SF / Bay",
+  "sector": "compliance",
+  "blurb": "About the Role We\u2019re hiring a Staff Product Manager to own the end-to-end client experience for Truv by Checkr\u2019s government business, from contract signature through go-live and sustained adoption. Your focus is activation.",
+  "role_pts": 21,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "Checkr",
+  "about": "We\u2019re a team that thrives on solving complex problems with innovative solutions that advance our mission.",
+  "signals": [
+   "compliance",
+   "data platform",
+   "B2B"
+  ],
+  "id": "1dd215648aac",
+  "score": 56,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 21",
+  "summary": null,
+  "fit_tags": [
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "data platform",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
+  "company_about": "The AI-powered verification platform for high-stakes decisions. Fast, accurate background checks at scale.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Lyft, our purpose is to serve and connect.",
   "blurb": "Owns strategy and roadmap for Lyft's core ride modes: launch, discovery, packaging and bookings growth.",
   "bucket": "SF / Bay",
@@ -8515,6 +8570,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior/ Principal Product Manager",
+  "company": "navapbc",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
+  "posted": "2026-12-21T11:39:28-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$122\u2013173K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "This role is open for multiple levels and titles. Final title/compensation will be determined by how your interview weighs against our core competencies during your interview cycle.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "Nava PBC",
+  "about": "",
+  "signals": [
+   "compliance"
+  ],
+  "id": "5eab32a48e24",
+  "score": 41,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nava+PBC&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
   "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
   "bucket": "Remote (US)",
@@ -8655,6 +8755,55 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
   "company_about": "Perk sells travel booking and expense management with corporate cards to businesses, on subscription plus travel and card revenue. It competes with Navan, Expensify, Ramp, and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Secrets Manager",
+  "company": "gitlab",
+  "location": "Remote, United States",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
+  "posted": "2026-12-21T10:26:33-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$168\u2013286K",
+  "bucket": "Remote (US)",
+  "sector": "devtools",
+  "blurb": "An overview of this role As the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "GitLab",
+  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "fa96c617de9f",
+  "score": 39,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "devtools",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
@@ -9940,6 +10089,74 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Vetcove&network=%5B%22S%22%5D"
  },
  {
+  "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
+  "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+  "bucket": "SF / Bay",
+  "comp": "$180K \u2013 $210K",
+  "company": "traba",
+  "company_display": "Traba",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-14T23:04:35.939389+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "0-to-1 AI agents platform",
+    "hi"
+   ],
+   [
+    "NYC/SF only; $180-210K low",
+    "hi"
+   ],
+   [
+    "Labor marketplace, no regulated data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "7232d51ee04c",
+  "last_seen": "2026-12-21",
+  "location": "New York City, NY / San Francisco",
+  "posted": "2026-12-21T14:06:28.776000+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 30,
+  "score_why": "unknown sector 10 \u00b7 role match 20",
+  "sector": "",
+  "signals": [
+   "ai",
+   "AI/LLM",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-10-19T22:47:31Z",
+   "company": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
+   "source": "posting",
+   "why": [
+    "0-to-1 AI agents platform",
+    "NYC/SF only; $180-210K low",
+    "Labor marketplace, no regulated data"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager (AI Agents)",
+  "url": "https://jobs.ashbyhq.com/traba/bb5c3b5d-aa24-4b06-9b46-41cd00fced9e",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
+  "company_about": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Traba&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Launch and own a new Cross-Sell team: upsell and partner offers across the member portal and lifecycle channels.",
   "bucket": "Remote (US)",
@@ -10077,74 +10294,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a98c5502e74&co=A2Z-Sync&ti=Senior%20Product%20Manager%2C%20Data%20%26%20AI",
   "company_about": "Posting text could not be retrieved, so the company's product, buyers and competitors cannot be placed (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=A2Z-Sync&network=%5B%22S%22%5D"
- },
- {
-  "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
-  "blurb": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
-  "bucket": "SF / Bay",
-  "comp": "$180K \u2013 $210K",
-  "company": "traba",
-  "company_display": "Traba",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-14T23:04:35.939389+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "0-to-1 AI agents platform",
-    "hi"
-   ],
-   [
-    "NYC/SF only; $180-210K low",
-    "hi"
-   ],
-   [
-    "Labor marketplace, no regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "7232d51ee04c",
-  "last_seen": "2026-12-21",
-  "location": "New York City, NY / San Francisco",
-  "posted": "2026-12-14T20:23:21.671000+00:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 30,
-  "score_why": "unknown sector 10 \u00b7 role match 20",
-  "sector": "",
-  "signals": [
-   "ai",
-   "AI/LLM",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-19T22:47:31Z",
-   "company": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Founding PM on the Agents team building AI agents that act inside customers' supply chain workflows.",
-   "source": "posting",
-   "why": [
-    "0-to-1 AI agents platform",
-    "NYC/SF only; $180-210K low",
-    "Labor marketplace, no regulated data"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager (AI Agents)",
-  "url": "https://jobs.ashbyhq.com/traba/95856892-9019-4c96-9348-c8f236a1252d",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7232d51ee04c&co=Traba&ti=Senior%20Product%20Manager%20%28AI%20Agents%29",
-  "company_about": "Traba is an AI platform for industrial staffing and supply chain, backed by Founders Fund and Khosla.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Traba&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -10801,6 +10950,51 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f223c290c22e&co=Lattice&ti=Lead%20Product%20Manager%2C%20Engagement",
   "company_about": "Lattice makes people-management software (HR, performance, engagement).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Principal Product Manager ",
+  "company": "sofi",
+  "location": "WA - Seattle; CA - San Francisco; NY - New York City   ",
+  "url": "https://sofi.com/careers/job/8236589003?gh_jid=8236589003",
+  "posted": "2026-12-21T15:43:16-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Seattle",
+  "sector": "fintech",
+  "blurb": "About the Role SoFi is looking for a Principal Product Manager in our Money team. We\u2019re looking for someone with a proven track record driving account activation and retention.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "SoFi",
+  "about": "We\u2019re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "b4f246360958",
+  "score": 25,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "summary": null,
+  "fit_tags": [
+   [
+    "fintech",
+    "mid"
+   ],
+   [
+    "compliance",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
+  "company_about": "We're taking the guesswork out of interviewing at SoFi with this one-stop shop filled with tools and resources to help you crush your interviews!",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=SoFi&network=%5B%22S%22%5D"
  },
  {
   "about": "Fleetio is also a proud founding member of the Rails Foundation !",
@@ -11783,6 +11977,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Roo&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager",
+  "company": "raydar",
+  "location": "United States / Remote",
+  "url": "https://apply.workable.com/j/9714A237EC",
+  "posted": "2026-12-21T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "Raydar",
+  "about": "",
+  "signals": [],
+  "id": "53286c5b06b6",
+  "score": 18,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=53286c5b06b6&co=Raydar&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=53286c5b06b6&co=Raydar&ti=Senior%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "R23085",
   "bucket": "Remote (US)",
@@ -12032,72 +12273,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
   "company_about": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Staff PM for agentic ads buying, per title only (unclear).",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "reddit",
-  "company_display": "Reddit",
-  "company_line": null,
-  "company_name": "Reddit",
-  "emailed": true,
-  "first_seen": "2026-11-21T20:12:58.984388+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Ads product, no data-platform mission",
-    "hi"
-   ],
-   [
-    "Staff level, Remote US",
-    "hi"
-   ],
-   [
-    "Details unavailable",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9598ff90bf17",
-  "last_seen": "2026-12-21",
-  "liked": true,
-  "location": "Remote (USA Only)",
-  "posted": "2026-11-21T17:01:12+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 16,
-  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "status": "interested",
-  "status_at": "2026-11-21T21:16:50.150Z",
-  "summary": {
-   "at": "2026-11-21T23:46:26Z",
-   "company": "Social platform with an ads business (posting text unavailable).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Staff PM for agentic ads buying, per title only (unclear).",
-   "source": "fallback",
-   "why": [
-    "Ads product, no data-platform mission",
-    "Staff level, Remote US",
-    "Details unavailable"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Agentic Ads Buying",
-  "url": "https://weworkremotely.com/remote-jobs/reddit-staff-product-manager-agentic-ads-buying",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9598ff90bf17&co=Reddit&ti=Staff%20Product%20Manager%2C%20Agentic%20Ads%20Buying",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9598ff90bf17&co=Reddit&ti=Staff%20Product%20Manager%2C%20Agentic%20Ads%20Buying",
-  "company_about": "Social platform with an ads business (posting text unavailable).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
   "about": "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America.",
@@ -12500,6 +12675,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager - Financials",
+  "company": "buildertrend",
+  "location": "Remote (US Only)",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
+  "posted": "2026-12-20T15:40:08+00:00",
+  "source": "remoteok",
+  "company_name": "Buildertrend",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "last_seen": "2026-12-21",
+  "company_display": "Buildertrend",
+  "about": "",
+  "signals": [],
+  "id": "483257678c73",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=483257678c73&co=Buildertrend&ti=Senior%20Product%20Manager%20-%20Financials",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=483257678c73&co=Buildertrend&ti=Senior%20Product%20Manager%20-%20Financials",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Buildertrend&network=%5B%22S%22%5D"
  },
  {
   "about": "",
