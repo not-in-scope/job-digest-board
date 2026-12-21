@@ -1850,6 +1850,75 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Brex&network=%5B%22S%22%5D"
  },
  {
+  "about": "We\u2019re a team that thrives on solving complex problems with innovative solutions that advance our mission.",
+  "blurb": "Owns government client onboarding and activation for Truv, from contract signature to go-live, across eng, design and CS.",
+  "bucket": "SF / Bay",
+  "comp": "$207\u2013244K",
+  "company": "checkr",
+  "company_display": "Checkr",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "fit_tags": [
+   [
+    "fit 9/10",
+    "amber"
+   ],
+   [
+    "Staff PM, SF; $207-244K",
+    "hi"
+   ],
+   [
+    "Public-benefit data, regulated domain",
+    "hi"
+   ],
+   [
+    "Data platform; activation-focused role",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "1dd215648aac",
+  "last_seen": "2026-12-21",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-21T12:54:45-05:00",
+  "role10": 4,
+  "role_pts": 21,
+  "score": 56,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 21",
+  "sector": "compliance",
+  "signals": [
+   "compliance",
+   "data platform",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "Checkr runs a background-check data platform; Truv by Checkr verifies income and employment for government agencies.",
+   "context": "Checkr serves 140,000+ companies (Uber, Airbnb, DoorDash) with background screening and is a Forbes Cloud 100 company. Truv sells payroll-data verification to state SNAP, Medicaid and TANF agencies, competing with Equifax Work Number.",
+   "context_source": "posting",
+   "fit": 9,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns government client onboarding and activation for Truv, from contract signature to go-live, across eng, design and CS.",
+   "source": "posting",
+   "why": [
+    "Staff PM, SF; $207-244K",
+    "Public-benefit data, regulated domain",
+    "Data platform; activation-focused role"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Staff Product Manager, Client Activation & Onboarding (Truv Government)",
+  "url": "https://job-boards.greenhouse.io/checkr/jobs/8506852",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
+  "company_about": "Checkr serves 140,000+ companies (Uber, Airbnb, DoorDash) with background screening and is a Forbes Cloud 100 company. Truv sells payroll-data verification to state SNAP, Medicaid and TANF agencies, competing with Equifax Work Number.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns shared AI platform primitives (retrieval, agent runtime, LLM gateway, evals, audit trail) that Workiva's AI products are built on.",
   "bucket": "Remote (US)",
@@ -2755,61 +2824,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8a7f6aaba6b6&co=Withwisdom&ti=Principal%20Product%20Manager%20%28Design%29",
   "company_about": "Sells outsourced, AI-assisted insurance verification, claims and payment collection to dental practices. Revenue is a share of collections or fees. Competes with other dental RCM outsourcers and practice-management software.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Withwisdom&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re a team that thrives on solving complex problems with innovative solutions that advance our mission.",
-  "blurb": "About the Role We\u2019re hiring a Staff Product Manager to own the end-to-end client experience for Truv by Checkr\u2019s government business, from contract signature through go-live and sustained adoption. Your focus is activation.",
-  "bucket": "SF / Bay",
-  "comp": "$207\u2013244K",
-  "company": "checkr",
-  "company_display": "Checkr",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-21T21:48:15.477608+00:00",
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "B2B",
-    "mid"
-   ]
-  ],
-  "hidden": false,
-  "id": "1dd215648aac",
-  "last_seen": "2026-12-21",
-  "location": "San Francisco, California, United States",
-  "posted": "2026-12-21T12:54:45-05:00",
-  "role10": 4,
-  "role_pts": 21,
-  "score": 56,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 21",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "data platform",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Client Activation & Onboarding (Truv Government)",
-  "url": "https://job-boards.greenhouse.io/checkr/jobs/8506852",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1dd215648aac&co=Checkr&ti=Staff%20Product%20Manager%2C%20Client%20Activation%20%26%20Onboarding%20%28Truv%20Government%29",
-  "company_about": "The AI-powered verification platform for high-stakes decisions. Fast, accurate background checks at scale.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Checkr&network=%5B%22S%22%5D"
  },
  {
   "about": "At Lyft, our purpose is to serve and connect.",
@@ -5279,6 +5293,74 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Akasa&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Pebl, every team member drives our success.",
+  "blurb": "Owns Pebl's API and AI-agent developer platform and partner integration ecosystem, from first API call to first compliant hire.",
+  "bucket": "Remote (US)",
+  "comp": "$174,664 \u2013 $300,000",
+  "company": "pebl",
+  "company_display": "Pebl",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T23:05:14.808813+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Principal API/platform PM, Remote US",
+    "hi"
+   ],
+   [
+    "Compliance-heavy domain, AI agents",
+    "hi"
+   ],
+   [
+    "Comp up to $300K; commercial only",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e4a55b5aad98",
+  "last_seen": "2026-12-21",
+  "location": " Palo Alto, CA  / Remote",
+  "posted": "2026-12-21T19:35:32.869000+00:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 43,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [
+   "compliance",
+   "AI/LLM"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "Pebl sells an AI-powered employer-of-record platform to hire and pay staff in 185+ countries.",
+   "context": "Pebl is a global-employment (EOR) platform that handles hiring, payroll and compliance across 185+ countries for businesses. It makes money from per-employee platform fees and competes with Deel, Remote and Oyster-style EOR providers.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Pebl's API and AI-agent developer platform and partner integration ecosystem, from first API call to first compliant hire.",
+   "source": "posting",
+   "why": [
+    "Principal API/platform PM, Remote US",
+    "Compliance-heavy domain, AI agents",
+    "Comp up to $300K; commercial only"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "PRDPMMP5 - Lead / Principal Product Manager",
+  "url": "https://jobs.ashbyhq.com/pebl/268db5ed-40e0-4ca6-8a17-18ea9d177e1e",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e4a55b5aad98&co=Pebl&ti=PRDPMMP5%20-%20Lead%20%2F%20Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e4a55b5aad98&co=Pebl&ti=PRDPMMP5%20-%20Lead%20%2F%20Principal%20Product%20Manager",
+  "company_about": "Pebl is a global-employment (EOR) platform that handles hiring, payroll and compliance across 185+ countries for businesses. It makes money from per-employee platform fees and competes with Deel, Remote and Oyster-style EOR providers.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pebl&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Aledade is building new and growing care programs that support Medicare patients between visits with their primary care practice.",
   "blurb": "Leads product for back-end services and practice tools that identify, enroll and track patients in Aledade Access, an AI care program.",
   "bucket": "Remote (US)",
@@ -5412,6 +5494,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=efe6ac7fdb40&co=Deepgram&ti=Staff%20Product%20Manager%2C%20Billing%2C%20Identity%20%26%20Marketplace",
   "company_about": "Deepgram sells speech-to-text, text-to-speech and voice-agent APIs to developers and enterprises, billed by usage. It competes with AssemblyAI, ElevenLabs and big-cloud speech APIs.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Deepgram&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Product lead across eight teams on the Hospital Quality Reporting system: roadmap, PI goals, dependencies and modernization.",
+  "bucket": "Remote (US)",
+  "comp": "$122\u2013173K",
+  "company": "navapbc",
+  "company_display": "Nava PBC",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Public-good mission, health data",
+    "hi"
+   ],
+   [
+    "Regulated data; remote, Sr/Principal",
+    "hi"
+   ],
+   [
+    "$122-173K low; contract-contingent",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "5eab32a48e24",
+  "last_seen": "2026-12-21",
+  "location": "Remote",
+  "posted": "2026-12-21T11:39:28-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 41,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
+  "sector": "health",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "Nava PBC is a public benefit consultancy modernizing federal, state and local government technology since 2015.",
+   "context": "Nava is a public benefit corporation that bills agencies for time on government digital services. This role supports a CMS Hospital Quality Reporting system, with competitors such as Ad Hoc, Oddball and larger federal integrators.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Product lead across eight teams on the Hospital Quality Reporting system: roadmap, PI goals, dependencies and modernization.",
+   "source": "posting",
+   "why": [
+    "Public-good mission, health data",
+    "Regulated data; remote, Sr/Principal",
+    "$122-173K low; contract-contingent"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior/ Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
+  "company_about": "Nava is a public benefit corporation that bills agencies for time on government digital services. This role supports a CMS Hospital Quality Reporting system, with competitors such as Ad Hoc, Oddball and larger federal integrators.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nava+PBC&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re scaling fast and defining a new category in real time.",
@@ -5612,6 +5761,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc53ed482a91&co=Rula&ti=Sr.%20Product%20Manager%20-%20Operational%20Efficiency",
   "company_about": "Rula sells virtual therapy to patients, billing insurers and employers for visits it delivers through a provider network. Competitors include Headway, Alma, Grow Therapy and Talkspace.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "blurb": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
+  "bucket": "Remote (US)",
+  "comp": "$168\u2013286K",
+  "company": "gitlab",
+  "company_display": "GitLab",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Staff PM, remote US, $168-286K",
+    "hi"
+   ],
+   [
+    "Security/compliance-adjacent platform",
+    "hi"
+   ],
+   [
+    "Growth/GTM-heavy; commercial only",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "fa96c617de9f",
+  "last_seen": "2026-12-21",
+  "location": "Remote, United States",
+  "posted": "2026-12-21T10:26:33-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 39,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "sector": "devtools",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "GitLab sells a DevSecOps platform used by 50M+ registered users and over half the Fortune 100.",
+   "context": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
+   "source": "posting",
+   "why": [
+    "Staff PM, remote US, $168-286K",
+    "Security/compliance-adjacent platform",
+    "Growth/GTM-heavy; commercial only"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Secrets Manager",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "company_about": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re a team of 300+ employees across 41 states, headquartered in Silicon Valley with satellite offices in Dallas, TX and Holmdel, NJ.",
@@ -6332,6 +6548,76 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "We\u2019re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals.",
+  "blurb": "Leads the Money team's account activation and retention strategy to make SoFi members' primary bank.",
+  "bucket": "Seattle",
+  "comp": null,
+  "company": "sofi",
+  "company_display": "SoFi",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Principal PM; Seattle listed",
+    "hi"
+   ],
+   [
+    "Consumer fintech, no mission credit",
+    "hi"
+   ],
+   [
+    "Activation/retention, not data platform",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "b4f246360958",
+  "last_seen": "2026-12-21",
+  "liked": true,
+  "location": "WA - Seattle; CA - San Francisco; NY - New York City   ",
+  "posted": "2026-12-21T15:43:16-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 33,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-21T22:49:10.471Z",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "SoFi is a US digital financial services company and national bank with millions of members.",
+   "context": "SoFi is a public fintech and chartered bank offering banking, lending, investing and credit cards in a mobile-first app. It earns on lending, interest and fees, competing with Chime, Chase, Robinhood and other neobanks.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Leads the Money team's account activation and retention strategy to make SoFi members' primary bank.",
+   "source": "posting",
+   "why": [
+    "Principal PM; Seattle listed",
+    "Consumer fintech, no mission credit",
+    "Activation/retention, not data platform"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Principal Product Manager ",
+  "url": "https://sofi.com/careers/job/8236589003?gh_jid=8236589003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
+  "company_about": "SoFi is a public fintech and chartered bank offering banking, lending, investing and credit cards in a mobile-first app. It earns on lending, interest and fees, competing with Chime, Chase, Robinhood and other neobanks.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=SoFi&network=%5B%22S%22%5D"
  },
  {
   "about": "At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe.",
@@ -8570,105 +8856,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
-  "title": "PRDPMMP5 - Lead / Principal Product Manager",
-  "company": "pebl",
-  "location": " Palo Alto, CA  / Remote",
-  "url": "https://jobs.ashbyhq.com/pebl/268db5ed-40e0-4ca6-8a17-18ea9d177e1e",
-  "posted": "2026-12-21T19:35:32.869000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$174,664 \u2013 $300,000",
-  "bucket": "Remote (US)",
-  "sector": "devtools",
-  "blurb": "By putting them into action, you\u2019ll help us scale faster, compete harder, and lead the future of global work. Pebl is hiring a Principal Product Manager to make it easy for developers, partners and our own engineers to build on Pebl, with AI agents at the \u2026",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-21T23:05:14.808813+00:00",
-  "last_seen": "2026-12-21",
-  "company_display": "Pebl",
-  "about": "At Pebl, every team member drives our success.",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "id": "e4a55b5aad98",
-  "score": 43,
-  "role10": 3,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 13 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e4a55b5aad98&co=Pebl&ti=PRDPMMP5%20-%20Lead%20%2F%20Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e4a55b5aad98&co=Pebl&ti=PRDPMMP5%20-%20Lead%20%2F%20Principal%20Product%20Manager",
-  "company_about": "Hire, pay, and support talent across 185+ countries with Pebl. Our AI-powered Employer of Record platform and expertise make global HR simple and seamless.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pebl&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "This role is open for multiple levels and titles. Final title/compensation will be determined by how your interview weighs against our core competencies during your interview cycle.",
-  "bucket": "Remote (US)",
-  "comp": "$122\u2013173K",
-  "company": "navapbc",
-  "company_display": "Nava PBC",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-21T21:48:15.477608+00:00",
-  "fit_tags": [
-   [
-    "health",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5eab32a48e24",
-  "last_seen": "2026-12-21",
-  "location": "Remote",
-  "posted": "2026-12-21T11:39:28-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 41,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9",
-  "sector": "health",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior/ Principal Product Manager",
-  "url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5eab32a48e24&co=Nava%20PBC&ti=Senior%2F%20Principal%20Product%20Manager",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Nava+PBC&network=%5B%22S%22%5D"
- },
- {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
   "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
   "bucket": "Remote (US)",
@@ -8809,55 +8996,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
   "company_about": "Perk sells travel booking and expense management with corporate cards to businesses, on subscription plus travel and card revenue. It competes with Navan, Expensify, Ramp, and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
- },
- {
-  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
-  "blurb": "An overview of this role As the Staff Product Manager for GitLab Secrets Manager, you'll help more teams store, access, and rotate credentials in the same platform where they build and deploy software. Now that Secrets Manager is generally available, you'll \u2026",
-  "bucket": "Remote (US)",
-  "comp": "$168\u2013286K",
-  "company": "gitlab",
-  "company_display": "GitLab",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-21T21:48:15.477608+00:00",
-  "fit_tags": [
-   [
-    "devtools",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "fa96c617de9f",
-  "last_seen": "2026-12-21",
-  "location": "Remote, United States",
-  "posted": "2026-12-21T10:26:33-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 39,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "sector": "devtools",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Secrets Manager",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
@@ -9868,7 +10006,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-21T07:19:12.203519+00:00",
+  "verified_at": "2026-12-21T23:46:36.759518+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -9940,58 +10078,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=141b0313ef05&co=Expedia&ti=Senior%20Product%20Manager%2C%20Search%20%26%20Recommendations%20Quality",
   "company_about": "Expedia is a large online travel company; no posting text available.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Expedia&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals.",
-  "blurb": "About the Role SoFi is looking for a Principal Product Manager in our Money team. We\u2019re looking for someone with a proven track record driving account activation and retention.",
-  "bucket": "Seattle",
-  "comp": null,
-  "company": "sofi",
-  "company_display": "SoFi",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-21T21:48:15.477608+00:00",
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b4f246360958",
-  "last_seen": "2026-12-21",
-  "location": "WA - Seattle; CA - San Francisco; NY - New York City   ",
-  "posted": "2026-12-21T15:43:16-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 33,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "sector": "fintech",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager ",
-  "url": "https://sofi.com/careers/job/8236589003?gh_jid=8236589003",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-21T22:49:10.471Z",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4f246360958&co=SoFi&ti=Principal%20Product%20Manager%20",
-  "company_about": "We're taking the guesswork out of interviewing at SoFi with this one-stop shop filled with tools and resources to help you crush your interviews!",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=SoFi&network=%5B%22S%22%5D"
  },
  {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
@@ -12039,26 +12125,30 @@
  },
  {
   "about": "",
-  "blurb": "",
+  "blurb": "Senior Product Manager role; day-to-day scope is not stated in the available text.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "raydar",
   "company_display": "Raydar",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-21T21:48:15.477608+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Sector and scope unknown",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Remote US, Senior PM title",
+    "hi"
+   ],
+   [
+    "No comp or domain match shown",
     "hi"
    ]
   ],
@@ -12074,14 +12164,28 @@
   "sector": "",
   "signals": [],
   "source": "workable",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "Raydar's business is unclear from the posting, which lists only a Senior Product Manager title (unclear).",
+   "context": "The posting text is unavailable, so the employer's product, customers and funding cannot be placed from the page (unclear).",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Senior Product Manager role; day-to-day scope is not stated in the available text.",
+   "source": "fallback",
+   "why": [
+    "Sector and scope unknown",
+    "Remote US, Senior PM title",
+    "No comp or domain match shown"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://apply.workable.com/j/9714A237EC",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=53286c5b06b6&co=Raydar&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=53286c5b06b6&co=Raydar&ti=Senior%20Product%20Manager",
-  "company_about": "",
+  "company_about": "The posting text is unavailable, so the employer's product, customers and funding cannot be placed from the page (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
  },
  {
@@ -12129,7 +12233,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-21T07:19:12.203519+00:00",
+  "verified_at": "2026-12-21T23:46:36.759518+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
@@ -12739,23 +12843,31 @@
  },
  {
   "about": "",
-  "blurb": "product",
+  "blurb": "Owns Buildertrend's Financials product strategy and AI-assisted automation for builders' cost and profitability workflows, remote US.",
   "bucket": "Remote (US)",
   "comp": null,
   "company": "buildertrend",
   "company_display": "Buildertrend",
   "company_line": null,
   "company_name": "Buildertrend",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-21T21:48:15.477608+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "no axis match",
-    "dim"
+    "Sr PM, remote US; comp $120-180K",
+    "hi"
+   ],
+   [
+    "Construction SaaS, off target domain",
+    "hi"
+   ],
+   [
+    "AI evals work; no public-good mission",
+    "hi"
    ]
   ],
   "hidden": false,
@@ -12770,14 +12882,28 @@
   "sector": "",
   "signals": [],
   "source": "remoteok",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "Buildertrend sells construction management software used by residential builders.",
+   "context": "Buildertrend is Omaha-based software for home builders covering projects, scheduling and financials, used by hundreds of thousands of builders. It competes with Procore, CoConstruct and JobTread.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns Buildertrend's Financials product strategy and AI-assisted automation for builders' cost and profitability workflows, remote US.",
+   "source": "posting",
+   "why": [
+    "Sr PM, remote US; comp $120-180K",
+    "Construction SaaS, off target domain",
+    "AI evals work; no public-good mission"
+   ]
+  },
   "target": null,
   "tier": "other",
   "title": "Senior Product Manager - Financials",
   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=483257678c73&co=Buildertrend&ti=Senior%20Product%20Manager%20-%20Financials",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=483257678c73&co=Buildertrend&ti=Senior%20Product%20Manager%20-%20Financials",
-  "company_about": "",
+  "company_about": "Buildertrend is Omaha-based software for home builders covering projects, scheduling and financials, used by hundreds of thousands of builders. It competes with Procore, CoConstruct and JobTread.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Buildertrend&network=%5B%22S%22%5D"
  },
  {
