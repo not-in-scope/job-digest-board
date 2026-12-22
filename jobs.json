@@ -1570,6 +1570,77 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Qualified-Health-Pbc&network=%5B%22S%22%5D"
  },
  {
+  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "blurb": "Owns self-hosted and air-gapped AI: which customer models GitLab supports, plus pricing evidence.",
+  "bucket": "Remote (US)",
+  "comp": "$168\u2013277K",
+  "company": "gitlab",
+  "company_display": "GitLab",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-15T23:04:36.297084+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Remote US, staff, $168-277K",
+    "hi"
+   ],
+   [
+    "Regulated/offline customers, partial",
+    "hi"
+   ],
+   [
+    "AI model serving; no data axis",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "cec9ec397d11",
+  "last_seen": "2026-12-22",
+  "location": "Remote, United States",
+  "posted": "2026-12-15T13:39:44-05:00",
+  "role10": 4,
+  "role_pts": 19,
+  "score": 65,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 19 \u00b7 your \ud83d\udc4d +24",
+  "sector": "devtools",
+  "signals": [
+   "ai",
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-15T23:45:58Z",
+   "company": "GitLab: DevSecOps platform used by 50M+ registered users and over half the Fortune 100.",
+   "context": "Sells a subscription DevOps platform to engineering orgs, now adding AI features. Competes with GitHub, Atlassian and JFrog.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns self-hosted and air-gapped AI: which customer models GitLab supports, plus pricing evidence.",
+   "source": "posting",
+   "why": [
+    "Remote US, staff, $168-277K",
+    "Regulated/offline customers, partial",
+    "AI model serving; no data axis"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Staff Product Manager, AI Custom Models",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-22T04:35:57.612Z",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
+  "company_about": "Sells a subscription DevOps platform to engineering orgs, now adding AI features. Competes with GitHub, Atlassian and JFrog.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Delinea provides visibility across every identity type, scores the risk each one carries, and preserves the context behind access decisions, making them auditable and defensible.",
   "blurb": "Owns multi-year strategy for authorization and privileged access across Delinea's identity security platform.",
   "bucket": "Remote (US)",
@@ -2756,74 +2827,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Plaud&network=%5B%22S%22%5D"
  },
  {
-  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
-  "blurb": "Owns self-hosted and air-gapped AI: which customer models GitLab supports, plus pricing evidence.",
-  "bucket": "Remote (US)",
-  "comp": "$168\u2013277K",
-  "company": "gitlab",
-  "company_display": "GitLab",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-15T23:04:36.297084+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Remote US, staff, $168-277K",
-    "hi"
-   ],
-   [
-    "Regulated/offline customers, partial",
-    "hi"
-   ],
-   [
-    "AI model serving; no data axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "cec9ec397d11",
-  "last_seen": "2026-12-22",
-  "location": "Remote, United States",
-  "posted": "2026-12-15T13:39:44-05:00",
-  "role10": 4,
-  "role_pts": 19,
-  "score": 57,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 19 \u00b7 your \ud83d\udc4d +16",
-  "sector": "devtools",
-  "signals": [
-   "ai",
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-15T23:45:58Z",
-   "company": "GitLab: DevSecOps platform used by 50M+ registered users and over half the Fortune 100.",
-   "context": "Sells a subscription DevOps platform to engineering orgs, now adding AI features. Competes with GitHub, Atlassian and JFrog.",
-   "context_source": "posting",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns self-hosted and air-gapped AI: which customer models GitLab supports, plus pricing evidence.",
-   "source": "posting",
-   "why": [
-    "Remote US, staff, $168-277K",
-    "Regulated/offline customers, partial",
-    "AI model serving; no data axis"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, AI Custom Models",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cec9ec397d11&co=GitLab&ti=Staff%20Product%20Manager%2C%20AI%20Custom%20Models",
-  "company_about": "Sells a subscription DevOps platform to engineering orgs, now adding AI features. Competes with GitHub, Atlassian and JFrog.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns an AI-first product area and rebuilds the design system; human-agent workflows, evals, pilots.",
   "bucket": "Remote (US)",
@@ -2960,6 +2963,76 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8dbdeddcbb8b&co=Lyft&ti=Senior%20Product%20Manager%2C%20Rider%20Products%20%26%20Experience",
   "company_about": "Operates a two-sided rideshare and bike/scooter marketplace in the US and Canada. Earns a take rate on rides and subscriptions. Competes with Uber and Waymo.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "blurb": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
+  "bucket": "Remote (US)",
+  "comp": "$168\u2013286K",
+  "company": "gitlab",
+  "company_display": "GitLab",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-21T21:48:15.477608+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Staff PM, remote US, $168-286K",
+    "hi"
+   ],
+   [
+    "Security/compliance-adjacent platform",
+    "hi"
+   ],
+   [
+    "Growth/GTM-heavy; commercial only",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "fa96c617de9f",
+  "last_seen": "2026-12-22",
+  "liked": true,
+  "location": "Remote, United States",
+  "posted": "2026-12-21T10:26:33-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 55,
+  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +24",
+  "sector": "devtools",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "status": "interested",
+  "status_at": "2026-12-22T00:47:04.096Z",
+  "summary": {
+   "at": "2026-12-21T23:46:17Z",
+   "company": "GitLab sells a DevSecOps platform used by 50M+ registered users and over half the Fortune 100.",
+   "context": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
+   "source": "posting",
+   "why": [
+    "Staff PM, remote US, $168-286K",
+    "Security/compliance-adjacent platform",
+    "Growth/GTM-heavy; commercial only"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Secrets Manager",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "company_about": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "We are proof that better-for-the-customer and better-for-the-business can be one in the same.",
@@ -4604,76 +4677,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c5b60dce19fd&co=Mixpanel&ti=Senior%20Product%20Manager%20-%20AI%20Engine",
   "company_about": "Mixpanel is a product analytics platform used by 29,000+ companies.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Mixpanel&network=%5B%22S%22%5D"
- },
- {
-  "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
-  "blurb": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
-  "bucket": "Remote (US)",
-  "comp": "$168\u2013286K",
-  "company": "gitlab",
-  "company_display": "GitLab",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-21T21:48:15.477608+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Staff PM, remote US, $168-286K",
-    "hi"
-   ],
-   [
-    "Security/compliance-adjacent platform",
-    "hi"
-   ],
-   [
-    "Growth/GTM-heavy; commercial only",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "fa96c617de9f",
-  "last_seen": "2026-12-22",
-  "location": "Remote, United States",
-  "posted": "2026-12-21T10:26:33-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 47,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +16",
-  "sector": "devtools",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-21T23:46:17Z",
-   "company": "GitLab sells a DevSecOps platform used by 50M+ registered users and over half the Fortune 100.",
-   "context": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
-   "context_source": "posting",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
-   "source": "posting",
-   "why": [
-    "Staff PM, remote US, $168-286K",
-    "Security/compliance-adjacent platform",
-    "Growth/GTM-heavy; commercial only"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Secrets Manager",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-22T00:47:04.096Z",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fa96c617de9f&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "company_about": "GitLab is a public company selling a single platform for source control, CI/CD and security. It competes with GitHub, Atlassian and Jenkins-style toolchains, and earns subscription revenue from self-managed and SaaS tiers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
@@ -9610,6 +9613,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Duolingo&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Product",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "gitlab",
+  "company_display": "GitLab",
+  "company_line": null,
+  "company_name": "GitLab",
+  "emailed": false,
+  "first_seen": "2026-12-22T03:28:51.074400+00:00",
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "35a03cc3f935",
+  "last_seen": "2026-12-22",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-22T00:00:07+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Staff Product Manager, Secrets Manager",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.",
   "blurb": "Owns agentic activation: AI agents driving audiences, ads, email and workflows across customers' GTM channels.",
   "bucket": "Remote (US)",
@@ -10009,7 +10059,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-21T23:46:36.759518+00:00",
+  "verified_at": "2026-12-22T07:36:13.568516+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -10284,36 +10334,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Vetcove&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Uplift",
-  "company": "adyen",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8245563",
-  "posted": "2026-12-21T19:21:35-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$202\u2013302K",
-  "bucket": "SF / Bay",
-  "sector": "fintech",
-  "blurb": "Senior Product Manager, Uplift As a Senior Product Manager on the Uplift team, you will own the products that use AI and Machine learning to make the best decision for every payment, helping merchants win more approvals at lower cost. You will scope, design \u2026",
-  "role_pts": 7,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T03:28:51.074400+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "Adyen",
   "about": "At Adyen, everything we do is engineered for ambition.",
-  "signals": [
-   "AI/LLM",
-   "B2B"
-  ],
-  "id": "82fbbb08036c",
-  "score": 31,
-  "role10": 1,
-  "tier": "other",
-  "target": null,
+  "blurb": "Senior Product Manager, Uplift As a Senior Product Manager on the Uplift team, you will own the products that use AI and Machine learning to make the best decision for every payment, helping merchants win more approvals at lower cost. You will scope, design \u2026",
+  "bucket": "SF / Bay",
+  "comp": "$202\u2013302K",
+  "company": "adyen",
+  "company_display": "Adyen",
   "company_line": null,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-22T03:28:51.074400+00:00",
   "fit_tags": [
    [
     "fintech",
@@ -10332,6 +10362,26 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "82fbbb08036c",
+  "last_seen": "2026-12-22",
+  "location": "San Francisco",
+  "posted": "2026-12-21T19:21:35-05:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 31,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "other",
+  "title": "Senior Product Manager, Uplift",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8245563",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
   "company_about": "To maintain our momentum, we need people to join us in finding new ways of solving our unique challenges - people like you",
@@ -10815,53 +10865,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Handshake&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Secrets Manager",
-  "company": "gitlab",
-  "location": "Remote (USA Only)",
-  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-22T00:00:07+00:00",
-  "source": "wwr",
-  "company_name": "GitLab",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T03:28:51.074400+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "GitLab",
-  "about": "",
-  "signals": [],
-  "id": "35a03cc3f935",
-  "score": 26,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns the product roadmap, self-serve developer experience, and pricing for Tigris's core object storage platform for AI agents.",
   "bucket": "Remote (US)",
@@ -11183,69 +11186,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e388e0a92d99&co=Pinterest&ti=Senior%20Product%20Manager%2C%20Deceptive%20Content",
   "company_about": "Pinterest is a visual discovery platform for ideas and shopping.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Lead PM for the engagement product area; details not stated in the listing.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "lattice",
-  "company_display": "Lattice",
-  "company_line": null,
-  "company_name": "Lattice",
-  "emailed": true,
-  "first_seen": "2026-11-22T20:26:42.369984+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "HR SaaS, no data/energy axis",
-    "hi"
-   ],
-   [
-    "Remote, but 'Anywhere' not US-only",
-    "hi"
-   ],
-   [
-    "Lead PM level matches seniority",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f223c290c22e",
-  "last_seen": "2026-11-25",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-22T06:01:42+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-22T23:45:56Z",
-   "company": "Lattice makes people-management software (HR, performance, engagement).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Lead PM for the engagement product area; details not stated in the listing.",
-   "source": "fallback",
-   "why": [
-    "HR SaaS, no data/energy axis",
-    "Remote, but 'Anywhere' not US-only",
-    "Lead PM level matches seniority"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Product Manager, Engagement",
-  "url": "https://weworkremotely.com/remote-jobs/lattice-lead-product-manager-engagement",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f223c290c22e&co=Lattice&ti=Lead%20Product%20Manager%2C%20Engagement",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f223c290c22e&co=Lattice&ti=Lead%20Product%20Manager%2C%20Engagement",
-  "company_about": "Lattice makes people-management software (HR, performance, engagement).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
  },
  {
   "about": "Fleetio is also a proud founding member of the Rails Foundation !",
@@ -12337,7 +12277,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-21T23:46:36.759518+00:00",
+  "verified_at": "2026-12-22T07:36:13.568516+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
