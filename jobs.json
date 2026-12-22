@@ -2341,58 +2341,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager, AI Security Operations",
-  "company": "secureframe",
-  "location": "New York, NY / Remote",
-  "url": "https://jobs.ashbyhq.com/secureframe/4df1e670-eb0d-4edb-8b96-c08165e8ce8b",
-  "posted": "2026-12-10T06:45:57.486000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$120K \u2013 $180K",
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "About the role Attackers are using AI to find weaknesses and launch attacks faster than ever, at all hours and against companies of every size. Every company needs 24/7 security, but for most of them a round-the-clock security team is out of reach.",
-  "role_pts": 29,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T14:05:44.806049+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "Secureframe",
   "about": "At Secureframe , we are not just a company; we are at the forefront of revolutionizing cybersecurity for businesses of every size.",
+  "blurb": "Own the AI SOC product: detection and playbook library, AI-versus-analyst handoff, audit trail, metrics, launch and pricing input.",
+  "bucket": "Remote (US)",
+  "comp": "$120K \u2013 $180K",
+  "company": "secureframe",
+  "company_display": "Secureframe",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-22T14:05:44.806049+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Compliance domain matches his background",
+    "hi"
+   ],
+   [
+    "Wants 3+ years in security ops, which he lacks",
+    "hi"
+   ],
+   [
+    "Hybrid NYC; remote only for exceptional hires",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "6be2e34981e2",
+  "last_seen": "2026-12-22",
+  "location": "New York, NY / Remote",
+  "posted": "2026-12-10T06:45:57.486000+00:00",
+  "role10": 6,
+  "role_pts": 29,
+  "score": 64,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 29",
+  "sector": "compliance",
   "signals": [
    "ai",
    "energy",
    "compliance"
   ],
-  "id": "6be2e34981e2",
-  "score": 64,
-  "role10": 6,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 29",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "compliance",
-    "hi"
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "Secureframe: compliance automation and security platform for businesses; VC-backed (Kleiner Perkins, Gradient).",
+   "context": "Secureframe sells software that automates security and compliance programs (SOC 2, ISO 27001, CMMC) with expert services, and is now adding an AI SOC. It sells to small and mid-sized companies and competes with Vanta and Drata.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Own the AI SOC product: detection and playbook library, AI-versus-analyst handoff, audit trail, metrics, launch and pricing input.",
+   "source": "posting",
+   "why": [
+    "Compliance domain matches his background",
+    "Wants 3+ years in security ops, which he lacks",
+    "Hybrid NYC; remote only for exceptional hires"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager, AI Security Operations",
+  "url": "https://jobs.ashbyhq.com/secureframe/4df1e670-eb0d-4edb-8b96-c08165e8ce8b",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6be2e34981e2&co=Secureframe&ti=Product%20Manager%2C%20AI%20Security%20Operations",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6be2e34981e2&co=Secureframe&ti=Product%20Manager%2C%20AI%20Security%20Operations",
-  "company_about": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
+  "company_about": "Secureframe sells software that automates security and compliance programs (SOC 2, ISO 27001, CMMC) with expert services, and is now adding an AI SOC. It sells to small and mid-sized companies and competes with Vanta and Drata.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Secureframe&network=%5B%22S%22%5D"
  },
  {
@@ -4400,50 +4414,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Twilio&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager",
-  "company": "jobgether",
-  "location": "San Francisco Bay Area",
-  "url": "https://jobs.lever.co/jobgether/59ac0568-eded-491c-9ee8-8366adc3c280",
-  "posted": "2026-12-22T13:16:03.300000+00:00",
-  "source": "lever",
-  "company_name": "",
-  "comp": null,
-  "bucket": "SF / Bay",
-  "sector": "health",
-  "blurb": "We are seeking an experienced Product Manager to drive the development and enhancement of innovative healthcare solutions. In this role, you will translate market needs and customer feedback into product requirements, features, and strategic roadmaps.",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T14:05:44.806049+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "Jobgether",
   "about": "",
-  "signals": [],
-  "id": "02dd51c0cd45",
-  "score": 48,
-  "role10": 0,
-  "tier": "good",
-  "target": null,
+  "blurb": "Turn customer feedback into requirements and roadmaps for healthcare products, run Agile delivery and validate new features.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "jobgether",
+  "company_display": "Jobgether",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-22T14:05:44.806049+00:00",
   "fit_tags": [
    [
-    "health",
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Health domain, but employer and product unknown",
     "hi"
    ],
    [
-    "no axis match",
-    "dim"
+    "Un-leveled and vague; no seniority or pay",
+    "hi"
    ],
    [
-    "you liked similar",
+    "Listed Bay Area but described as remote US",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "02dd51c0cd45",
+  "last_seen": "2026-12-22",
+  "location": "San Francisco Bay Area",
+  "posted": "2026-12-22T13:16:03.300000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 48,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "sector": "health",
+  "signals": [],
+  "source": "lever",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "Unnamed healthcare software company, listed by Jobgether on its behalf; size and stage not stated.",
+   "context": "Jobgether is a job-matching platform that lists roles for partner employers and has the partner handle applications. The actual employer is not named, so its product, funding and competitors cannot be placed (unclear).",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Turn customer feedback into requirements and roadmaps for healthcare products, run Agile delivery and validate new features.",
+   "source": "posting",
+   "why": [
+    "Health domain, but employer and product unknown",
+    "Un-leveled and vague; no seniority or pay",
+    "Listed Bay Area but described as remote US"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager",
+  "url": "https://jobs.lever.co/jobgether/59ac0568-eded-491c-9ee8-8366adc3c280",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=02dd51c0cd45&co=Jobgether&ti=Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=02dd51c0cd45&co=Jobgether&ti=Product%20Manager",
-  "company_about": "",
+  "company_about": "Jobgether is a job-matching platform that lists roles for partner employers and has the partner handle applications. The actual employer is not named, so its product, funding and competitors cannot be placed (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
@@ -6525,6 +6557,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Bitwarden&network=%5B%22S%22%5D"
  },
  {
+  "about": "At Secureframe , we are not just a company; we are at the forefront of revolutionizing cybersecurity for businesses of every size.",
+  "blurb": "Own several new bets across AI security and product-led growth, from discovery and AI-built prototypes to launch and marketing.",
+  "bucket": "Remote (US)",
+  "comp": "$120K \u2013 $180K",
+  "company": "secureframe",
+  "company_display": "Secureframe",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-22T14:05:44.806049+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Compliance/regulated domain is a match",
+    "hi"
+   ],
+   [
+    "Un-leveled PM; broad growth and marketing scope",
+    "hi"
+   ],
+   [
+    "Hybrid NYC office, ~30% in person",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "0ea3f6dab944",
+  "last_seen": "2026-12-22",
+  "location": "New York, NY / Remote",
+  "posted": "2026-12-16T06:32:39.370000+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 35,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 0",
+  "sector": "compliance",
+  "signals": [],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "Secureframe: compliance automation and security platform for businesses; VC-backed (Kleiner Perkins, Gradient).",
+   "context": "Secureframe sells software that automates security and compliance programs (SOC 2, ISO 27001, CMMC) with expert services, and is now adding an AI SOC. It sells to small and mid-sized companies and competes with Vanta and Drata.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Own several new bets across AI security and product-led growth, from discovery and AI-built prototypes to launch and marketing.",
+   "source": "posting",
+   "why": [
+    "Compliance/regulated domain is a match",
+    "Un-leveled PM; broad growth and marketing scope",
+    "Hybrid NYC office, ~30% in person"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Product Manager",
+  "url": "https://jobs.ashbyhq.com/secureframe/8b212d41-6b62-43ea-bfd3-2062995fc413",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0ea3f6dab944&co=Secureframe&ti=Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0ea3f6dab944&co=Secureframe&ti=Product%20Manager",
+  "company_about": "Secureframe sells software that automates security and compliance programs (SOC 2, ISO 27001, CMMC) with expert services, and is now adding an AI SOC. It sells to small and mid-sized companies and competes with Vanta and Drata.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Secureframe&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the search-to-booking APIs: speed, booking success rates and supplier connectivity.",
   "bucket": "Remote (US)",
@@ -6656,6 +6753,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a5432bb2ad4&co=Grow-Therapy&ti=Staff%20Product%20Manager%2C%20Strategic%20Partnerships",
   "company_about": "Grow Therapy: mental-health marketplace linking providers, insurers, patients; Series D at $3B valuation.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Grow-Therapy&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Staff PM for the Secrets Manager product; the posting text could not be read, so scope is inferred from the title.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "gitlab",
+  "company_display": "GitLab",
+  "company_line": null,
+  "company_name": "GitLab",
+  "emailed": false,
+  "first_seen": "2026-12-22T03:28:51.074400+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Staff-level PM, remote USA",
+    "hi"
+   ],
+   [
+    "Developer security tool, not his domain",
+    "hi"
+   ],
+   [
+    "Posting unreadable; scope unconfirmed",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "35a03cc3f935",
+  "last_seen": "2026-12-22",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-22T00:00:07+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 34,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "GitLab: DevSecOps platform company; this role covers its Secrets Manager product (details unconfirmed).",
+   "context": "GitLab sells a single DevSecOps platform covering source control, CI/CD and security, from open-core software and paid subscriptions, and is publicly listed. It competes with GitHub (Microsoft), Atlassian and JFrog.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Staff PM for the Secrets Manager product; the posting text could not be read, so scope is inferred from the title.",
+   "source": "fallback",
+   "why": [
+    "Staff-level PM, remote USA",
+    "Developer security tool, not his domain",
+    "Posting unreadable; scope unconfirmed"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Staff Product Manager, Secrets Manager",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
+  "company_about": "GitLab sells a single DevSecOps platform covering source control, CI/CD and security, from open-core software and paid subscriptions, and is publicly listed. It competes with GitHub (Microsoft), Atlassian and JFrog.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals.",
@@ -6992,6 +7154,75 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=d97f99f56851&co=Valon&ti=Senior%20Product%20Manager%2C%20Product%20Infrastructure",
   "company_about": "Valon is an AI platform for regulated mortgage servicing; Series D, $2.3B valuation, powers 1 in 6 US mortgages.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Valon&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "At Adyen, everything we do is engineered for ambition.",
+  "blurb": "Own AI/ML products that raise payment approval rates and cut processing costs, working with data science to ship models.",
+  "bucket": "SF / Bay",
+  "comp": "$202\u2013302K",
+  "company": "adyen",
+  "company_display": "Adyen",
+  "company_line": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-22T03:28:51.074400+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Senior PM, ML/data product, SF office",
+    "hi"
+   ],
+   [
+    "$201.6K-$302.4K base is above his target",
+    "hi"
+   ],
+   [
+    "Payments, not climate or public-good mission",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "82fbbb08036c",
+  "last_seen": "2026-12-22",
+  "location": "San Francisco",
+  "posted": "2026-12-21T19:21:35-05:00",
+  "role10": 1,
+  "role_pts": 7,
+  "score": 31,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +8",
+  "sector": "fintech",
+  "signals": [
+   "AI/LLM",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "Adyen: global payments platform serving Meta, Uber, OpenAI and Microsoft; public company.",
+   "context": "Adyen is a Netherlands-based, publicly listed payments company providing acquiring, processing and financial products on one platform. It earns fees on payment volume and competes with Stripe, Worldpay and Checkout.com.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Own AI/ML products that raise payment approval rates and cut processing costs, working with data science to ship models.",
+   "source": "posting",
+   "why": [
+    "Senior PM, ML/data product, SF office",
+    "$201.6K-$302.4K base is above his target",
+    "Payments, not climate or public-good mission",
+    "In office at least 3 days a week"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Uplift",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8245563",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
+  "company_about": "Adyen is a Netherlands-based, publicly listed payments company providing acquiring, processing and financial products on one platform. It earns fees on payment volume and competes with Stripe, Worldpay and Checkout.com.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8248,6 +8479,71 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
   "company_about": "Horizon3 sells NodeZero subscriptions to enterprises, government, MSSPs and consulting pentesters, who use it to find and verify exploitable attack paths. It competes with Pentera, Rapid7 and other automated security validation vendors.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Be the first product owner for workforce management: time and pay approvals, schedules, credential tracking and staff training for care teams.",
+  "bucket": "Remote (US)",
+  "comp": "$135\u2013150K",
+  "company": "hi-rasmus",
+  "company_display": "Hi Rasmus",
+  "company_line": null,
+  "company_name": "Hi Rasmus",
+  "emailed": false,
+  "first_seen": "2026-12-22T14:05:44.806049+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Senior PM, remote US, health domain",
+    "hi"
+   ],
+   [
+    "$135-150K base is below target range",
+    "hi"
+   ],
+   [
+    "Workforce/HR-style tooling, not data platform",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "c05529ae1e54",
+  "last_seen": "2026-12-22",
+  "location": "Remote (US Only)",
+  "posted": "2026-12-21T13:20:09+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "remoteok",
+  "summary": {
+   "at": "2026-12-22T14:46:27Z",
+   "company": "Hi Rasmus: clinical software platform for autism care organizations, used by 1,000+ organizations.",
+   "context": "Hi Rasmus sells practice and clinical software to ABA autism therapy providers (scheduling, treatment planning, training, billing). It is a Denmark-founded company with a US customer base, funded by software subscriptions. Competitors include CentralReach and Raven Health.",
+   "context_source": "posting",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Be the first product owner for workforce management: time and pay approvals, schedules, credential tracking and staff training for care teams.",
+   "source": "posting",
+   "why": [
+    "Senior PM, remote US, health domain",
+    "$135-150K base is below target range",
+    "Workforce/HR-style tooling, not data platform"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Workforce Management & Staff Competency",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c05529ae1e54&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20%26%20Staff%20Competency",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c05529ae1e54&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20%26%20Staff%20Competency",
+  "company_about": "Hi Rasmus sells practice and clinical software to ABA autism therapy providers (scheduling, treatment planning, training, billing). It is a Denmark-founded company with a US customer base, funded by software subscriptions. Competitors include CentralReach and Raven Health.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hi+Rasmus&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -9644,49 +9940,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lattice&network=%5B%22S%22%5D"
  },
  {
-  "title": "Product Manager",
-  "company": "secureframe",
-  "location": "New York, NY / Remote",
-  "url": "https://jobs.ashbyhq.com/secureframe/8b212d41-6b62-43ea-bfd3-2062995fc413",
-  "posted": "2026-12-16T06:32:39.370000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$120K \u2013 $180K",
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "About the role We're looking for a product builder to take on our biggest new bets across AI security and product-led growth. This isn't a PM role for one project.",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T14:05:44.806049+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "Secureframe",
-  "about": "At Secureframe , we are not just a company; we are at the forefront of revolutionizing cybersecurity for businesses of every size.",
-  "signals": [],
-  "id": "0ea3f6dab944",
-  "score": 35,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "summary": null,
-  "fit_tags": [
-   [
-    "compliance",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=0ea3f6dab944&co=Secureframe&ti=Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0ea3f6dab944&co=Secureframe&ti=Product%20Manager",
-  "company_about": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Secureframe&network=%5B%22S%22%5D"
- },
- {
   "about": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
   "blurb": "Acts as GM for the kids and family business: sign-up, family accounts, parental controls and revenue.",
   "bucket": "Seattle",
@@ -9756,53 +10009,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8b6618ff54f7&co=Duolingo&ti=Senior%20Staff%20Product%20Manager%2C%20Kids",
   "company_about": "Duolingo sells subscriptions (Super, Max) and ads to consumers learning languages, math and music. Competitors include Babbel, Busuu and Khan Academy. Its mission is education access.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Duolingo&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Product",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "gitlab",
-  "company_display": "GitLab",
-  "company_line": null,
-  "company_name": "GitLab",
-  "emailed": false,
-  "first_seen": "2026-12-22T03:28:51.074400+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "35a03cc3f935",
-  "last_seen": "2026-12-22",
-  "location": "Remote (USA Only)",
-  "posted": "2026-12-22T00:00:07+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 34,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Secrets Manager",
-  "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-secrets-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=35a03cc3f935&co=GitLab&ti=Staff%20Product%20Manager%2C%20Secrets%20Manager",
-  "company_about": "GitLab is a software forge primarily developed by GitLab Inc.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=GitLab&network=%5B%22S%22%5D"
  },
  {
   "about": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.",
@@ -10204,7 +10410,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-22T07:36:13.568516+00:00",
+  "verified_at": "2026-12-22T14:46:52.338153+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -10477,60 +10683,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=34f04cc4466f&co=Vetcove&ti=Senior%20Product%20Manager",
   "company_about": "Vetcove runs a veterinary procurement marketplace, e-commerce and practice management; YC-backed.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Vetcove&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Adyen, everything we do is engineered for ambition.",
-  "blurb": "Senior Product Manager, Uplift As a Senior Product Manager on the Uplift team, you will own the products that use AI and Machine learning to make the best decision for every payment, helping merchants win more approvals at lower cost. You will scope, design \u2026",
-  "bucket": "SF / Bay",
-  "comp": "$202\u2013302K",
-  "company": "adyen",
-  "company_display": "Adyen",
-  "company_line": null,
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2026-12-22T03:28:51.074400+00:00",
-  "fit_tags": [
-   [
-    "fintech",
-    "mid"
-   ],
-   [
-    "AI/LLM",
-    "mid"
-   ],
-   [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "82fbbb08036c",
-  "last_seen": "2026-12-22",
-  "location": "San Francisco",
-  "posted": "2026-12-21T19:21:35-05:00",
-  "role10": 1,
-  "role_pts": 7,
-  "score": 31,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 7 \u00b7 your \ud83d\udc4d +8",
-  "sector": "fintech",
-  "signals": [
-   "AI/LLM",
-   "B2B"
-  ],
-  "source": "greenhouse",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Uplift",
-  "url": "https://job-boards.greenhouse.io/adyen/jobs/8245563",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=82fbbb08036c&co=Adyen&ti=Senior%20Product%20Manager%2C%20Uplift",
-  "company_about": "To maintain our momentum, we need people to join us in finding new ways of solving our unique challenges - people like you",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Adyen&network=%5B%22S%22%5D"
  },
  {
   "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
@@ -12422,7 +12574,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-22T07:36:13.568516+00:00",
+  "verified_at": "2026-12-22T14:46:52.338153+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
@@ -13029,49 +13181,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
- },
- {
-  "title": "Senior Product Manager, Workforce Management & Staff Competency",
-  "company": "hi-rasmus",
-  "location": "Remote (US Only)",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-workforce-management-staff-competency-hi-rasmus-1139361",
-  "posted": "2026-12-21T13:20:09+00:00",
-  "source": "remoteok",
-  "company_name": "Hi Rasmus",
-  "comp": "$135\u2013150K",
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-22T14:05:44.806049+00:00",
-  "last_seen": "2026-12-22",
-  "company_display": "Hi Rasmus",
-  "about": "",
-  "signals": [],
-  "id": "c05529ae1e54",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c05529ae1e54&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20%26%20Staff%20Competency",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c05529ae1e54&co=Hi%20Rasmus&ti=Senior%20Product%20Manager%2C%20Workforce%20Management%20%26%20Staff%20Competency",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hi+Rasmus&network=%5B%22S%22%5D"
  },
  {
   "about": "",
