@@ -31,7 +31,7 @@
   ],
   "hidden": false,
   "id": "de0e2ad2a85c",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "San Francisco, California, United States of America",
   "posted": "2026-10-20T00:00:00+00:00",
@@ -105,7 +105,7 @@
   ],
   "hidden": false,
   "id": "7fc01bbadc22",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "Fremont, California, United States of America",
   "posted": "2026-12-04T00:00:00+00:00",
@@ -179,7 +179,7 @@
   ],
   "hidden": false,
   "id": "f4ee6c7143ab",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "San Francisco, CA, United States",
   "posted": "2026-12-14T00:00:00+00:00",
@@ -330,7 +330,7 @@
   ],
   "hidden": false,
   "id": "dddb71cd0ba5",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "San Francisco, CA, United States / Berkeley, CA, United States",
   "posted": "2026-12-01T00:00:00+00:00",
@@ -403,7 +403,7 @@
   ],
   "hidden": false,
   "id": "4bc998ae81db",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "Oakland, California, United States of America",
   "posted": "2026-12-15T00:00:00+00:00",
@@ -446,81 +446,6 @@
   "where": "East Bay \u00b7 Oakland, CA"
  },
  {
-  "about": "",
-  "blurb": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
-  "bucket": "Remote (US)",
-  "city": "",
-  "comp": null,
-  "company": "eversana1",
-  "company_display": "EVERSANA",
-  "company_line": null,
-  "company_name": "EVERSANA",
-  "emailed": true,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "MSL family: not yet ruled on",
-    "hi"
-   ],
-   [
-    "MSN accepted among advanced degrees",
-    "hi"
-   ],
-   [
-    "50% travel; listing shows Los Angeles/remote",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e087625b7fc0",
-  "last_seen": "2026-12-21",
-  "liked": true,
-  "location": "Los Angeles, CA, United States / Remote",
-  "posted": "2026-10-16T19:53:41.939000+00:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 62,
-  "score_why": "industry role sector 32 \u00b7 sector feedback +2 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
-  "sector": "industry role",
-  "signals": [
-   "research",
-   "MSN",
-   "remote",
-   "industry"
-  ],
-  "source": "smartrecruiters",
-  "status": "interested",
-  "status_at": "2026-12-19T00:47:01.543Z",
-  "summary": {
-   "at": "2026-12-18T23:46:08Z",
-   "company": "EVERSANA is a life-sciences commercial services firm; this role serves a client in NMIBC (bladder cancer).",
-   "context": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
-   "context_source": "homepage",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
-   "source": "posting",
-   "why": [
-    "MSL family: not yet ruled on",
-    "MSN accepted among advanced degrees",
-    "50% travel; listing shows Los Angeles/remote"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Medical Science Liaison/Senior Medical Science Liaison - Oncology - West",
-  "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000156073059",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
-  "company_about": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
-  "li2": "",
-  "where": "Remote (US)"
- },
- {
   "about": "We are recruiting a Clinical Nurse (RN) to provide hands-on care in a medical oncology clinic, supporting patient and family education, and coordinating comprehensive nursing care.",
   "blurb": "Clinic RN in medical oncology: hands-on care, patient and family education, and coordination of nursing care.",
   "bucket": "East Bay",
@@ -552,7 +477,7 @@
   ],
   "hidden": false,
   "id": "c27becfbf0ee",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "PLEASANTON, California, United States of America / EMERYVILLE, California, United States of America",
   "posted": "2026-12-08T00:00:00+00:00",
@@ -625,7 +550,7 @@
   ],
   "hidden": false,
   "id": "07892b1d4ad8",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "liked": true,
   "location": "Remote ",
   "posted": "2026-11-19T19:13:02-05:00",
@@ -668,6 +593,138 @@
  },
  {
   "about": "",
+  "blurb": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
+  "bucket": "Remote (US)",
+  "city": "",
+  "comp": null,
+  "company": "eversana1",
+  "company_display": "EVERSANA",
+  "company_line": null,
+  "company_name": "EVERSANA",
+  "emailed": true,
+  "first_seen": "2026-12-18T23:04:51.015792+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "MSL family: not yet ruled on",
+    "hi"
+   ],
+   [
+    "MSN accepted among advanced degrees",
+    "hi"
+   ],
+   [
+    "50% travel; listing shows Los Angeles/remote",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e087625b7fc0",
+  "last_seen": "2026-12-22",
+  "liked": true,
+  "location": "Los Angeles, CA, United States / Remote",
+  "posted": "2026-10-16T19:53:41.939000+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 44,
+  "score_why": "industry role sector 14 \u00b7 sector feedback +2 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
+  "sector": "industry role",
+  "signals": [
+   "research",
+   "MSN",
+   "remote",
+   "industry"
+  ],
+  "source": "smartrecruiters",
+  "status": "interested",
+  "status_at": "2026-12-19T00:47:01.543Z",
+  "summary": {
+   "at": "2026-12-18T23:46:08Z",
+   "company": "EVERSANA is a life-sciences commercial services firm; this role serves a client in NMIBC (bladder cancer).",
+   "context": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
+   "context_source": "homepage",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Field MSL engaging bladder cancer experts and institutions in a territory with scientific, non-promotional exchange.",
+   "source": "posting",
+   "why": [
+    "MSL family: not yet ruled on",
+    "MSN accepted among advanced degrees",
+    "50% travel; listing shows Los Angeles/remote"
+   ]
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Medical Science Liaison/Senior Medical Science Liaison - Oncology - West",
+  "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000156073059",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e087625b7fc0&co=EVERSANA&ti=Medical%20Science%20Liaison%2FSenior%20Medical%20Science%20Liaison%20-%20Oncology%20-%20West",
+  "company_about": "EVERSANA provides outsourced commercial and medical affairs services to pharma and biotech, including field medical teams. It competes with other contract commercialization firms such as Syneos Health and IQVIA.",
+  "li2": "",
+  "where": "Remote (US)"
+ },
+ {
+  "title": "Staff Nurse II - Oncology",
+  "company": "www.kaiserpermanentejobs.org#ca",
+  "location": "San Leandro, Alameda, CA, Onsite, Regular, Part-time, Night shift, 32 hours",
+  "url": "https://www.kaiserpermanentejobs.org/job/san-leandro/staff-nurse-ii-oncology/641/104905406064",
+  "posted": "2026-12-22T00:00:00+00:00",
+  "source": "radancy",
+  "company_name": "",
+  "comp": null,
+  "bucket": "East Bay",
+  "sector": "",
+  "blurb": "San Leandro, Alameda, CA, Onsite, Regular, Part-time, Night shift, 32 hours Department: San Leandro Hospital Med/Tele Unit 2 0201 Job Summary: The Registered Nurse (RN) II is a professional caregiver who assumes responsibility and accountability for a group \u2026",
+  "role_pts": 6,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T03:27:40.835999+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "Kaiser Permanente",
+  "about": "",
+  "signals": [
+   "part-time or per diem",
+   "0.8 FTE",
+   "off-hours"
+  ],
+  "city": "San Leandro, CA",
+  "id": "1c8c5fd07d8e",
+  "score": 34,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 28 \u00b7 role match 6",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "part-time or per diem",
+    "hi"
+   ],
+   [
+    "0.8 FTE",
+    "hi"
+   ],
+   [
+    "off-hours",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1c8c5fd07d8e&co=Kaiser%20Permanente&ti=Staff%20Nurse%20II%20-%20Oncology",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1c8c5fd07d8e&co=Kaiser%20Permanente&ti=Staff%20Nurse%20II%20-%20Oncology",
+  "company_about": "",
+  "li2": "",
+  "where": "East Bay \u00b7 San Leandro, CA"
+ },
+ {
+  "about": "",
   "blurb": "Supports drug safety work: signal detection, safety listings, and PV compliance with partners and a safety vendor.",
   "bucket": "Remote (US)",
   "city": "",
@@ -698,13 +755,13 @@
   ],
   "hidden": false,
   "id": "549a5989b145",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "location": "Remote",
   "posted": "2026-11-30T10:20:42-05:00",
   "role10": 3,
   "role_pts": 16,
-  "score": 50,
-  "score_why": "industry role sector 32 \u00b7 sector feedback +2 \u00b7 role match 16",
+  "score": 32,
+  "score_why": "industry role sector 14 \u00b7 sector feedback +2 \u00b7 role match 16",
   "sector": "industry role",
   "signals": [
    "research",
@@ -728,7 +785,7 @@
    ]
   },
   "target": null,
-  "tier": "good",
+  "tier": "other",
   "title": "Senior Safety Scientist",
   "url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4522087009",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=549a5989b145&co=Summit%20Therapeutics&ti=Senior%20Safety%20Scientist",
