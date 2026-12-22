@@ -3244,6 +3244,55 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager",
+  "company": "drata",
+  "location": "Hybrid - San Francisco / Remote",
+  "url": "https://jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a",
+  "posted": "2026-12-22T19:18:43.284000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$158\u2013242K",
+  "bucket": "SF / Bay",
+  "sector": "compliance",
+  "blurb": "Here's what makes the work itself worth showing up for: Problems without a playbook: You'll work at the edge of AI and security, building agentic governance, continuous compliance, and real-time trust verification to solve problems that don't have an \u2026",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T20:00:27.907070+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "Drata",
+  "about": "Drata is building the trust layer between great companies - automating compliance, managing risk, and helping organizations prove trust continuously as they scale.",
+  "signals": [
+   "compliance"
+  ],
+  "id": "5a9d31b1a3a2",
+  "score": 52,
+  "role10": 2,
+  "tier": "good",
+  "target": "b",
+  "company_line": "Compliance automation #2; Sr PM role open now",
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5a9d31b1a3a2&co=Drata&ti=Senior%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5a9d31b1a3a2&co=Drata&ti=Senior%20Product%20Manager",
+  "company_about": "Drata is building the trust layer between great companies - automating compliance, managing risk, and helping organizations prove trust continuously as they scale.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Drata&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
   "blurb": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
   "bucket": "Seattle",
@@ -7358,74 +7407,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Senior technical PM role; scope not visible in the listing.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "premier-global-links-llc",
-  "company_display": "Premier Global Links LLC",
-  "company_line": null,
-  "company_name": "Premier Global Links LLC",
-  "emailed": true,
-  "first_seen": "2026-11-22T20:26:42.369984+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Senior Technical PM matches",
-    "hi"
-   ],
-   [
-    "Remote US only",
-    "hi"
-   ],
-   [
-    "Domain unknown, no data signal",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f310954d30d9",
-  "last_seen": "2026-12-22",
-  "liked": true,
-  "location": "Remote (USA Only)",
-  "posted": "2026-11-22T17:00:55+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 28,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "",
-  "signals": [
-   "technical"
-  ],
-  "source": "wwr",
-  "status": "interested",
-  "status_at": "2026-11-22T21:29:45.434Z",
-  "summary": {
-   "at": "2026-11-22T23:45:56Z",
-   "company": "Premier Global Links LLC; business and product unclear from the listing (unclear).",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior technical PM role; scope not visible in the listing.",
-   "source": "fallback",
-   "why": [
-    "Senior Technical PM matches",
-    "Remote US only",
-    "Domain unknown, no data signal"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Technical Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f310954d30d9&co=Premier%20Global%20Links%20LLC&ti=Senior%20Technical%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f310954d30d9&co=Premier%20Global%20Links%20LLC&ti=Senior%20Technical%20Product%20Manager",
-  "company_about": "Premier Global Links LLC; business and product unclear from the listing (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Premier+Global+Links+LLC&network=%5B%22S%22%5D"
- },
- {
   "about": "ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike.",
   "blurb": "Owns new-user activation and onboarding for human and agent users, from signup to first value.",
   "bucket": "Seattle",
@@ -10622,6 +10603,53 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=TaskRabbit&network=%5B%22S%22%5D"
  },
  {
+  "title": "Principal Product Manager, Payments & Commerce",
+  "company": "jobgether",
+  "location": "San Francisco Bay Area",
+  "url": "https://jobs.lever.co/jobgether/5e502d1f-b927-472b-a558-242650b4ccea",
+  "posted": "2026-12-22T15:15:27.330000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "fintech",
+  "blurb": "In this role, you will lead the strategy and execution of a critical product domain spanning embedded payments, financial infrastructure, and commerce solutions. You will shape how businesses process transactions, manage revenue, and sell products and \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T20:00:27.907070+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "Jobgether",
+  "about": "",
+  "signals": [],
+  "id": "78c98443957f",
+  "score": 32,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "fintech",
+    "mid"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=78c98443957f&co=Jobgether&ti=Principal%20Product%20Manager%2C%20Payments%20%26%20Commerce",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=78c98443957f&co=Jobgether&ti=Principal%20Product%20Manager%2C%20Payments%20%26%20Commerce",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care.",
   "blurb": "Scales veterinary platforms for clinics and pet owners as a senior PM.",
   "bucket": "Remote (US)",
@@ -11807,6 +11835,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Butterflymx&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager, Integrations",
+  "company": "appgate-cybersecurity-inc",
+  "location": "Remote (US Only)",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
+  "posted": "2026-12-21T19:00:06+00:00",
+  "source": "remoteok",
+  "company_name": "AppGate Cybersecurity, Inc.",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T20:00:27.907070+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "AppGate Cybersecurity, Inc.",
+  "about": "",
+  "signals": [
+   "integrations"
+  ],
+  "id": "da3639315965",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "integrations",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=da3639315965&co=AppGate%20Cybersecurity%2C%20Inc.&ti=Senior%20Product%20Manager%2C%20Integrations",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=da3639315965&co=AppGate%20Cybersecurity%2C%20Inc.&ti=Senior%20Product%20Manager%2C%20Integrations",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=AppGate+Cybersecurity%2C+Inc.&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Likely owns product integrations with third-party systems, but the posting text was unavailable.",
   "bucket": "Remote (US)",
@@ -12463,6 +12536,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=00b88c1dbd80&co=Roo&ti=Senior%20Product%20Manager%20%28Relief%20to%20Hire%29",
   "company_about": "Roo runs a veterinary staffing and careers marketplace: 30,000+ vet professionals, 10,000+ animal hospitals.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Roo&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Catalyze360",
+  "company": "lilly",
+  "location": "US, San Francisco CA",
+  "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Senior-Product-Manager--Catalyze360_R-117736",
+  "posted": "2026-12-22T20:01:40.358049+00:00",
+  "source": "workday",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "R-117736",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T20:00:27.907070+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "Lilly",
+  "about": "",
+  "signals": [],
+  "id": "9ebaf721fbf6",
+  "score": 18,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lilly&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -13961,6 +14081,49 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3b55842c2e0a&co=Upstart&ti=Senior%20Product%20Manager",
   "company_about": "Upstart runs an AI lending marketplace where banks and credit unions originate loans it underwrites with ML. It earns referral and platform fees per loan. Competes with SoFi, LendingClub, and traditional FICO-based underwriting.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Upstart&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Wheelbase - Lead Product Manager, Enterprise Auto",
+  "company": "therideplatform",
+  "location": "San Francisco, California, United States",
+  "url": "https://apply.workable.com/j/889E15785B",
+  "posted": "2026-12-07T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-22T20:00:27.907070+00:00",
+  "last_seen": "2026-12-22",
+  "company_display": "Therideplatform",
+  "about": "",
+  "signals": [],
+  "id": "a39e52dfb234",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a39e52dfb234&co=Therideplatform&ti=Wheelbase%20-%20Lead%20Product%20Manager%2C%20Enterprise%20Auto",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a39e52dfb234&co=Therideplatform&ti=Wheelbase%20-%20Lead%20Product%20Manager%2C%20Enterprise%20Auto",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Therideplatform&network=%5B%22S%22%5D"
  },
  {
   "about": "",
