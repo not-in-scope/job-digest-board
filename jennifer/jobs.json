@@ -629,8 +629,8 @@
   "posted": "2026-10-16T19:53:41.939000+00:00",
   "role10": 4,
   "role_pts": 20,
-  "score": 44,
-  "score_why": "industry role sector 14 \u00b7 sector feedback +2 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
+  "score": 38,
+  "score_why": "industry role sector 14 \u00b7 sector feedback -4 \u00b7 role match 20 \u00b7 your \ud83d\udc4d +8",
   "sector": "industry role",
   "signals": [
    "research",
@@ -722,76 +722,5 @@
   "company_about": "",
   "li2": "",
   "where": "East Bay \u00b7 San Leandro, CA"
- },
- {
-  "about": "",
-  "blurb": "Supports drug safety work: signal detection, safety listings, and PV compliance with partners and a safety vendor.",
-  "bucket": "Remote (US)",
-  "city": "",
-  "comp": "$135\u2013155K",
-  "company": "summittherapeutics",
-  "company_display": "Summit Therapeutics",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-18T23:04:51.015792+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Drug-safety family: not yet ruled on",
-    "hi"
-   ],
-   [
-    "Nursing only one accepted degree; MSN preferred",
-    "hi"
-   ],
-   [
-    "Remote; $135-155K; little nursing practice",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "549a5989b145",
-  "last_seen": "2026-12-22",
-  "location": "Remote",
-  "posted": "2026-11-30T10:20:42-05:00",
-  "role10": 3,
-  "role_pts": 16,
-  "score": 32,
-  "score_why": "industry role sector 14 \u00b7 sector feedback +2 \u00b7 role match 16",
-  "sector": "industry role",
-  "signals": [
-   "research",
-   "MSN",
-   "industry"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-18T23:46:08Z",
-   "company": "Summit Therapeutics is a clinical-stage oncology biopharma running phase 3 trials of ivonescimab, HQ in Miami.",
-   "context": "Summit is a biopharmaceutical company developing ivonescimab, an investigational bispecific antibody, in lung, colorectal and genitourinary cancers. It is funded by capital markets and a licensing deal and competes with Merck (pembrolizumab) in lung cancer.",
-   "context_source": "posting",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Supports drug safety work: signal detection, safety listings, and PV compliance with partners and a safety vendor.",
-   "source": "posting",
-   "why": [
-    "Drug-safety family: not yet ruled on",
-    "Nursing only one accepted degree; MSN preferred",
-    "Remote; $135-155K; little nursing practice"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Safety Scientist",
-  "url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4522087009",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=549a5989b145&co=Summit%20Therapeutics&ti=Senior%20Safety%20Scientist",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=549a5989b145&co=Summit%20Therapeutics&ti=Senior%20Safety%20Scientist",
-  "company_about": "Summit is a biopharmaceutical company developing ivonescimab, an investigational bispecific antibody, in lung, colorectal and genitourinary cancers. It is funded by capital markets and a licensing deal and competes with Merck (pembrolizumab) in lung cancer.",
-  "li2": "",
-  "where": "Remote (US)"
  }
 ]
