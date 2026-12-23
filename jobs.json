@@ -1950,7 +1950,7 @@
   ],
   "hidden": false,
   "id": "c6cf1d9bbce5",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "liked": true,
   "location": "USA - Remote",
   "posted": "2026-12-05T03:46:48.025923+00:00",
@@ -1985,7 +1985,7 @@
   "tier": "strong",
   "title": "Principal AI Platform Product Manager",
   "url": "https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835",
-  "verified_at": "2026-12-15T20:22:59.191548+00:00",
+  "verified_at": "2026-12-23T07:18:45.949761+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c6cf1d9bbce5&co=Workiva&ti=Principal%20AI%20Platform%20Product%20Manager",
   "company_about": "Workiva sells SaaS that finance, audit and sustainability teams use to prepare SEC filings, ESG reports and controls evidence. Revenue is subscriptions. It competes with Donnelley Financial, Diligent and OneStream, and on ESG with Persefoni and Watershed.",
@@ -8509,7 +8509,7 @@
   ],
   "hidden": false,
   "id": "180ba228ca2c",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
   "liked": true,
   "location": "Remote (USA Only)",
   "posted": "2026-12-03T15:40:08+00:00",
@@ -8541,6 +8541,7 @@
   "tier": "good",
   "title": "Senior Product Manager",
   "url": "https://weworkremotely.com/remote-jobs/onit-senior-product-manager",
+  "verified_at": "2026-12-23T07:18:45.949761+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=180ba228ca2c&co=Onit&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=180ba228ca2c&co=Onit&ti=Senior%20Product%20Manager",
   "company_about": "Onit sells enterprise legal spend, contract and workflow management software to corporate legal departments. It competes with Thomson Reuters and Ironclad.",
@@ -10810,7 +10811,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-22T23:47:05.824608+00:00",
+  "verified_at": "2026-12-23T07:18:45.949761+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -11292,72 +11293,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=A2Z-Sync&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Senior PM for AI platform and ecosystem; details not retrieved.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "wrike",
-  "company_display": "Wrike",
-  "company_line": null,
-  "company_name": "Wrike",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Platform scope, AI",
-    "hi"
-   ],
-   [
-    "Remote anywhere, comp unstated",
-    "hi"
-   ],
-   [
-    "Posting unread, no sector fit",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "fcca99f3e49b",
-  "last_seen": "2026-12-23",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-23T06:00:42+00:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 30,
-  "score_why": "unknown sector 10 \u00b7 role match 20",
-  "sector": "",
-  "signals": [
-   "ai",
-   "platform"
-  ],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Wrike is a work management software company; posting text unavailable.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM for AI platform and ecosystem; details not retrieved.",
-   "source": "fallback",
-   "why": [
-    "Platform scope, AI",
-    "Remote anywhere, comp unstated",
-    "Posting unread, no sector fit"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, AI Platform & Ecosystem",
-  "url": "https://weworkremotely.com/remote-jobs/wrike-senior-product-manager-ai-platform-ecosystem",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fcca99f3e49b&co=Wrike&ti=Senior%20Product%20Manager%2C%20AI%20Platform%20%26%20Ecosystem",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fcca99f3e49b&co=Wrike&ti=Senior%20Product%20Manager%2C%20AI%20Platform%20%26%20Ecosystem",
-  "company_about": "Wrike is a work management software company; posting text unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Wrike&network=%5B%22S%22%5D"
- },
- {
   "about": "Our mission is to provide institutional-grade, blockchain-enabled investment products and services.",
   "blurb": "Owns roadmap for Ondo Network infrastructure: bridging, cross-chain settlement, intents, and solvers.",
   "bucket": "Remote (US)",
@@ -11593,6 +11528,7 @@
   "hidden": false,
   "id": "9ebaf721fbf6",
   "last_seen": "2026-12-23",
+  "liked": true,
   "location": "US, San Francisco CA",
   "posted": "2026-12-22T20:01:40.358049+00:00",
   "role10": 0,
@@ -11602,6 +11538,8 @@
   "sector": "",
   "signals": [],
   "source": "workday",
+  "status": "interested",
+  "status_at": "2026-12-23T01:15:10.773Z",
   "summary": {
    "at": "2026-12-22T23:46:45Z",
    "company": "Eli Lilly's Catalyze360 builds products that give early-stage biotechs capital, lab space, AI tools and expert support.",
@@ -11621,9 +11559,6 @@
   "tier": "other",
   "title": "Senior Product Manager, Catalyze360",
   "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Senior-Product-Manager--Catalyze360_R-117736",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-23T01:15:10.773Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
   "company_about": "Lilly is a large pharmaceutical company headquartered in Indianapolis with 50,000+ employees. Catalyze360 is its program for the biotech ecosystem, spanning Lilly Ventures, Gateway Labs and TuneLab. Peers include Pfizer, Novartis and Roche.",
@@ -13109,7 +13044,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-22T23:47:05.824608+00:00",
+  "verified_at": "2026-12-23T07:18:45.949761+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
