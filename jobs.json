@@ -9268,6 +9268,55 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Deaa6Ad2-D184-436B-B69E-17F761Da1D94&network=%5B%22S%22%5D"
  },
  {
+  "title": "Principal Product Manager, AI Systems (Remote)",
+  "company": "crowdstrike",
+  "location": "Remote (US Only)",
+  "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+  "posted": "2026-12-22T04:20:08+00:00",
+  "source": "remoteok",
+  "company_name": "CrowdStrike",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T14:07:02.669555+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "CrowdStrike",
+  "about": "",
+  "signals": [
+   "ai"
+  ],
+  "id": "036438b4a944",
+  "score": 44,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=036438b4a944&co=CrowdStrike&ti=Principal%20Product%20Manager%2C%20AI%20Systems%20%28Remote%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=036438b4a944&co=CrowdStrike&ti=Principal%20Product%20Manager%2C%20AI%20Systems%20%28Remote%29",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=CrowdStrike&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Customer-embedded PM shaping Glean deployments for manufacturing accounts.",
   "bucket": "Remote (US)",
@@ -10202,6 +10251,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ec7e6a5cb512&co=Abnormal%20Security&ti=Senior%20Product%20Manager%20-%20Cloud%20Email%20Security",
   "company_about": "Abnormal AI sells AI-native cloud email security to enterprises.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Abnormal+Security&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Compliance",
+  "company": "clickhouse",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-23T12:20:21+00:00",
+  "source": "wwr",
+  "company_name": "ClickHouse",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "datainfra",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T14:07:02.669555+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "ClickHouse",
+  "about": "",
+  "signals": [],
+  "id": "86bc5ae99717",
+  "score": 36,
+  "role10": 0,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=86bc5ae99717&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Compliance",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=86bc5ae99717&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Compliance",
+  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
  },
  {
   "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
@@ -11427,6 +11523,61 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cd5c0a3f24fb&co=Horizon3Ai&ti=Staff%20Product%20Manager%2C%20Firewall",
   "company_about": "NodeZero runs production-safe autonomous attacks to prove which vulnerabilities are exploitable. Buyers are security and IT ops teams, pentesters and MSSPs, paid by subscription. Competitors include Pentera, Rapid7 and Tenable.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager: Agent Tools",
+  "company": "constructor",
+  "location": "Remote",
+  "url": "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba",
+  "posted": "2026-12-23T13:14:13.915000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Senior Product Manager, Agent Tools About You You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers.",
+  "role_pts": 17,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T14:07:02.669555+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "Constructor",
+  "about": "We're passionate about maintaining this and work on the bleeding edge of AI to do so.",
+  "signals": [
+   "tools",
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "2b1a8f2763db",
+  "score": 27,
+  "role10": 3,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 17",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "tools",
+    "mid"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=2b1a8f2763db&co=Constructor&ti=Senior%20Product%20Manager%3A%20Agent%20Tools",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=2b1a8f2763db&co=Constructor&ti=Senior%20Product%20Manager%3A%20Agent%20Tools",
+  "company_about": "The only site search and product discovery built for ecommerce KPIs. Delivering superior experiences with AI, NLP, data and personalization.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Constructor&network=%5B%22S%22%5D"
  },
  {
   "about": "Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.",
@@ -13116,6 +13267,53 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a423a7d0afb1&co=Outreach&ti=Senior%20Product%20Manager%2C%20Conversation%20Intelligence",
   "company_about": "Outreach sells subscriptions to sales organizations for prospecting, conversation intelligence and forecasting. It competes with Salesloft, Gong and Clari.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Outreach&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager, Ads Ranking",
+  "company": "reddit",
+  "location": "Remote (US Only)",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
+  "posted": "2026-12-22T03:00:07+00:00",
+  "source": "remoteok",
+  "company_name": "Reddit",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "product",
+  "role_pts": -10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T14:07:02.669555+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "Reddit",
+  "about": "",
+  "signals": [],
+  "id": "658b35c9dd7a",
+  "score": 16,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=658b35c9dd7a&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=658b35c9dd7a&co=Reddit&ti=Senior%20Product%20Manager%2C%20Ads%20Ranking",
+  "company_about": "Reddit is a proprietary American social news website, news aggregator, forum and social media platform.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Reddit&network=%5B%22S%22%5D"
  },
  {
   "about": "",
