@@ -1086,6 +1086,60 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Product Manager I \u2013 Finance & Procurement Systems (Remote Eligible)",
+  "company": "smartsheet",
+  "location": "-REMOTE, USA-",
+  "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8512098",
+  "posted": "2026-12-23T14:42:53-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$135\u2013176K",
+  "bucket": "Remote (US)",
+  "sector": "compliance",
+  "blurb": "As Senior Product Manager I \u2013 Finance & Procurement Systems, you will own the Finance & Procurement systems ecosystem, including NetSuite, procurement systems such as Coupa and Omnea, tax systems such as Avalara, and integrations that support financial \u2026",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T19:48:14.836749+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "Smartsheet",
+  "about": "",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "id": "3e222c451d0a",
+  "score": 71,
+  "role10": 2,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "compliance",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
+  "company_about": "Smartsheet is a software as a service (SaaS) offering for collaboration and work management, developed and marketed by Smartsheet Inc.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Smartsheet&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
   "blurb": "Builds a 0-to-1 clearinghouse for tokenized equities: netting, margin, settlement across chains.",
   "bucket": "Remote (US)",
@@ -8550,71 +8604,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=AppGate+Cybersecurity%2C+Inc.&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Principal PM setting direction for large government product initiatives, plus advisory work.",
-  "bucket": "Remote (US)",
-  "comp": "$144\u2013176K",
-  "company": "codeforamerica",
-  "company_display": "Codeforamerica",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "Civic mission, public-sector",
-    "hi"
-   ],
-   [
-    "Principal level, Remote US",
-    "hi"
-   ],
-   [
-    "$144-176K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "676554fd108f",
-  "last_seen": "2026-12-23",
-  "location": "Remote (in the U.S.)",
-  "posted": "2026-11-23T12:29:55-05:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 20,
-  "score_why": "unknown sector 10 \u00b7 role match 10",
-  "sector": "",
-  "signals": [
-   "energy"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Code for America is a nonprofit helping governments deliver digital services.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM setting direction for large government product initiatives, plus advisory work.",
-   "source": "posting",
-   "why": [
-    "Civic mission, public-sector",
-    "Principal level, Remote US",
-    "$144-176K below target"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Principal Product Manager",
-  "url": "https://job-boards.greenhouse.io/codeforamerica/jobs/8404368",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=676554fd108f&co=Codeforamerica&ti=Principal%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=676554fd108f&co=Codeforamerica&ti=Principal%20Product%20Manager",
-  "company_about": "Code for America is a nonprofit helping governments deliver digital services.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Codeforamerica&network=%5B%22S%22%5D"
- },
- {
   "about": "Our mission is to make intelligent, personalized financial services accessible to everyone.",
   "blurb": "Owns a defined AI product subdomain end-to-end for bank and credit union customers.",
   "bucket": "SF / Bay",
@@ -15268,132 +15257,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1a01629ec0b2&co=Cwill-Us&ti=Product%20Manager%20Lead%2C%20Parcel%20Protection%20%28Ecommerce%20Insurance%29",
   "company_about": "Cwill (Workable listing): ecommerce parcel-protection insurance; posting text not retrievable (unclear).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Cwill-Us&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM role; scope not stated in available text.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "oportun",
-  "company_display": "Oportun",
-  "company_line": null,
-  "company_name": "Oportun",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Posting unread, little to judge",
-    "hi"
-   ],
-   [
-    "Remote anywhere, not US-only",
-    "hi"
-   ],
-   [
-    "Fintech, no energy/data axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "07f2e4b52c47",
-  "last_seen": "2026-12-23",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-23T18:32:28+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Oportun (inferred from name): consumer lending fintech; posting text unavailable (unclear).",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM role; scope not stated in available text.",
-   "source": "fallback",
-   "why": [
-    "Posting unread, little to judge",
-    "Remote anywhere, not US-only",
-    "Fintech, no energy/data axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager (R14206)",
-  "url": "https://weworkremotely.com/remote-jobs/oportun-senior-product-manager-r14206",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=07f2e4b52c47&co=Oportun&ti=Senior%20Product%20Manager%20%28R14206%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=07f2e4b52c47&co=Oportun&ti=Senior%20Product%20Manager%20%28R14206%29",
-  "company_about": "Oportun (inferred from name): consumer lending fintech; posting text unavailable (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Oportun&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Senior PM for Universal KYC (MetaMask Passport), identity verification; details not retrieved.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "metamask",
-  "company_display": "MetaMask",
-  "company_line": null,
-  "company_name": "MetaMask",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "KYC is regulated data",
-    "hi"
-   ],
-   [
-    "Remote worldwide, comp unstated",
-    "hi"
-   ],
-   [
-    "Crypto, no energy axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "e93232363baf",
-  "last_seen": "2026-12-23",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-23T18:32:25+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "MetaMask is a crypto wallet (Consensys); posting text unavailable.",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Senior PM for Universal KYC (MetaMask Passport), identity verification; details not retrieved.",
-   "source": "fallback",
-   "why": [
-    "KYC is regulated data",
-    "Remote worldwide, comp unstated",
-    "Crypto, no energy axis"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager \u2013 Universal KYC (MetaMask Passport)",
-  "url": "https://weworkremotely.com/remote-jobs/metamask-senior-product-manager-universal-kyc-metamask-passport",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e93232363baf&co=MetaMask&ti=Senior%20Product%20Manager%20%E2%80%93%20Universal%20KYC%20%28MetaMask%20Passport%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e93232363baf&co=MetaMask&ti=Senior%20Product%20Manager%20%E2%80%93%20Universal%20KYC%20%28MetaMask%20Passport%29",
-  "company_about": "MetaMask is a crypto wallet (Consensys); posting text unavailable.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=MetaMask&network=%5B%22S%22%5D"
  },
  {
   "about": "",
