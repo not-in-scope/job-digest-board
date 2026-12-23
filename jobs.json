@@ -1019,103 +1019,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Interface-Ai&network=%5B%22S%22%5D"
  },
  {
-  "about": "We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust \u2026",
-  "blurb": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "alpaca",
-  "company_display": "Alpaca",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Regulated brokerage infrastructure",
-    "hi"
-   ],
-   [
-    "Remote Americas, comp unstated",
-    "hi"
-   ],
-   [
-    "Fintech, no energy/carbon data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "b4ca95f9c0e1",
-  "last_seen": "2026-12-23",
-  "location": "Remote - Americas, Remote EU ",
-  "posted": "2026-11-23T17:44:07-05:00",
-  "role10": 3,
-  "role_pts": 15,
-  "score": 74,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 15 \u00b7 your \ud83d\udc4d +24",
-  "sector": "compliance",
-  "signals": [
-   "compliance",
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Lead PM for multimodal clearing products on the team that brought ITN to market.",
-   "source": "posting",
-   "why": [
-    "Regulated brokerage infrastructure",
-    "Remote Americas, comp unstated",
-    "Fintech, no energy/carbon data"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Lead Product Manager, Multimodal Clearing",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6268872004",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b4ca95f9c0e1&co=Alpaca&ti=Lead%20Product%20Manager%2C%20Multimodal%20Clearing",
-  "company_about": "Alpaca is a brokerage API infrastructure company with 400+ staff, $400M raised.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Alpaca&network=%5B%22S%22%5D"
- },
- {
-  "title": "Senior Product Manager I \u2013 Finance & Procurement Systems (Remote Eligible)",
-  "company": "smartsheet",
-  "location": "-REMOTE, USA-",
-  "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8512098",
-  "posted": "2026-12-23T14:42:53-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$135\u2013176K",
-  "bucket": "Remote (US)",
-  "sector": "compliance",
-  "blurb": "As Senior Product Manager I \u2013 Finance & Procurement Systems, you will own the Finance & Procurement systems ecosystem, including NetSuite, procurement systems such as Coupa and Omnea, tax systems such as Avalara, and integrations that support financial \u2026",
-  "role_pts": 12,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-23T19:48:14.836749+00:00",
-  "last_seen": "2026-12-23",
-  "company_display": "Smartsheet",
   "about": "",
-  "signals": [
-   "compliance",
-   "B2B"
-  ],
-  "id": "3e222c451d0a",
-  "score": 71,
-  "role10": 2,
-  "tier": "strong",
-  "target": null,
+  "blurb": "As Senior Product Manager I \u2013 Finance & Procurement Systems, you will own the Finance & Procurement systems ecosystem, including NetSuite, procurement systems such as Coupa and Omnea, tax systems such as Avalara, and integrations that support financial \u2026",
+  "bucket": "Remote (US)",
+  "comp": "$135\u2013176K",
+  "company": "smartsheet",
+  "company_display": "Smartsheet",
   "company_line": null,
-  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2026-12-23T19:48:14.836749+00:00",
   "fit_tags": [
    [
     "compliance",
@@ -1134,6 +1047,29 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "3e222c451d0a",
+  "last_seen": "2026-12-23",
+  "location": "-REMOTE, USA-",
+  "posted": "2026-12-23T14:42:53-05:00",
+  "role10": 2,
+  "role_pts": 12,
+  "score": 71,
+  "score_why": "compliance sector 27 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
+  "sector": "compliance",
+  "signals": [
+   "compliance",
+   "B2B"
+  ],
+  "source": "greenhouse",
+  "summary": null,
+  "target": null,
+  "tier": "strong",
+  "title": "Senior Product Manager I \u2013 Finance & Procurement Systems (Remote Eligible)",
+  "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8512098",
+  "liked": true,
+  "status": "interested",
+  "status_at": "2026-12-23T20:49:35.401Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
   "company_about": "Smartsheet is a software as a service (SaaS) offering for collaboration and work management, developed and marketed by Smartsheet Inc.",
@@ -4932,74 +4868,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=13b9c0f38157&co=Temporal&ti=Staff%20Product%20Manager%2C%20Agent%20Actions%20%26%20Policy",
   "company_about": "Temporal makes durable-execution infrastructure; this team builds AI agent developer products.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
- },
- {
-  "about": "We\u2019re a leader in analytics with over 29,000 customers and $277M invested from prominent investors: like Andreessen-Horowitz, Sequoia, YC, and, most recently, Bain Capital.",
-  "blurb": "Owns AI infrastructure: MCP stack, context engine, evals framework, prompt infra, AI compliance.",
-  "bucket": "SF / Bay",
-  "comp": "$223\u2013262K",
-  "company": "mixpanel",
-  "company_display": "Mixpanel",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-24T01:09:03.622612+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Data/AI platform scope",
-    "hi"
-   ],
-   [
-    "SF-based, $223-262K",
-    "hi"
-   ],
-   [
-    "Matches LLM pipeline experience",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "c5b60dce19fd",
-  "last_seen": "2026-12-05",
-  "location": "San Francisco",
-  "posted": "2026-11-23T15:56:31-05:00",
-  "role10": 5,
-  "role_pts": 26,
-  "score": 48,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 26",
-  "sector": "devtools",
-  "signals": [
-   "ai",
-   "compliance",
-   "AI/LLM",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-11-24T14:46:46Z",
-   "company": "Mixpanel is a product analytics platform used by 29,000+ companies.",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns AI infrastructure: MCP stack, context engine, evals framework, prompt infra, AI compliance.",
-   "source": "posting",
-   "why": [
-    "Data/AI platform scope",
-    "SF-based, $223-262K",
-    "Matches LLM pipeline experience"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager - AI Engine",
-  "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8406662",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=c5b60dce19fd&co=Mixpanel&ti=Senior%20Product%20Manager%20-%20AI%20Engine",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=c5b60dce19fd&co=Mixpanel&ti=Senior%20Product%20Manager%20-%20AI%20Engine",
-  "company_about": "Mixpanel is a product analytics platform used by 29,000+ companies.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Mixpanel&network=%5B%22S%22%5D"
  },
  {
   "about": "We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente.",
@@ -13906,6 +13774,92 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr. Product Manager",
+  "company": "model-n",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-23T22:00:30+00:00",
+  "source": "wwr",
+  "company_name": "Model N",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T23:11:33.178680+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "Model N",
+  "about": "",
+  "signals": [],
+  "id": "4a6770b8fca8",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Model+N&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Senior Product Manager IATF 16949",
+  "company": "sgs",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/sgs-senior-product-manager-iatf-16949?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-23T20:20:21+00:00",
+  "source": "wwr",
+  "company_name": "SGS",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-23T23:11:33.178680+00:00",
+  "last_seen": "2026-12-23",
+  "company_display": "SGS",
+  "about": "",
+  "signals": [],
+  "id": "dcc9fe76f67b",
+  "score": 10,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=SGS&network=%5B%22S%22%5D"
  },
  {
   "about": "",
