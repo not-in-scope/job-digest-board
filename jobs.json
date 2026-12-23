@@ -1020,36 +1020,37 @@
  },
  {
   "about": "",
-  "blurb": "As Senior Product Manager I \u2013 Finance & Procurement Systems, you will own the Finance & Procurement systems ecosystem, including NetSuite, procurement systems such as Coupa and Omnea, tax systems such as Avalara, and integrations that support financial \u2026",
+  "blurb": "Owns roadmap for NetSuite, Coupa, Omnea and Avalara finance systems, ERP integrations and AI-agent automation.",
   "bucket": "Remote (US)",
   "comp": "$135\u2013176K",
   "company": "smartsheet",
   "company_display": "Smartsheet",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-23T19:48:14.836749+00:00",
   "fit_tags": [
    [
-    "compliance",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Audit-grade finance data fits",
     "hi"
    ],
    [
-    "compliance",
+    "Internal systems PM, not product",
     "hi"
    ],
    [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "Remote US or Bellevue; Sr I level",
     "hi"
    ]
   ],
   "hidden": false,
   "id": "3e222c451d0a",
   "last_seen": "2026-12-23",
+  "liked": true,
   "location": "-REMOTE, USA-",
   "posted": "2026-12-23T14:42:53-05:00",
   "role10": 2,
@@ -1062,17 +1063,30 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "status": "interested",
+  "status_at": "2026-12-23T20:49:35.401Z",
+  "summary": {
+   "at": "2026-12-23T23:46:04Z",
+   "company": "Smartsheet is a work-management SaaS company; this internal role owns its Finance and Procurement systems.",
+   "context": "Smartsheet sells collaboration and work-management software and is now pitching AI agents. It is privately held after a 2025 take-private by Blackstone and Vista, and competes with Asana, monday.com and Atlassian. This role sits in Corporate Systems.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap for NetSuite, Coupa, Omnea and Avalara finance systems, ERP integrations and AI-agent automation.",
+   "source": "posting",
+   "why": [
+    "Audit-grade finance data fits",
+    "Internal systems PM, not product",
+    "Remote US or Bellevue; Sr I level"
+   ]
+  },
   "target": null,
   "tier": "strong",
   "title": "Senior Product Manager I \u2013 Finance & Procurement Systems (Remote Eligible)",
   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8512098",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2026-12-23T20:49:35.401Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3e222c451d0a&co=Smartsheet&ti=Senior%20Product%20Manager%20I%20%E2%80%93%20Finance%20%26%20Procurement%20Systems%20%28Remote%20Eligible%29",
-  "company_about": "Smartsheet is a software as a service (SaaS) offering for collaboration and work management, developed and marketed by Smartsheet Inc.",
+  "company_about": "Smartsheet sells collaboration and work-management software and is now pitching AI agents. It is privately held after a 2025 take-private by Blackstone and Vista, and competes with Asana, monday.com and Atlassian. This role sits in Corporate Systems.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Smartsheet&network=%5B%22S%22%5D"
  },
  {
@@ -5363,7 +5377,7 @@
   "company_display": "CrowdStrike",
   "company_line": null,
   "company_name": "CrowdStrike",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-23T14:07:02.669555+00:00",
   "fit_tags": [
    [
@@ -6309,7 +6323,7 @@
   "company_display": "ClickHouse",
   "company_line": "Fastest-growing OLAP engine; technical PM surface",
   "company_name": "ClickHouse",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-23T14:07:02.669555+00:00",
   "fit_tags": [
    [
@@ -7689,7 +7703,7 @@
   "company_display": "Constructor",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-23T14:07:02.669555+00:00",
   "fit_tags": [
    [
@@ -8806,6 +8820,136 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8e6bb10972d7&co=Horizon3Ai&ti=Principal%20Product%20Manager%2C%20Blue%20Team%20Agents",
   "company_about": "Horizon3 sells NodeZero subscriptions to enterprises, government, MSSPs and consulting pentesters, who use it to find and verify exploitable attack paths. It competes with Pentera, Rapid7 and other automated security validation vendors.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Horizon3Ai&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Owns a product area in a revenue-management platform; posting text unavailable beyond title and remote listing.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "model-n",
+  "company_display": "Model N",
+  "company_line": null,
+  "company_name": "Model N",
+  "emailed": true,
+  "first_seen": "2026-12-23T23:11:33.178680+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Sr PM title, remote listing",
+    "hi"
+   ],
+   [
+    "Regulated pricing/compliance data",
+    "hi"
+   ],
+   [
+    "Mission and level unconfirmed",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "4a6770b8fca8",
+  "last_seen": "2026-12-23",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-23T22:00:30+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-23T23:46:04Z",
+   "company": "Model N sells revenue management SaaS to life sciences and high-tech manufacturers; the role is a Sr. Product Manager.",
+   "context": "Model N provides cloud software for pricing, contracts, rebates and government-pricing compliance to pharma, medtech and semiconductor firms. It is private equity owned (Vista) and competes with vendors such as Vistex and SAP and Oracle modules.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns a product area in a revenue-management platform; posting text unavailable beyond title and remote listing.",
+   "source": "fallback",
+   "why": [
+    "Sr PM title, remote listing",
+    "Regulated pricing/compliance data",
+    "Mission and level unconfirmed"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Sr. Product Manager",
+  "url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
+  "company_about": "Model N provides cloud software for pricing, contracts, rebates and government-pricing compliance to pharma, medtech and semiconductor firms. It is private equity owned (Vista) and competes with vendors such as Vistex and SAP and Oracle modules.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Model+N&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Likely owns a product tied to IATF 16949 automotive quality certification; posting text unavailable.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "sgs",
+  "company_display": "SGS",
+  "company_line": null,
+  "company_name": "SGS",
+  "emailed": true,
+  "first_seen": "2026-12-23T23:11:33.178680+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Remote, Senior PM title",
+    "hi"
+   ],
+   [
+    "Automotive quality domain, off-target",
+    "hi"
+   ],
+   [
+    "Compliance-adjacent; details unknown",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "dcc9fe76f67b",
+  "last_seen": "2026-12-23",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-23T20:20:21+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 10,
+  "score_why": "unknown sector 10 \u00b7 role match 0",
+  "sector": "",
+  "signals": [],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-23T23:46:04Z",
+   "company": "SGS is a Swiss testing, inspection and certification company; the role is a remote Senior PM (unclear).",
+   "context": "SGS is a Geneva-based, publicly listed testing, inspection, verification and certification group serving industry, automotive, energy and consumer sectors. It earns fees from audits, lab testing and certification and competes with Bureau Veritas, Intertek and TUV. Posting text unavailable (unclear).",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Likely owns a product tied to IATF 16949 automotive quality certification; posting text unavailable.",
+   "source": "fallback",
+   "why": [
+    "Remote, Senior PM title",
+    "Automotive quality domain, off-target",
+    "Compliance-adjacent; details unknown"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager IATF 16949",
+  "url": "https://weworkremotely.com/remote-jobs/sgs-senior-product-manager-iatf-16949?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
+  "company_about": "SGS is a Geneva-based, publicly listed testing, inspection, verification and certification group serving industry, automotive, energy and consumer sectors. It earns fees from audits, lab testing and certification and competes with Bureau Veritas, Intertek and TUV. Posting text unavailable (unclear).",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=SGS&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -10869,7 +11013,7 @@
   "tier": "other",
   "title": "Staff Product Manager, Ad Tech",
   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Staff-Product-Manager--Ad-Tech_R0047584",
-  "verified_at": "2026-12-23T14:46:51.634234+00:00",
+  "verified_at": "2026-12-23T23:46:22.354495+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=92fb3e376cc4&co=Snapchat&ti=Staff%20Product%20Manager%2C%20Ad%20Tech",
   "company_about": "Snapchat (Workday listing); posting text unavailable, business inferred from title as ad tech.",
@@ -13102,7 +13246,7 @@
   "tier": "other",
   "title": "Senior Product Manager",
   "url": "https://nelnet.wd1.myworkdayjobs.com/en-US/MyNelnet/job/Remote/Senior-Product-Manager_R23405",
-  "verified_at": "2026-12-23T14:46:51.634234+00:00",
+  "verified_at": "2026-12-23T23:46:22.354495+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=27b61cb6c33f&co=Nelnet&ti=Senior%20Product%20Manager",
   "company_about": "",
@@ -13184,7 +13328,7 @@
   "company_display": "Reddit",
   "company_line": null,
   "company_name": "Reddit",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-23T14:07:02.669555+00:00",
   "fit_tags": [
    [
@@ -13774,92 +13918,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=0f1338189180&co=Sproutsocial&ti=Staff%20Product%20Manager%2C%20Growth",
   "company_about": "Sprout Social sells social media management software to 30,000+ brands.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Sproutsocial&network=%5B%22S%22%5D"
- },
- {
-  "title": "Sr. Product Manager",
-  "company": "model-n",
-  "location": "Remote (USA Only)",
-  "url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-23T22:00:30+00:00",
-  "source": "wwr",
-  "company_name": "Model N",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-23T23:11:33.178680+00:00",
-  "last_seen": "2026-12-23",
-  "company_display": "Model N",
-  "about": "",
-  "signals": [],
-  "id": "4a6770b8fca8",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=4a6770b8fca8&co=Model%20N&ti=Sr.%20Product%20Manager",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Model+N&network=%5B%22S%22%5D"
- },
- {
-  "title": "Senior Product Manager IATF 16949",
-  "company": "sgs",
-  "location": "Remote (USA Only)",
-  "url": "https://weworkremotely.com/remote-jobs/sgs-senior-product-manager-iatf-16949?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "posted": "2026-12-23T20:20:21+00:00",
-  "source": "wwr",
-  "company_name": "SGS",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-23T23:11:33.178680+00:00",
-  "last_seen": "2026-12-23",
-  "company_display": "SGS",
-  "about": "",
-  "signals": [],
-  "id": "dcc9fe76f67b",
-  "score": 10,
-  "role10": 0,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ]
-  ],
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dcc9fe76f67b&co=SGS&ti=Senior%20Product%20Manager%20IATF%2016949",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=SGS&network=%5B%22S%22%5D"
  },
  {
   "about": "",
