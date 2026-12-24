@@ -3243,6 +3243,56 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
+  "title": "Technical Product Manager, Data Acquisition & Egress",
+  "company": "aledade",
+  "location": "Remote, OR",
+  "url": "https://jobs.lever.co/aledade/ba9ff8b4-d3c8-46f8-9e41-c7d5b4e167e3",
+  "posted": "2026-12-24T17:24:20.931000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": "$139\u2013180K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "As a Technical Product Manager for the Data Acquisition & Egress team, you will be a key member of the team that designs technical, service and content solutions to support Aledade\u2019s various lines of business, including the setup, triage and support of \u2026",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-24T19:39:21.606317+00:00",
+  "last_seen": "2026-12-24",
+  "company_display": "Aledade",
+  "about": "",
+  "signals": [
+   "technical",
+   "data"
+  ],
+  "id": "b75073552ba5",
+  "score": 52,
+  "role10": 4,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 20",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "technical",
+    "mid"
+   ],
+   [
+    "data",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b75073552ba5&co=Aledade&ti=Technical%20Product%20Manager%2C%20Data%20Acquisition%20%26%20Egress",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b75073552ba5&co=Aledade&ti=Technical%20Product%20Manager%2C%20Data%20Acquisition%20%26%20Egress",
+  "company_about": "Aledade is dedicated to transforming value-based care through innovative technology.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Aledade&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
   "blurb": "Owns onboarding and credit growth funnels for Brex's card and banking products.",
   "bucket": "Seattle",
@@ -9658,6 +9708,55 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Glean&network=%5B%22S%22%5D"
  },
  {
+  "title": "Principal Product Manager",
+  "company": "via",
+  "location": "San Francisco",
+  "url": "https://job-boards.greenhouse.io/via/jobs/8999719002",
+  "posted": "2026-12-24T11:49:25-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "SF / Bay",
+  "sector": "mobility",
+  "blurb": "About this role: Remix is Via's premier transit planning and scheduling platform, trusted by agencies worldwide to design networks, model scenarios, and optimize service. We're looking for a Principal Product Manager to own the Remix platform itself \u2014 its \u2026",
+  "role_pts": 3,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-24T19:39:21.606317+00:00",
+  "last_seen": "2026-12-24",
+  "company_display": "Via",
+  "about": "Via is using technology to transform transportation around the world.",
+  "signals": [
+   "B2B"
+  ],
+  "id": "76a72069f317",
+  "score": 43,
+  "role10": 1,
+  "tier": "other",
+  "target": "b",
+  "company_line": "Mission-driven public transit tech (TransitTech, Remix planning platform) \u2014 Stephen wants mission-driven companies",
+  "score_why": "mobility sector 24 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "mobility",
+    "hi"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=76a72069f317&co=Via&ti=Principal%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=76a72069f317&co=Via&ti=Principal%20Product%20Manager",
+  "company_about": "We\u2019re Via, and we build technology that changes the way the world moves.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Via&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.",
   "blurb": "Owns the admin and MSP personas: enterprise rollout, provisioning, policies, Provider Portal and billing.",
   "bucket": "Remote (US)",
@@ -9798,6 +9897,100 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=ababf4d25832&co=Perk&ti=Senior%20Data%20Product%20Manager%20-%20Spend%20",
   "company_about": "Perk sells travel booking and expense management with corporate cards to businesses, on subscription plus travel and card revenue. It competes with Navan, Expensify, Ramp, and Brex.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Perk&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr. Product Manager - Revenue Cycle Management",
+  "company": "pointclickcare",
+  "location": "Remote or Mississauga",
+  "url": "https://jobs.lever.co/pointclickcare/d47fa7f0-0d0b-472f-87f1-63365c03c15a",
+  "posted": "2026-12-24T15:30:17.859000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": "$121\u2013152K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "Product Manager - Revenue Cycle Management Location: Canada - Remote + Mississauga, ON - Hybrid **Travel to Office expectations** For Remote Roles: If this role is remote, there will be in-office events that will require travel to and from the Mississauga \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-24T19:39:21.606317+00:00",
+  "last_seen": "2026-12-24",
+  "company_display": "Pointclickcare",
+  "about": "At PointClickCare our mission is simple: to help providers deliver exceptional care.",
+  "signals": [],
+  "id": "7a1205143646",
+  "score": 40,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7a1205143646&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-%20Revenue%20Cycle%20Management",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7a1205143646&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-%20Revenue%20Cycle%20Management",
+  "company_about": "At PointClickCare our mission is simple: to help providers deliver exceptional care.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr. Product Manager - Revenue Cycle Management",
+  "company": "pointclickcare",
+  "location": "Remote, USA",
+  "url": "https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e",
+  "posted": "2026-12-24T15:27:32.101000+00:00",
+  "source": "lever",
+  "company_name": "",
+  "comp": "$132\u2013166K",
+  "bucket": "Remote (US)",
+  "sector": "health",
+  "blurb": "Product Manager - Revenue Cycle Management Location: USA - Remote **Travel to Office expectations** For Remote Roles: If this role is remote, there will be in-office events that will require travel to and from the Mississauga and/or Salt Lake City office. \u2026",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-24T19:39:21.606317+00:00",
+  "last_seen": "2026-12-24",
+  "company_display": "Pointclickcare",
+  "about": "At PointClickCare our mission is simple: to help providers deliver exceptional care.",
+  "signals": [],
+  "id": "faa5ad1f0b8a",
+  "score": 40,
+  "role10": 0,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "health",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=faa5ad1f0b8a&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-%20Revenue%20Cycle%20Management",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=faa5ad1f0b8a&co=Pointclickcare&ti=Sr.%20Product%20Manager%20-%20Revenue%20Cycle%20Management",
+  "company_about": "At PointClickCare our mission is simple: to help providers deliver exceptional care.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pointclickcare&network=%5B%22S%22%5D"
  },
  {
   "about": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us.",
@@ -11949,6 +12142,56 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=df0ea546c4d9&co=Fleetio&ti=Staff%20Product%20Manager%2C%20Parts",
   "company_about": "Fleetio is fleet-management software for thousands of organizations; Series D $450M (2025).",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Fleetio&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Lead Product Manager",
+  "company": "getbuilt",
+  "location": "Nashville, TN (Onsite) or Remote",
+  "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4766952005",
+  "posted": "2026-12-23T16:49:37-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "fintech",
+  "blurb": "Own the technical product strategy for the Built Payment Management (BPM) platform, assessing system requirements and computing needs across payment rails infrastructure (ACH, wire, card networks, settlement systems) in consultation with engineering, vendors \u2026",
+  "role_pts": 6,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-24T19:39:21.606317+00:00",
+  "last_seen": "2026-12-24",
+  "company_display": "Getbuilt",
+  "about": "",
+  "signals": [
+   "B2B",
+   "0\u21921"
+  ],
+  "id": "5a54a4d458d4",
+  "score": 22,
+  "role10": 1,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match 6",
+  "summary": null,
+  "fit_tags": [
+   [
+    "fintech",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "0\u21921",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5a54a4d458d4&co=Getbuilt&ti=Lead%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5a54a4d458d4&co=Getbuilt&ti=Lead%20Product%20Manager",
+  "company_about": "Fund, develop, build, and manage on one AI-powered platform. Built for banks, private credit, owners, developers, and general contractors.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Getbuilt&network=%5B%22S%22%5D"
  },
  {
   "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
