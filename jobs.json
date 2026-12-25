@@ -8080,69 +8080,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns cards, payouts, withdrawals, and liquidity products for a global workforce fintech.",
-  "bucket": "Seattle",
-  "comp": null,
-  "company": "jobgether",
-  "company_display": "Jobgether",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-25T22:41:18.700319+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Staff IC, Seattle match",
-    "hi"
-   ],
-   [
-    "Regulated money movement, Compliance",
-    "hi"
-   ],
-   [
-    "Anonymous employer, no comp",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "2f748151e429",
-  "last_seen": "2026-11-30",
-  "location": "Seattle, WA",
-  "posted": "2026-11-25T13:48:04.366000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 26,
-  "score_why": "unknown sector 10 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "lever",
-  "summary": {
-   "at": "2026-11-25T23:47:04Z",
-   "company": "Jobgether posts on behalf of an unnamed partner; fintech for a global contractor workforce (unclear).",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns cards, payouts, withdrawals, and liquidity products for a global workforce fintech.",
-   "source": "posting",
-   "why": [
-    "Staff IC, Seattle match",
-    "Regulated money movement, Compliance",
-    "Anonymous employer, no comp"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Staff Product Manager, Fintech - Remote (Seattle)",
-  "url": "https://jobs.lever.co/jobgether/a167cd6f-ea88-4176-a60e-e68cec97dc15",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=2f748151e429&co=Jobgether&ti=Staff%20Product%20Manager%2C%20Fintech%20-%20Remote%20%28Seattle%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=2f748151e429&co=Jobgether&ti=Staff%20Product%20Manager%2C%20Fintech%20-%20Remote%20%28Seattle%29",
-  "company_about": "Jobgether posts on behalf of an unnamed partner; fintech for a global contractor workforce (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
- },
- {
   "about": "Docker Hardened Images form the foundation agentic code is built on, local and cloud Docker Sandboxes isolate where agents run, and Docker AI Governance sets enterprise-wide \u2026",
   "blurb": "Owns enterprise cloud, BYOC, hybrid and on-prem offerings: packaging, pricing, regional rollout.",
   "bucket": "Seattle",
