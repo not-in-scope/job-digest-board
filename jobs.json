@@ -140,61 +140,71 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
-  "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
-  "company": "gevernova",
-  "location": "Atlanta / Niskayuna / Remote / Budapest",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Atlanta/Sr-Staff-Technical-Product-Manager---AI-Collaboration-within-M365_R5061233-2",
-  "posted": "2026-12-17T23:17:18.465455+00:00",
-  "source": "workday",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "energy",
-  "blurb": "R5061233",
-  "role_pts": 20,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-27T23:05:08.365924+00:00",
-  "last_seen": "2026-12-27",
-  "company_display": "GE Vernova",
   "about": "",
+  "blurb": "Owns the roadmap and adoption of internal generative AI tools (M365 Copilot, Copilot Studio, Amazon Quick), working with security and risk teams.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "gevernova",
+  "company_display": "GE Vernova",
+  "company_line": "3 connections (Stu Block, Jessica Lough, Tafazzul Khan); grid OEM with GridOS software arm",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-27T23:05:08.365924+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Internal IT tooling, not grid/climate product",
+    "hi"
+   ],
+   [
+    "Strong AI governance and compliance overlap",
+    "hi"
+   ],
+   [
+    "Sr Staff level, remote US; M365 admin skills required",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "83497d6a12eb",
+  "last_seen": "2026-12-27",
+  "location": "Atlanta / Niskayuna / Remote / Budapest",
+  "posted": "2026-12-17T23:17:18.465455+00:00",
+  "role10": 4,
+  "role_pts": 20,
+  "score": 67,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +4",
+  "sector": "energy",
   "signals": [
    "technical",
    "ai"
   ],
-  "id": "83497d6a12eb",
-  "score": 67,
-  "role10": 4,
-  "tier": "network",
-  "target": "c",
-  "company_line": "3 connections (Stu Block, Jessica Lough, Tafazzul Khan); grid OEM with GridOS software arm",
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +4",
-  "summary": null,
-  "fit_tags": [
-   [
-    "energy",
-    "hi"
-   ],
-   [
-    "technical",
-    "mid"
-   ],
-   [
-    "ai",
-    "mid"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ],
-   [
-    "\u2605 warm contact",
-    "amber"
+  "source": "workday",
+  "summary": {
+   "at": "2026-12-27T23:46:01Z",
+   "company": "GE Vernova is a public energy equipment and software company (power, wind, grid); this role sits in its internal IT/AI Foundry.",
+   "context": "GE Vernova, spun out of GE in 2024, makes gas turbines, wind turbines and grid equipment, with GridOS grid software. It sells to utilities and power producers, and competes with Siemens Energy and Mitsubishi Power. This role serves internal employees, not those customers.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the roadmap and adoption of internal generative AI tools (M365 Copilot, Copilot Studio, Amazon Quick), working with security and risk teams.",
+   "source": "posting",
+   "why": [
+    "Internal IT tooling, not grid/climate product",
+    "Strong AI governance and compliance overlap",
+    "Sr Staff level, remote US; M365 admin skills required"
    ]
-  ],
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Atlanta/Sr-Staff-Technical-Product-Manager---AI-Collaboration-within-M365_R5061233-2",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=83497d6a12eb&co=GE%20Vernova&ti=Sr%20Staff%20Technical%20Product%20Manager%20-%20AI%20Collaboration%20within%20M365",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=83497d6a12eb&co=GE%20Vernova&ti=Sr%20Staff%20Technical%20Product%20Manager%20-%20AI%20Collaboration%20within%20M365",
-  "company_about": "",
+  "company_about": "GE Vernova, spun out of GE in 2024, makes gas turbines, wind turbines and grid equipment, with GridOS grid software. It sells to utilities and power producers, and competes with Siemens Energy and Mitsubishi Power. This role serves internal employees, not those customers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=GE+Vernova&network=%5B%22S%22%5D"
  },
  {
