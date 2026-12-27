@@ -140,6 +140,64 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Anduril&network=%5B%22S%22%5D"
  },
  {
+  "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
+  "company": "gevernova",
+  "location": "Atlanta / Niskayuna / Remote / Budapest",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Atlanta/Sr-Staff-Technical-Product-Manager---AI-Collaboration-within-M365_R5061233-2",
+  "posted": "2026-12-17T23:17:18.465455+00:00",
+  "source": "workday",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "energy",
+  "blurb": "R5061233",
+  "role_pts": 20,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-27T23:05:08.365924+00:00",
+  "last_seen": "2026-12-27",
+  "company_display": "GE Vernova",
+  "about": "",
+  "signals": [
+   "technical",
+   "ai"
+  ],
+  "id": "83497d6a12eb",
+  "score": 67,
+  "role10": 4,
+  "tier": "network",
+  "target": "c",
+  "company_line": "3 connections (Stu Block, Jessica Lough, Tafazzul Khan); grid OEM with GridOS software arm",
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "technical",
+    "mid"
+   ],
+   [
+    "ai",
+    "mid"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=83497d6a12eb&co=GE%20Vernova&ti=Sr%20Staff%20Technical%20Product%20Manager%20-%20AI%20Collaboration%20within%20M365",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=83497d6a12eb&co=GE%20Vernova&ti=Sr%20Staff%20Technical%20Product%20Manager%20-%20AI%20Collaboration%20within%20M365",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GE+Vernova&network=%5B%22S%22%5D"
+ },
+ {
   "about": "At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy.",
   "blurb": "Embeds on-site with customers to build and configure AI agents and automations on Samsara Agent Studio, feeding product gaps back.",
   "bucket": "SF / Bay",
@@ -12798,69 +12856,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=483257678c73&co=Buildertrend&ti=Senior%20Product%20Manager%20-%20Financials",
   "company_about": "Buildertrend is Omaha-based software for home builders covering projects, scheduling and financials, used by hundreds of thousands of builders. It competes with Procore, CoConstruct and JobTread.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Buildertrend&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "New customer experience for the consumer product, inferred from the title only.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "lawnstarter",
-  "company_display": "Lawnstarter",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-10-28T19:01:36.809750+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Lead level, Remote US",
-    "hi"
-   ],
-   [
-    "Posting unreadable",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "44c6a561d91f",
-  "last_seen": "2026-12-27",
-  "location": "United States / Remote",
-  "posted": "2026-12-16T00:00:00+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "workable",
-  "summary": {
-   "at": "2026-10-28T22:46:47Z",
-   "company": "LawnStarter is a lawn-care services marketplace (unclear).",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "New customer experience for the consumer product, inferred from the title only.",
-   "source": "fallback",
-   "why": [
-    "Consumer growth, no data axis",
-    "Lead level, Remote US",
-    "Posting unreadable"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Lead Product Manager, New Customer Experience",
-  "url": "https://apply.workable.com/j/E5306D30C0",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=44c6a561d91f&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=44c6a561d91f&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20New%20Customer%20Experience",
-  "company_about": "LawnStarter is a lawn-care services marketplace (unclear).",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
   "about": "",
