@@ -3990,6 +3990,65 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Microsoftcorporation&network=%5B%22S%22%5D"
  },
  {
+  "title": "Staff Product Manager",
+  "company": "zscaler",
+  "location": "Remote - USA",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5336490007",
+  "posted": "2026-12-28T17:01:07-05:00",
+  "source": "greenhouse",
+  "company_name": "",
+  "comp": "$144\u2013205K",
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Role We are looking for a Staff Product Manager to join our team. This is a Remote (USA) role, reporting to the Sr.",
+  "role_pts": 16,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-28T23:05:15.290295+00:00",
+  "last_seen": "2026-12-28",
+  "company_display": "Zscaler",
+  "about": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "signals": [
+   "data platform",
+   "AI/LLM",
+   "B2B"
+  ],
+  "id": "7d20eb752826",
+  "score": 50,
+  "role10": 3,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 16 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "data platform",
+    "hi"
+   ],
+   [
+    "AI/LLM",
+    "mid"
+   ],
+   [
+    "B2B",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7d20eb752826&co=Zscaler&ti=Staff%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7d20eb752826&co=Zscaler&ti=Staff%20Product%20Manager",
+  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Ibotta is seeking a Senior Product Manager, Portal Foundations to join our team and contribute to our mission to Make Every Purchase Rewarding.",
   "blurb": "Owns the IPN client portal shell: navigation, org/account model and cross-tool campaign workflows.",
   "bucket": "Remote (US)",
@@ -6097,6 +6156,73 @@
  },
  {
   "about": "",
+  "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+  "bucket": "Remote (US)",
+  "comp": "$154\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Supplier data quality as product",
+    "hi"
+   ],
+   [
+    "AI-driven data platform",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "471253f5ae28",
+  "last_seen": "2026-12-28",
+  "location": "Remote - US",
+  "posted": "2026-12-10T16:17:15-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 38,
+  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 4",
+  "sector": "ai",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+   "source": "posting",
+   "why": [
+    "Supplier data quality as product",
+    "AI-driven data platform",
+    "Remote US, $154-213K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Content",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
   "blurb": "Owns reporting, analytics and Data API products showing travel managers spend, policy compliance and savings.",
   "bucket": "Remote (US)",
   "comp": "$181\u2013213K",
@@ -7958,73 +8084,6 @@
  },
  {
   "about": "",
-  "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
-  "bucket": "Remote (US)",
-  "comp": "$154\u2013213K",
-  "company": "engine",
-  "company_display": "Engine",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Supplier data quality as product",
-    "hi"
-   ],
-   [
-    "AI-driven data platform",
-    "hi"
-   ],
-   [
-    "Remote US, $154-213K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "471253f5ae28",
-  "last_seen": "2026-12-28",
-  "location": "Remote - US",
-  "posted": "2026-12-10T16:17:15-05:00",
-  "role10": 1,
-  "role_pts": 4,
-  "score": 14,
-  "score_why": "unknown sector 10 \u00b7 role match 4",
-  "sector": "",
-  "signals": [
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-10T23:46:19Z",
-   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
-   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
-   "context_source": "knowledge",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
-   "source": "posting",
-   "why": [
-    "Supplier data quality as product",
-    "AI-driven data platform",
-    "Remote US, $154-213K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Content",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
   "blurb": "Defines strategy for a new Blue Team Agents platform and its first two AI security agents, as a senior IC.",
   "bucket": "SF / Bay",
   "comp": "$256\u2013301K",
@@ -8607,6 +8666,55 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93a5c9831dc4&co=Check-Technologies&ti=Senior%20Product%20Manager",
   "company_about": "Check provides embedded payroll infrastructure through APIs to software platforms.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Check-Technologies&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Sr. Data Governance Product Manager (Remote)",
+  "company": "crowdstrike",
+  "location": "Remote (USA Only)",
+  "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-28T18:40:15+00:00",
+  "source": "wwr",
+  "company_name": "CrowdStrike",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-28T23:05:15.290295+00:00",
+  "last_seen": "2026-12-28",
+  "company_display": "CrowdStrike",
+  "about": "",
+  "signals": [
+   "data"
+  ],
+  "id": "28fcb5477621",
+  "score": 44,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "data",
+    "mid"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=CrowdStrike&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission: eliminating every barrier to mental health.",
@@ -11747,71 +11855,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Job+Board&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Leads strategy and development of professional trading tools and the end-to-end trading experience.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "okx",
-  "company_display": "OKX",
-  "company_line": null,
-  "company_name": "OKX",
-  "emailed": true,
-  "first_seen": "2026-11-28T21:13:06.621660+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Trading UX, no data-platform axis",
-    "hi"
-   ],
-   [
-    "Crypto exchange, not target sector",
-    "hi"
-   ],
-   [
-    "Remote anywhere, no comp stated",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a75c174ea84a",
-  "last_seen": "2026-12-25",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-28T18:31:12+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 20,
-  "score_why": "unknown sector 10 \u00b7 role match 10",
-  "sector": "",
-  "signals": [
-   "tools"
-  ],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-28T23:46:01Z",
-   "company": "OKX is a crypto exchange and wallet developer serving retail and institutional customers.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Leads strategy and development of professional trading tools and the end-to-end trading experience.",
-   "source": "posting",
-   "why": [
-    "Trading UX, no data-platform axis",
-    "Crypto exchange, not target sector",
-    "Remote anywhere, no comp stated"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager - Professional Trading Tools & Experience",
-  "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a75c174ea84a&co=OKX&ti=Principal%20Product%20Manager%20-%20Professional%20Trading%20Tools%20%26%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a75c174ea84a&co=OKX&ti=Principal%20Product%20Manager%20-%20Professional%20Trading%20Tools%20%26%20Experience",
-  "company_about": "OKX is a crypto exchange and wallet developer serving retail and institutional customers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OKX&network=%5B%22S%22%5D"
- },
- {
   "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
   "blurb": "Owns the staffing product at the center of a two-sided labor marketplace, balancing worker supply and customer demand.",
   "bucket": "SF / Bay",
@@ -13968,68 +14011,5 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e3ecf22f350d&co=Maven%20Clinic&ti=Senior%20Product%20Manager%2C%20Growth",
   "company_about": "Maven Clinic is a virtual women's and family health clinic; raised $425M+ and partners with 2,300+ employers and health plans.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Maven+Clinic&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Grows and optimizes the Simple Trading product for European retail customers and local markets.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "okx",
-  "company_display": "OKX",
-  "company_line": null,
-  "company_name": "OKX",
-  "emailed": true,
-  "first_seen": "2026-11-28T21:13:06.621660+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "Consumer growth, no data axis",
-    "hi"
-   ],
-   [
-    "Crypto exchange, not target sector",
-    "hi"
-   ],
-   [
-    "Remote anywhere, no comp stated",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "5935cd393db5",
-  "last_seen": "2026-12-28",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-11-28T18:31:12+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 0,
-  "score_why": "unknown sector 10 \u00b7 role match -10",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-11-28T23:46:01Z",
-   "company": "OKX is a crypto exchange and wallet developer serving retail and institutional customers.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Grows and optimizes the Simple Trading product for European retail customers and local markets.",
-   "source": "posting",
-   "why": [
-    "Consumer growth, no data axis",
-    "Crypto exchange, not target sector",
-    "Remote anywhere, no comp stated"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager - Simple Trading, Growth & Retention",
-  "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-simple-trading-growth-retention",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=5935cd393db5&co=OKX&ti=Principal%20Product%20Manager%20-%20Simple%20Trading%2C%20Growth%20%26%20Retention",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5935cd393db5&co=OKX&ti=Principal%20Product%20Manager%20-%20Simple%20Trading%2C%20Growth%20%26%20Retention",
-  "company_about": "OKX is a crypto exchange and wallet developer serving retail and institutional customers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OKX&network=%5B%22S%22%5D"
  }
 ]
