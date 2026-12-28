@@ -3991,34 +3991,30 @@
  },
  {
   "about": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "blurb": "Role We are looking for a Staff Product Manager to join our team. This is a Remote (USA) role, reporting to the Sr.",
+  "blurb": "Owns product strategy for Agentic SOC: security data ingestion, alert aggregation and AI-driven alert triage workflows.",
   "bucket": "Remote (US)",
   "comp": "$144\u2013205K",
   "company": "zscaler",
   "company_display": "Zscaler",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-28T23:05:15.290295+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 4/10",
+    "amber"
    ],
    [
-    "data platform",
+    "AI/LLM data pipelines match experience",
     "hi"
    ],
    [
-    "AI/LLM",
-    "mid"
+    "Requires deep SOC/SIEM expertise he lacks",
+    "hi"
    ],
    [
-    "B2B",
-    "mid"
-   ],
-   [
-    "you liked similar",
+    "Remote US; $144-205K below target",
     "hi"
    ]
   ],
@@ -4038,14 +4034,28 @@
    "B2B"
   ],
   "source": "greenhouse",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-28T23:45:59+00:00",
+   "company": "Zscaler is a public cloud-security vendor; this team is Red Canary's MDR/SecOps group, now part of Zscaler.",
+   "context": "Zscaler (NASDAQ: ZS) sells its Zero Trust Exchange, a SASE cloud security platform, to enterprises by subscription. Red Canary, acquired by Zscaler, provides managed detection and response. Competitors include Palo Alto Networks, Cloudflare and Netskope.",
+   "context_source": "posting",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns product strategy for Agentic SOC: security data ingestion, alert aggregation and AI-driven alert triage workflows.",
+   "source": "posting",
+   "why": [
+    "AI/LLM data pipelines match experience",
+    "Requires deep SOC/SIEM expertise he lacks",
+    "Remote US; $144-205K below target"
+   ]
+  },
   "target": null,
   "tier": "good",
   "title": "Staff Product Manager",
   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5336490007",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=7d20eb752826&co=Zscaler&ti=Staff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=7d20eb752826&co=Zscaler&ti=Staff%20Product%20Manager",
-  "company_about": "Zscaler (NASDAQ: ZS) is a pioneer and global leader in zero trust security.",
+  "company_about": "Zscaler (NASDAQ: ZS) sells its Zero Trust Exchange, a SASE cloud security platform, to enterprises by subscription. Red Canary, acquired by Zscaler, provides managed detection and response. Competitors include Palo Alto Networks, Cloudflare and Netskope.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
  },
  {
@@ -4395,52 +4405,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Product Manager, Member Coverage & Support",
-  "company": "oscar",
-  "location": "San Francisco, California, United States",
-  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448449",
-  "posted": "2026-12-04T17:43:13-05:00",
-  "source": "greenhouse",
-  "company_name": "",
-  "comp": "$164\u2013215K",
-  "bucket": "SF / Bay",
-  "sector": "health",
-  "blurb": "We're hiring a Senior Product Manager to join our Product. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members.",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-28T23:29:20.839634+00:00",
-  "last_seen": "2026-12-28",
-  "company_display": "Oscar",
   "about": "Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members.",
-  "signals": [
-   "compliance"
-  ],
-  "id": "e22e822a4eaa",
-  "score": 49,
-  "role10": 2,
-  "tier": "good",
-  "target": null,
+  "blurb": "Owns platforms for coverage data integrations and APIs, billing and payments workflows, and member-support tooling.",
+  "bucket": "SF / Bay",
+  "comp": "$164\u2013215K",
+  "company": "oscar",
+  "company_display": "Oscar",
   "company_line": null,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
-  "summary": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-28T23:29:20.839634+00:00",
   "fit_tags": [
    [
-    "health",
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "Health domain, regulated data and integrations",
     "hi"
    ],
    [
-    "compliance",
+    "Remote for SF residents; $164-215K",
     "hi"
    ],
    [
-    "you liked similar",
+    "Operational tooling, not mission-driven access",
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "e22e822a4eaa",
+  "last_seen": "2026-12-28",
+  "location": "San Francisco, California, United States",
+  "posted": "2026-12-04T17:43:13-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 49,
+  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 your \ud83d\udc4d +8",
+  "sector": "health",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-28T23:45:59+00:00",
+   "company": "Oscar Health is a public (NYSE: OSCR) health insurer and technology company serving millions of members.",
+   "context": "Oscar Health sells individual, employer and marketplace health insurance on its own technology platform, funded by premiums. It competes with Blue Cross plans, UnitedHealthcare, Aetna and Centene's Ambetter. The role sits in the Product team under a Director of Product.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns platforms for coverage data integrations and APIs, billing and payments workflows, and member-support tooling.",
+   "source": "posting",
+   "why": [
+    "Health domain, regulated data and integrations",
+    "Remote for SF residents; $164-215K",
+    "Operational tooling, not mission-driven access"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Member Coverage & Support",
+  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448449",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e22e822a4eaa&co=Oscar&ti=Senior%20Product%20Manager%2C%20Member%20Coverage%20%26%20Support",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e22e822a4eaa&co=Oscar&ti=Senior%20Product%20Manager%2C%20Member%20Coverage%20%26%20Support",
-  "company_about": "Giving people power over their healthcare",
+  "company_about": "Oscar Health sells individual, employer and marketplace health insurance on its own technology platform, funded by premiums. It competes with Blue Cross plans, UnitedHealthcare, Aetna and Centene's Ambetter. The role sits in the Product team under a Director of Product.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Oscar&network=%5B%22S%22%5D"
  },
  {
@@ -5257,6 +5285,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=08a72baca22d&co=Gamma&ti=Senior%20Product%20Manager%2C%20Connect",
   "company_about": "Gamma sells subscriptions to individuals and teams for AI-made decks and sites. It competes with Canva, Microsoft PowerPoint/Copilot and Beautiful.ai. The Connect team exposes its API and MCP server to other agents.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gamma&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "Sr. PM for data governance, per the title only; the posting text was unavailable so scope is unconfirmed.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "crowdstrike",
+  "company_display": "CrowdStrike",
+  "company_line": null,
+  "company_name": "CrowdStrike",
+  "emailed": true,
+  "first_seen": "2026-12-28T23:05:15.290295+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Data governance matches data-platform focus",
+    "hi"
+   ],
+   [
+    "Cybersecurity, not a priority sector",
+    "hi"
+   ],
+   [
+    "Remote US; posting details missing",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "28fcb5477621",
+  "last_seen": "2026-12-28",
+  "location": "Remote (USA Only)",
+  "posted": "2026-12-28T18:40:15+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 44,
+  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
+  "sector": "",
+  "signals": [
+   "data"
+  ],
+  "source": "wwr",
+  "summary": {
+   "at": "2026-12-28T23:45:59+00:00",
+   "company": "CrowdStrike sells cloud-based endpoint and security software; the posting gives no stage or size.",
+   "context": "CrowdStrike is a public cybersecurity company selling the Falcon cloud endpoint-protection platform to enterprises and governments, funded by subscription revenue. It competes with Palo Alto Networks, Microsoft Defender, and SentinelOne.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Sr. PM for data governance, per the title only; the posting text was unavailable so scope is unconfirmed.",
+   "source": "fallback",
+   "why": [
+    "Data governance matches data-platform focus",
+    "Cybersecurity, not a priority sector",
+    "Remote US; posting details missing"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Sr. Data Governance Product Manager (Remote)",
+  "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
+  "company_about": "CrowdStrike is a public cybersecurity company selling the Falcon cloud endpoint-protection platform to enterprises and governments, funded by subscription revenue. It competes with Palo Alto Networks, Microsoft Defender, and SentinelOne.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=CrowdStrike&network=%5B%22S%22%5D"
  },
  {
   "about": "Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.",
@@ -8715,55 +8810,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93a5c9831dc4&co=Check-Technologies&ti=Senior%20Product%20Manager",
   "company_about": "Check provides embedded payroll infrastructure through APIs to software platforms.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Check-Technologies&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Product",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "crowdstrike",
-  "company_display": "CrowdStrike",
-  "company_line": null,
-  "company_name": "CrowdStrike",
-  "emailed": false,
-  "first_seen": "2026-12-28T23:05:15.290295+00:00",
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "data",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "28fcb5477621",
-  "last_seen": "2026-12-28",
-  "location": "Remote (USA Only)",
-  "posted": "2026-12-28T18:40:15+00:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 44,
-  "score_why": "unknown sector 10 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +24",
-  "sector": "",
-  "signals": [
-   "data"
-  ],
-  "source": "wwr",
-  "summary": null,
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Data Governance Product Manager (Remote)",
-  "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28fcb5477621&co=CrowdStrike&ti=Sr.%20Data%20Governance%20Product%20Manager%20%28Remote%29",
-  "company_about": "",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=CrowdStrike&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission: eliminating every barrier to mental health.",
@@ -12776,7 +12822,7 @@
   "company_display": "Lawnstarter",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-28T02:24:52.561476+00:00",
   "fit_tags": [
    [
