@@ -446,6 +446,62 @@
   "where": "East Bay \u00b7 Oakland, CA"
  },
  {
+  "title": "Staff Nurse II, Oncology PCU7",
+  "company": "jobs.sutterhealth.org",
+  "location": "Oakland, California, United States of America",
+  "url": "https://jobs.sutterhealth.org/us/en/job/R-150300/Staff-Nurse-II-Oncology-PCU7",
+  "posted": "2026-12-29T00:00:00+00:00",
+  "source": "phenom",
+  "company_name": "",
+  "comp": "$84\u2013$114/hr",
+  "bucket": "East Bay",
+  "sector": "",
+  "blurb": "You will coordinate and evaluate nursing care, direct patient care, and educate patients and families. Ideal candidates have at least one year of specialty experience and strong communication skills.",
+  "role_pts": 12,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-29T20:55:38.174563+00:00",
+  "last_seen": "2026-12-29",
+  "company_display": "Sutter Health",
+  "about": "We are currently hiring a Staff Nurse II, Oncology PCU7 to deliver holistic, individualized care in an acute patient setting.",
+  "signals": [
+   "part-time or per diem",
+   "0.8 FTE"
+  ],
+  "city": "Oakland, CA",
+  "id": "b48ad1b59a13",
+  "score": 64,
+  "role10": 2,
+  "tier": "strong",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 28 \u00b7 role match 12 \u00b7 your \ud83d\udc4d +24",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "part-time or per diem",
+    "hi"
+   ],
+   [
+    "0.8 FTE",
+    "hi"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b48ad1b59a13&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Oncology%20PCU7",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b48ad1b59a13&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Oncology%20PCU7",
+  "company_about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "li2": "",
+  "where": "East Bay \u00b7 Oakland, CA"
+ },
+ {
   "about": "We are recruiting a Clinical Nurse (RN) to provide hands-on care in a medical oncology clinic, supporting patient and family education, and coordinating comprehensive nursing care.",
   "blurb": "Clinic RN in medical oncology: hands-on care, patient and family education, and coordination of nursing care.",
   "bucket": "East Bay",
