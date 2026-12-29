@@ -5772,7 +5772,7 @@
   "company_display": "Aledade",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-29T14:05:57.187381+00:00",
   "fit_tags": [
    [
@@ -11827,48 +11827,70 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
-  "title": "Lead Product Manager, AI Agents",
-  "company": "lawnstarter",
-  "location": "United States / Remote",
-  "url": "https://apply.workable.com/j/495DAF04AD",
-  "posted": "2026-12-16T00:00:00+00:00",
-  "source": "workable",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "",
-  "blurb": "Product",
-  "role_pts": 10,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-29T23:05:04.229800+00:00",
-  "last_seen": "2026-12-29",
-  "company_display": "Lawnstarter",
   "about": "",
+  "blurb": "Lead product manager for AI agents at a home-services marketplace; the posting text was unavailable, so scope is unconfirmed.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "lawnstarter",
+  "company_display": "Lawnstarter",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-29T23:05:04.229800+00:00",
+  "fit_tags": [
+   [
+    "fit 4/10",
+    "amber"
+   ],
+   [
+    "Lead PM title, remote US",
+    "hi"
+   ],
+   [
+    "Consumer marketplace, not climate/data",
+    "hi"
+   ],
+   [
+    "No posting detail, no pay stated",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "f39e6b991bea",
+  "last_seen": "2026-12-29",
+  "location": "United States / Remote",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 20,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "sector": "",
   "signals": [
    "ai"
   ],
-  "id": "f39e6b991bea",
-  "score": 20,
-  "role10": 2,
-  "tier": "other",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 10 \u00b7 role match 10",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "ai",
-    "mid"
+  "source": "workable",
+  "summary": {
+   "at": "2026-12-29T23:46:01Z",
+   "company": "LawnStarter is an online marketplace for lawn care and mowing services in the US (unclear on stage and size).",
+   "context": "LawnStarter runs a US online platform that connects homeowners with local lawn care providers and earns revenue from the service fees. It competes with Angi, Thumbtack and GreenPal. (unclear)",
+   "context_source": "knowledge",
+   "fit": 4,
+   "model": "claude-sonnet-5-5",
+   "role": "Lead product manager for AI agents at a home-services marketplace; the posting text was unavailable, so scope is unconfirmed.",
+   "source": "fallback",
+   "why": [
+    "Lead PM title, remote US",
+    "Consumer marketplace, not climate/data",
+    "No posting detail, no pay stated"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "other",
+  "title": "Lead Product Manager, AI Agents",
+  "url": "https://apply.workable.com/j/495DAF04AD",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f39e6b991bea&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f39e6b991bea&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
-  "company_about": "LawnStarter is an American online platform for mowing.",
+  "company_about": "LawnStarter runs a US online platform that connects homeowners with local lawn care providers and earns revenue from the service fees. It competes with Angi, Thumbtack and GreenPal. (unclear)",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {

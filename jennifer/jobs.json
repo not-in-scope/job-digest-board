@@ -447,7 +447,7 @@
  },
  {
   "about": "We are currently hiring a Staff Nurse II, Oncology PCU7 to deliver holistic, individualized care in an acute patient setting.",
-  "blurb": "You will coordinate and evaluate nursing care, direct patient care, and educate patients and families. Ideal candidates have at least one year of specialty experience and strong communication skills.",
+  "blurb": "Staff nurse on the 7th-floor oncology progressive care unit giving direct acute-care nursing, patient education and care transitions; 32 hrs/week days.",
   "bucket": "East Bay",
   "city": "Oakland, CA",
   "comp": "$84\u2013$114/hr",
@@ -455,23 +455,23 @@
   "company_display": "Sutter Health",
   "company_line": null,
   "company_name": "",
-  "emailed": false,
+  "emailed": true,
   "first_seen": "2026-12-29T20:55:38.174563+00:00",
   "fit_tags": [
    [
-    "sector unknown",
-    "dim"
+    "fit 3/10",
+    "amber"
    ],
    [
-    "part-time or per diem",
+    "Inpatient acute unit: dealbreaker",
     "hi"
    ],
    [
-    "0.8 FTE",
+    "0.8 FTE days, Oakland, $84-114/hr",
     "hi"
    ],
    [
-    "you liked similar",
+    "Every other weekend required",
     "hi"
    ]
   ],
@@ -490,14 +490,28 @@
    "0.8 FTE"
   ],
   "source": "phenom",
-  "summary": null,
+  "summary": {
+   "at": "2026-12-29T23:46:01Z",
+   "company": "Sutter Health's Alta Bates Summit campus in Oakland, hiring an inpatient oncology staff nurse.",
+   "context": "Sutter Health is a large not-for-profit Northern California health system; Alta Bates Summit is its East Bay hospital campus. It is funded by patient revenue and competes with Kaiser Permanente and UCSF Benioff Oakland.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Staff nurse on the 7th-floor oncology progressive care unit giving direct acute-care nursing, patient education and care transitions; 32 hrs/week days.",
+   "source": "posting",
+   "why": [
+    "Inpatient acute unit: dealbreaker",
+    "0.8 FTE days, Oakland, $84-114/hr",
+    "Every other weekend required"
+   ]
+  },
   "target": null,
   "tier": "strong",
   "title": "Staff Nurse II, Oncology PCU7",
   "url": "https://jobs.sutterhealth.org/us/en/job/R-150300/Staff-Nurse-II-Oncology-PCU7",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=b48ad1b59a13&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Oncology%20PCU7",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=b48ad1b59a13&co=Sutter%20Health&ti=Staff%20Nurse%20II%2C%20Oncology%20PCU7",
-  "company_about": "We are recruiting a Staff Nurse II, Radiation Oncology to deliver holistic, patient-centered care in an acute setting.",
+  "company_about": "Sutter Health is a large not-for-profit Northern California health system; Alta Bates Summit is its East Bay hospital campus. It is funded by patient revenue and competes with Kaiser Permanente and UCSF Benioff Oakland.",
   "li2": "",
   "where": "East Bay \u00b7 Oakland, CA"
  },
@@ -575,68 +589,74 @@
   "where": "East Bay \u00b7 Pleasanton, CA"
  },
  {
-  "title": "Clinical Nurse Specialist/Advanced Practice Specialist (Hematology/Oncology)",
-  "company": "iazuqy",
-  "location": "San Francisco, CA, United States",
-  "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10269",
-  "posted": "2026-10-08T00:00:00+00:00",
-  "source": "oracle",
-  "company_name": "",
-  "comp": "$225\u2013254K",
-  "bucket": "San Francisco",
-  "sector": "",
-  "blurb": "The specialized knowledge and advanced skills required for this role include clinical expertise in the management of the hematology/oncology patient population and related nursing care; design and implementation of evidence-based practice (EBP); education and \u2026",
-  "role_pts": 17,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-29T23:04:38.280366+00:00",
-  "last_seen": "2026-12-29",
-  "company_display": "UCSF Health",
   "about": "",
+  "blurb": "Advanced practice CNS who consults, mentors and educates nurses and leads practice improvement for adult hematology/oncology; full-time, M-F.",
+  "bucket": "San Francisco",
+  "city": "San Francisco, CA",
+  "comp": "$225\u2013254K",
+  "company": "iazuqy",
+  "company_display": "UCSF Health",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-29T23:04:38.280366+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "Advanced-practice CNS, not staff RN",
+    "hi"
+   ],
+   [
+    "Leads and mentors nursing staff",
+    "hi"
+   ],
+   [
+    "100% FTE, on-site SF, $225-254K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "556ac6a8665d",
+  "last_seen": "2026-12-29",
+  "location": "San Francisco, CA, United States",
+  "posted": "2026-10-08T00:00:00+00:00",
+  "role10": 3,
+  "role_pts": 17,
+  "score": 61,
+  "score_why": "unknown sector 28 \u00b7 role match 17 \u00b7 your \ud83d\udc4d +16",
+  "sector": "",
   "signals": [
    "specialist",
    "educator",
    "CA or compact license",
    "full-time"
   ],
-  "city": "San Francisco, CA",
-  "id": "556ac6a8665d",
-  "score": 61,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
-  "company_line": null,
-  "score_why": "unknown sector 28 \u00b7 role match 17 \u00b7 your \ud83d\udc4d +16",
-  "summary": null,
-  "fit_tags": [
-   [
-    "sector unknown",
-    "dim"
-   ],
-   [
-    "specialist",
-    "mid"
-   ],
-   [
-    "educator",
-    "hi"
-   ],
-   [
-    "CA or compact license",
-    "mid"
-   ],
-   [
-    "full-time",
-    "mid"
-   ],
-   [
-    "you liked similar",
-    "hi"
+  "source": "oracle",
+  "summary": {
+   "at": "2026-12-29T23:46:01Z",
+   "company": "UCSF Health's adult medical center in San Francisco, hiring a hematology/oncology Clinical Nurse Specialist.",
+   "context": "UCSF Health is the academic health system of UC San Francisco, an NCI-designated cancer center affiliate with Parnassus Heights as its flagship campus. It is funded by patient revenue and University of California support, and competes with Stanford and Sutter in the Bay Area.",
+   "context_source": "knowledge",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "Advanced practice CNS who consults, mentors and educates nurses and leads practice improvement for adult hematology/oncology; full-time, M-F.",
+   "source": "posting",
+   "why": [
+    "Advanced-practice CNS, not staff RN",
+    "Leads and mentors nursing staff",
+    "100% FTE, on-site SF, $225-254K"
    ]
-  ],
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Clinical Nurse Specialist/Advanced Practice Specialist (Hematology/Oncology)",
+  "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10269",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=556ac6a8665d&co=UCSF%20Health&ti=Clinical%20Nurse%20Specialist%2FAdvanced%20Practice%20Specialist%20%28Hematology%2FOncology%29",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=556ac6a8665d&co=UCSF%20Health&ti=Clinical%20Nurse%20Specialist%2FAdvanced%20Practice%20Specialist%20%28Hematology%2FOncology%29",
-  "company_about": "",
+  "company_about": "UCSF Health is the academic health system of UC San Francisco, an NCI-designated cancer center affiliate with Parnassus Heights as its flagship campus. It is funded by patient revenue and University of California support, and competes with Stanford and Sutter in the Bay Area.",
   "li2": "",
   "where": "San Francisco \u00b7 San Francisco, CA"
  },
