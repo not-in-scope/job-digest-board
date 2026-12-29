@@ -11827,6 +11827,51 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
  },
  {
+  "title": "Lead Product Manager, AI Agents",
+  "company": "lawnstarter",
+  "location": "United States / Remote",
+  "url": "https://apply.workable.com/j/495DAF04AD",
+  "posted": "2026-12-16T00:00:00+00:00",
+  "source": "workable",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "",
+  "blurb": "Product",
+  "role_pts": 10,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-29T23:05:04.229800+00:00",
+  "last_seen": "2026-12-29",
+  "company_display": "Lawnstarter",
+  "about": "",
+  "signals": [
+   "ai"
+  ],
+  "id": "f39e6b991bea",
+  "score": 20,
+  "role10": 2,
+  "tier": "other",
+  "target": null,
+  "company_line": null,
+  "score_why": "unknown sector 10 \u00b7 role match 10",
+  "summary": null,
+  "fit_tags": [
+   [
+    "sector unknown",
+    "dim"
+   ],
+   [
+    "ai",
+    "mid"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f39e6b991bea&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f39e6b991bea&co=Lawnstarter&ti=Lead%20Product%20Manager%2C%20AI%20Agents",
+  "company_about": "LawnStarter is an American online platform for mowing.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Lawnstarter&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are backed by Founders Fund, Khosla Ventures, and General Catalyst.",
   "blurb": "Owns the staffing product at the center of a two-sided labor marketplace, balancing worker supply and customer demand.",
   "bucket": "SF / Bay",
