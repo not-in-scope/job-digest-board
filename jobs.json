@@ -278,58 +278,68 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior Staff Product Manager",
-  "company": "gevernova",
-  "location": "Remote / Cambridge / Atlanta",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Remote/Senior-Staff-Product-Manager_R5055510-2",
-  "posted": "2026-12-29T23:12:03.356333+00:00",
-  "source": "workday",
-  "company_name": "",
-  "comp": null,
-  "bucket": "Remote (US)",
-  "sector": "energy",
-  "blurb": "R5055510",
-  "role_pts": 0,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-30T23:05:19.456159+00:00",
-  "last_seen": "2026-12-30",
-  "company_display": "GE Vernova",
   "about": "",
-  "signals": [],
-  "id": "a36a6709a12a",
-  "score": 55,
-  "role10": 0,
-  "tier": "network",
-  "target": "c",
+  "blurb": "Owns roadmap and delivery for GridOS Field, the utility field-crew app, working with customers, engineering and UX, and moving utilities off legacy tools.",
+  "bucket": "Remote (US)",
+  "comp": null,
+  "company": "gevernova",
+  "company_display": "GE Vernova",
   "company_line": "3 connections (Stu Block, Jessica Lough, Tafazzul Khan); grid OEM with GridOS software arm",
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
-  "summary": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-30T23:05:19.456159+00:00",
   "fit_tags": [
    [
-    "energy",
-    "hi"
-   ],
-   [
-    "no axis match",
-    "dim"
-   ],
-   [
-    "\u25ce target company",
+    "fit 6/10",
     "amber"
    ],
    [
-    "you liked similar",
+    "Grid/energy domain, regulated industry",
     "hi"
    ],
    [
-    "\u2605 warm contact",
-    "amber"
+    "Remote listed; US eligibility unclear",
+    "hi"
+   ],
+   [
+    "Level fits; comp not stated; 3 warm contacts",
+    "hi"
    ]
   ],
+  "hidden": false,
+  "id": "a36a6709a12a",
+  "last_seen": "2026-12-30",
+  "location": "Remote / Cambridge / Atlanta",
+  "posted": "2026-12-29T23:12:03.356333+00:00",
+  "role10": 0,
+  "role_pts": 0,
+  "score": 55,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
+  "sector": "energy",
+  "signals": [],
+  "source": "workday",
+  "summary": {
+   "at": "2026-12-30T23:46:06Z",
+   "company": "GE Vernova's GridOS software arm builds grid and field-operations software for electric, gas, water and telecom utilities.",
+   "context": "GE Vernova is the energy equipment spin-off of GE, selling turbines, grid hardware and software; GridOS is its grid software line. Customers named include Southern Company and PPL. Competitors in grid software include Hitachi Energy, Siemens and Schneider Electric.",
+   "context_source": "knowledge",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap and delivery for GridOS Field, the utility field-crew app, working with customers, engineering and UX, and moving utilities off legacy tools.",
+   "source": "posting",
+   "why": [
+    "Grid/energy domain, regulated industry",
+    "Remote listed; US eligibility unclear",
+    "Level fits; comp not stated; 3 warm contacts"
+   ]
+  },
+  "target": "c",
+  "tier": "network",
+  "title": "Senior Staff Product Manager",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Remote/Senior-Staff-Product-Manager_R5055510-2",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a36a6709a12a&co=GE%20Vernova&ti=Senior%20Staff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a36a6709a12a&co=GE%20Vernova&ti=Senior%20Staff%20Product%20Manager",
-  "company_about": "",
+  "company_about": "GE Vernova is the energy equipment spin-off of GE, selling turbines, grid hardware and software; GridOS is its grid software line. Customers named include Southern Company and PPL. Competitors in grid software include Hitachi Energy, Siemens and Schneider Electric.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=GE+Vernova&network=%5B%22S%22%5D"
  },
  {
