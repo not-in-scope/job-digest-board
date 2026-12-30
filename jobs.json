@@ -278,6 +278,61 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Exa&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior Staff Product Manager",
+  "company": "gevernova",
+  "location": "Remote / Cambridge / Atlanta",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Remote/Senior-Staff-Product-Manager_R5055510-2",
+  "posted": "2026-12-29T23:12:03.356333+00:00",
+  "source": "workday",
+  "company_name": "",
+  "comp": null,
+  "bucket": "Remote (US)",
+  "sector": "energy",
+  "blurb": "R5055510",
+  "role_pts": 0,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-30T23:05:19.456159+00:00",
+  "last_seen": "2026-12-30",
+  "company_display": "GE Vernova",
+  "about": "",
+  "signals": [],
+  "id": "a36a6709a12a",
+  "score": 55,
+  "role10": 0,
+  "tier": "network",
+  "target": "c",
+  "company_line": "3 connections (Stu Block, Jessica Lough, Tafazzul Khan); grid OEM with GridOS software arm",
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +8 \u00b7 target company +4",
+  "summary": null,
+  "fit_tags": [
+   [
+    "energy",
+    "hi"
+   ],
+   [
+    "no axis match",
+    "dim"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ],
+   [
+    "you liked similar",
+    "hi"
+   ],
+   [
+    "\u2605 warm contact",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a36a6709a12a&co=GE%20Vernova&ti=Senior%20Staff%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a36a6709a12a&co=GE%20Vernova&ti=Senior%20Staff%20Product%20Manager",
+  "company_about": "",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=GE+Vernova&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
   "blurb": "Owns product strategy and roadmap for ChatGPT Sites: a full-stack surface for building and running software with AI.",
   "bucket": "SF / Bay",
@@ -6565,69 +6620,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Temporal&network=%5B%22S%22%5D"
  },
  {
-  "about": "Hex has raised over $100M from leading investors like Sequoia, a16z, Snowflake and Amplify.",
-  "blurb": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
-  "bucket": "SF / Bay",
-  "comp": "$177K \u2013 $236.5K",
-  "company": "hex",
-  "company_display": "Hex",
-  "company_line": "Analytics workspace; Lenny-100 product bar + data tooling",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "data platform plus AI agents",
-    "hi"
-   ],
-   [
-    "wants agentic/dev-tool experience",
-    "hi"
-   ],
-   [
-    "Remote, $177-236K, small team",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "f3a80dd82d7f",
-  "last_seen": "2026-12-30",
-  "location": "San Francisco / New York / Remote",
-  "posted": "2026-11-30T21:15:37.373000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 36,
-  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 0 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns product strategy and delivery for an area of Hex's agent product, via discovery and shipping.",
-   "source": "posting",
-   "why": [
-    "data platform plus AI agents",
-    "wants agentic/dev-tool experience",
-    "Remote, $177-236K, small team"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Agent Product",
-  "url": "https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f3a80dd82d7f&co=Hex&ti=Product%20Manager%2C%20Agent%20Product",
-  "company_about": "Hex is a data analytics platform with natural-language and agent features; raised $100M+.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Hex&network=%5B%22S%22%5D"
- },
- {
   "about": "At Secureframe , we are not just a company; we are at the forefront of revolutionizing cybersecurity for businesses of every size.",
   "blurb": "Own several new bets across AI security and product-led growth, from discovery and AI-built prototypes to launch and marketing.",
   "bucket": "Remote (US)",
@@ -9840,74 +9832,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
   "company_about": "Zscaler sells cloud-delivered zero-trust network security (secure web gateway, private access) to large enterprises on subscription. It competes with Palo Alto Networks, Cloudflare, and Netskope.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Zscaler&network=%5B%22S%22%5D"
- },
- {
-  "about": "Coinbase is a remote-first, but not remote-only company.",
-  "blurb": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
-  "bucket": "Remote (US)",
-  "comp": "$207\u2013244K",
-  "company": "coinbase",
-  "company_display": "Coinbase",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-01T04:05:33.989901+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "consumer support ops, no data axis",
-    "hi"
-   ],
-   [
-    "needs 8+ yrs consumer social care",
-    "hi"
-   ],
-   [
-    "Remote USA, $207-244K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "9e50f1049cc1",
-  "last_seen": "2026-12-30",
-  "liked": true,
-  "location": "Remote - USA",
-  "posted": "2026-11-30T17:40:36-05:00",
-  "role10": 0,
-  "role_pts": -6,
-  "score": 34,
-  "score_why": "fintech sector 8 \u00b7 sector feedback +8 \u00b7 role match -6 \u00b7 your \ud83d\udc4d +24",
-  "sector": "fintech",
-  "signals": [
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-12-04T03:02:19.304Z",
-  "summary": {
-   "at": "2026-12-01T14:47:34Z",
-   "company": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns social support products: mention detection, routing, vendor buy/build, support quality.",
-   "source": "posting",
-   "why": [
-    "consumer support ops, no data axis",
-    "needs 8+ yrs consumer social care",
-    "Remote USA, $207-244K"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Staff Product Manager, Social Support ",
-  "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9e50f1049cc1&co=Coinbase&ti=Staff%20Product%20Manager%2C%20Social%20Support%20",
-  "company_about": "Coinbase is a crypto and financial services platform for trading and stablecoins.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
  },
  {
   "about": "Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.",
