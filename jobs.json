@@ -2688,48 +2688,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
-  "title": "Senior/Staff Product Manager",
-  "company": "civilgrid",
-  "location": "Boston / Remote",
-  "url": "https://jobs.ashbyhq.com/civilgrid/a7d6ada4-b618-4ce4-8b59-e0db79ff38ec",
-  "posted": "2026-12-04T06:17:27.578000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$142,061 \u2013 $198,000",
-  "bucket": "Remote (US)",
-  "sector": "energy",
-  "blurb": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
-  "role_pts": 13,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2026-12-31T23:04:53.591610+00:00",
-  "last_seen": "2026-12-31",
-  "company_display": "Civilgrid",
   "about": "We're backed by Spark Capital and Energy Impact Partners, and founded by people who each spent 10+ years in utilities and civil engineering.",
-  "signals": [
-   "energy",
-   "B2B"
-  ],
-  "id": "dd629cf3025a",
-  "score": 56,
-  "role10": 3,
-  "tier": "good",
-  "target": null,
+  "blurb": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
+  "bucket": "Remote (US)",
+  "comp": "$142,061 \u2013 $198,000",
+  "company": "civilgrid",
+  "company_display": "Civilgrid",
   "company_line": null,
-  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 13",
-  "summary": {
-   "at": "2026-11-01T22:46:14Z",
-   "company": "Civil design platform consolidating utility records and underground data from 3,000+ utilities and agencies; Series A.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
-   "source": "posting",
-   "why": [
-    "Utility/infrastructure data platform",
-    "Seniority match; 0-to-1 business cases",
-    "Boston hybrid 2 days/wk, not remote"
-   ]
-  },
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-31T23:04:53.591610+00:00",
   "fit_tags": [
    [
     "fit 5/10",
@@ -2748,6 +2716,38 @@
     "hi"
    ]
   ],
+  "hidden": false,
+  "id": "dd629cf3025a",
+  "last_seen": "2026-12-31",
+  "location": "Boston / Remote",
+  "posted": "2026-12-04T06:17:27.578000+00:00",
+  "role10": 3,
+  "role_pts": 13,
+  "score": 56,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 13",
+  "sector": "energy",
+  "signals": [
+   "energy",
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-11-01T22:46:14Z",
+   "company": "Civil design platform consolidating utility records and underground data from 3,000+ utilities and agencies; Series A.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
+   "source": "posting",
+   "why": [
+    "Utility/infrastructure data platform",
+    "Seniority match; 0-to-1 business cases",
+    "Boston hybrid 2 days/wk, not remote"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior/Staff Product Manager",
+  "url": "https://jobs.ashbyhq.com/civilgrid/a7d6ada4-b618-4ce4-8b59-e0db79ff38ec",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dd629cf3025a&co=Civilgrid&ti=Senior%2FStaff%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dd629cf3025a&co=Civilgrid&ti=Senior%2FStaff%20Product%20Manager",
   "company_about": "Civil design platform consolidating utility records and underground data from 3,000+ utilities and agencies; Series A.",
