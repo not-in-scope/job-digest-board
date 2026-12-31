@@ -313,8 +313,8 @@
   "posted": "2026-12-10T07:42:25.025000+00:00",
   "role10": 4,
   "role_pts": 19,
-  "score": 57,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 19 \u00b7 target company +4",
+  "score": 59,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 19 \u00b7 target company +4",
   "sector": "ai",
   "signals": [
    "data",
@@ -381,8 +381,8 @@
   "posted": "2026-12-04T21:02:12.834000+00:00",
   "role10": 2,
   "role_pts": 12,
-  "score": 54,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 12 \u00b7 target company +8",
+  "score": 56,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 12 \u00b7 target company +8",
   "sector": "ai",
   "signals": [
    "compliance",
@@ -449,8 +449,8 @@
   "posted": "2026-12-11T18:20:47.294000+00:00",
   "role10": 2,
   "role_pts": 9,
-  "score": 51,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
+  "score": 53,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 target company +8",
   "sector": "ai",
   "signals": [
    "compliance"
@@ -516,8 +516,8 @@
   "posted": "2026-12-02T18:33:14.205000+00:00",
   "role10": 1,
   "role_pts": 3,
-  "score": 45,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 target company +8",
+  "score": 47,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 target company +8",
   "sector": "ai",
   "signals": [
    "compliance",
@@ -1027,6 +1027,77 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e7b5f6a46a34&co=Lyft&ti=Senior%20Product%20Manager%2C%20Customer%20Care%20Platform%20%26%20Data",
   "company_about": "Lyft runs a two-sided rideshare marketplace, plus bikes and scooters, and earns a commission on rides. Riders and drivers are the users. It competes mainly with Uber.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "",
+  "blurb": "First technical PM, owning the 0-to-1 reservoir simulation platform, roadmap, and enterprise deployment features with the CEO.",
+  "bucket": "SF / Bay",
+  "comp": null,
+  "company": "universalagi",
+  "company_display": "Universalagi",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-16T06:44:52.563316+00:00",
+  "fit_tags": [
+   [
+    "fit 3/10",
+    "amber"
+   ],
+   [
+    "0-to-1 platform scope",
+    "hi"
+   ],
+   [
+    "Oil & gas, not climate",
+    "hi"
+   ],
+   [
+    "Needs reservoir engineering hands-on",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "a7c3a84bf75a",
+  "last_seen": "2026-12-17",
+  "location": "San Francisco",
+  "posted": "2026-12-16T04:07:29.586000+00:00",
+  "role10": 6,
+  "role_pts": 30,
+  "score": 66,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 30",
+  "sector": "ai",
+  "signals": [
+   "technical",
+   "energy",
+   "AI/LLM",
+   "B2B",
+   "0\u21921"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-16T14:45:51Z",
+   "company": "Builds physics foundation models that replace slow reservoir and engineering simulators; ~25 people, SF, backed by notable angels.",
+   "context": "Sells AI surrogate models and a platform (web UI, API, CLI) that run reservoir simulation in seconds, to national and private oil and gas companies and service providers. Competes with incumbent simulators (Eclipse, Intersect, CMG) and other physics-AI firms such as PhysicsX and Luminary.",
+   "context_source": "posting",
+   "fit": 3,
+   "model": "claude-sonnet-5-5",
+   "role": "First technical PM, owning the 0-to-1 reservoir simulation platform, roadmap, and enterprise deployment features with the CEO.",
+   "source": "posting",
+   "why": [
+    "0-to-1 platform scope",
+    "Oil & gas, not climate",
+    "Needs reservoir engineering hands-on"
+   ]
+  },
+  "target": null,
+  "tier": "strong",
+  "title": "Technical Product Manager - Oil & Gas",
+  "url": "https://jobs.ashbyhq.com/universalagi/628ce4c9-58ce-4546-bacf-8909c9fd6f12",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a7c3a84bf75a&co=Universalagi&ti=Technical%20Product%20Manager%20-%20Oil%20%26%20Gas",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a7c3a84bf75a&co=Universalagi&ti=Technical%20Product%20Manager%20-%20Oil%20%26%20Gas",
+  "company_about": "Sells AI surrogate models and a platform (web UI, API, CLI) that run reservoir simulation in seconds, to national and private oil and gas companies and service providers. Competes with incumbent simulators (Eclipse, Intersect, CMG) and other physics-AI firms such as PhysicsX and Luminary.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Universalagi&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -1924,74 +1995,71 @@
  },
  {
   "about": "",
-  "blurb": "First technical PM, owning the 0-to-1 reservoir simulation platform, roadmap, and enterprise deployment features with the CEO.",
+  "blurb": "Owns GPU fleet management: provisioning, validation, health monitoring and repair, growing into the inference compute platform.",
   "bucket": "SF / Bay",
-  "comp": null,
-  "company": "universalagi",
-  "company_display": "Universalagi",
-  "company_line": null,
+  "comp": "$260K",
+  "company": "togetherai",
+  "company_display": "Together AI",
+  "company_line": "AI cloud infra (Lenny 100)",
   "company_name": "",
   "emailed": true,
-  "first_seen": "2026-12-16T06:44:52.563316+00:00",
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
   "fit_tags": [
    [
-    "fit 3/10",
+    "fit 4/10",
     "amber"
    ],
    [
-    "0-to-1 platform scope",
+    "Infra platform scope, hardware-heavy",
     "hi"
    ],
    [
-    "Oil & gas, not climate",
+    "SF onsite; comp not stated",
     "hi"
    ],
    [
-    "Needs reservoir engineering hands-on",
+    "No energy, compliance or audit axis",
     "hi"
    ]
   ],
   "hidden": false,
-  "id": "a7c3a84bf75a",
-  "last_seen": "2026-12-17",
+  "id": "cf92fd5168af",
+  "last_seen": "2026-12-31",
   "location": "San Francisco",
-  "posted": "2026-12-16T04:07:29.586000+00:00",
-  "role10": 6,
-  "role_pts": 30,
+  "posted": "2026-12-11T13:27:27-05:00",
+  "role10": 4,
+  "role_pts": 20,
   "score": 64,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 30",
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 20 \u00b7 target company +8",
   "sector": "ai",
   "signals": [
-   "technical",
-   "energy",
-   "AI/LLM",
-   "B2B",
-   "0\u21921"
+   "ai",
+   "infrastructure"
   ],
-  "source": "ashby",
+  "source": "greenhouse",
   "summary": {
-   "at": "2026-12-16T14:45:51Z",
-   "company": "Builds physics foundation models that replace slow reservoir and engineering simulators; ~25 people, SF, backed by notable angels.",
-   "context": "Sells AI surrogate models and a platform (web UI, API, CLI) that run reservoir simulation in seconds, to national and private oil and gas companies and service providers. Competes with incumbent simulators (Eclipse, Intersect, CMG) and other physics-AI firms such as PhysicsX and Luminary.",
+   "at": "2026-12-11T23:46:19Z",
+   "company": "Together AI runs an AI cloud for inference, fine-tuning and GPU clusters.",
+   "context": "Together AI sells GPU cluster rentals and serverless or dedicated inference for open models, billed by usage, to AI developers and enterprises. Competitors include CoreWeave, Fireworks, Baseten and the hyperscalers.",
    "context_source": "posting",
-   "fit": 3,
+   "fit": 4,
    "model": "claude-sonnet-5-5",
-   "role": "First technical PM, owning the 0-to-1 reservoir simulation platform, roadmap, and enterprise deployment features with the CEO.",
+   "role": "Owns GPU fleet management: provisioning, validation, health monitoring and repair, growing into the inference compute platform.",
    "source": "posting",
    "why": [
-    "0-to-1 platform scope",
-    "Oil & gas, not climate",
-    "Needs reservoir engineering hands-on"
+    "Infra platform scope, hardware-heavy",
+    "SF onsite; comp not stated",
+    "No energy, compliance or audit axis"
    ]
   },
-  "target": null,
+  "target": "b",
   "tier": "good",
-  "title": "Technical Product Manager - Oil & Gas",
-  "url": "https://jobs.ashbyhq.com/universalagi/628ce4c9-58ce-4546-bacf-8909c9fd6f12",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a7c3a84bf75a&co=Universalagi&ti=Technical%20Product%20Manager%20-%20Oil%20%26%20Gas",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a7c3a84bf75a&co=Universalagi&ti=Technical%20Product%20Manager%20-%20Oil%20%26%20Gas",
-  "company_about": "Sells AI surrogate models and a platform (web UI, API, CLI) that run reservoir simulation in seconds, to national and private oil and gas companies and service providers. Competes with incumbent simulators (Eclipse, Intersect, CMG) and other physics-AI firms such as PhysicsX and Luminary.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Universalagi&network=%5B%22S%22%5D"
+  "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5324038007",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
+  "company_about": "Together AI sells GPU cluster rentals and serverless or dedicated inference for open models, billed by usage, to AI developers and enterprises. Competitors include CoreWeave, Fireworks, Baseten and the hyperscalers.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Together+AI&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -2272,74 +2340,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=49ceddd32c4f&co=Ondofinance&ti=Staff%20Product%20Manager%2C%20Platform%20%26%20API",
   "company_about": "Ondo tokenizes US Treasuries and other real-world assets, selling to crypto-native and institutional investors; it earns asset-management fees and builds blockchain infrastructure. Competes with BlackRock's BUIDL, Franklin Templeton, and Securitize.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Ondofinance&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns GPU fleet management: provisioning, validation, health monitoring and repair, growing into the inference compute platform.",
-  "bucket": "SF / Bay",
-  "comp": "$260K",
-  "company": "togetherai",
-  "company_display": "Together AI",
-  "company_line": "AI cloud infra (Lenny 100)",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-11T23:04:33.888467+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "Infra platform scope, hardware-heavy",
-    "hi"
-   ],
-   [
-    "SF onsite; comp not stated",
-    "hi"
-   ],
-   [
-    "No energy, compliance or audit axis",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "cf92fd5168af",
-  "last_seen": "2026-12-31",
-  "location": "San Francisco",
-  "posted": "2026-12-11T13:27:27-05:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 62,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 20 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "ai",
-   "infrastructure"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-11T23:46:19Z",
-   "company": "Together AI runs an AI cloud for inference, fine-tuning and GPU clusters.",
-   "context": "Together AI sells GPU cluster rentals and serverless or dedicated inference for open models, billed by usage, to AI developers and enterprises. Competitors include CoreWeave, Fireworks, Baseten and the hyperscalers.",
-   "context_source": "posting",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns GPU fleet management: provisioning, validation, health monitoring and repair, growing into the inference compute platform.",
-   "source": "posting",
-   "why": [
-    "Infra platform scope, hardware-heavy",
-    "SF onsite; comp not stated",
-    "No energy, compliance or audit axis"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Staff Product Manager, AI Infrastructure (Fleet Management)",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5324038007",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cf92fd5168af&co=Together%20AI&ti=Staff%20Product%20Manager%2C%20AI%20Infrastructure%20%28Fleet%20Management%29",
-  "company_about": "Together AI sells GPU cluster rentals and serverless or dedicated inference for open models, billed by usage, to AI developers and enterprises. Competitors include CoreWeave, Fireworks, Baseten and the hyperscalers.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Together+AI&network=%5B%22S%22%5D"
  },
  {
   "about": "At Lyft, our purpose is to serve and connect.",
@@ -2688,6 +2688,72 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Lyft&network=%5B%22S%22%5D"
  },
  {
+  "title": "Senior/Staff Product Manager",
+  "company": "civilgrid",
+  "location": "Boston / Remote",
+  "url": "https://jobs.ashbyhq.com/civilgrid/a7d6ada4-b618-4ce4-8b59-e0db79ff38ec",
+  "posted": "2026-12-04T06:17:27.578000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$142,061 \u2013 $198,000",
+  "bucket": "Remote (US)",
+  "sector": "energy",
+  "blurb": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
+  "role_pts": 13,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2026-12-31T23:04:53.591610+00:00",
+  "last_seen": "2026-12-31",
+  "company_display": "Civilgrid",
+  "about": "We're backed by Spark Capital and Energy Impact Partners, and founded by people who each spent 10+ years in utilities and civil engineering.",
+  "signals": [
+   "energy",
+   "B2B"
+  ],
+  "id": "dd629cf3025a",
+  "score": 56,
+  "role10": 3,
+  "tier": "good",
+  "target": null,
+  "company_line": null,
+  "score_why": "energy sector 35 \u00b7 sector feedback +8 \u00b7 role match 13",
+  "summary": {
+   "at": "2026-11-01T22:46:14Z",
+   "company": "Civil design platform consolidating utility records and underground data from 3,000+ utilities and agencies; Series A.",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmaps and business cases for the product portfolio, from existing products to new launches, on a collaboration platform.",
+   "source": "posting",
+   "why": [
+    "Utility/infrastructure data platform",
+    "Seniority match; 0-to-1 business cases",
+    "Boston hybrid 2 days/wk, not remote"
+   ]
+  },
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Utility/infrastructure data platform",
+    "hi"
+   ],
+   [
+    "Seniority match; 0-to-1 business cases",
+    "hi"
+   ],
+   [
+    "Boston hybrid 2 days/wk, not remote",
+    "hi"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=dd629cf3025a&co=Civilgrid&ti=Senior%2FStaff%20Product%20Manager",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=dd629cf3025a&co=Civilgrid&ti=Senior%2FStaff%20Product%20Manager",
+  "company_about": "Civil design platform consolidating utility records and underground data from 3,000+ utilities and agencies; Series A.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Civilgrid&network=%5B%22S%22%5D"
+ },
+ {
   "about": "GitLab is the intelligent orchestration platform for DevSecOps.",
   "blurb": "Owns the 12-18 month growth strategy for Secrets Manager: adoption, trial-to-paid conversion, revenue and migration from other tools.",
   "bucket": "Remote (US)",
@@ -2824,6 +2890,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Novo&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
+  "bucket": "SF / Bay",
+  "comp": "$305\u2013385K",
+  "company": "anthropic",
+  "company_display": "Anthropic",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-08T03:07:35.385346+00:00",
+  "fit_tags": [
+   [
+    "fit 6/10",
+    "amber"
+   ],
+   [
+    "SF-based, platform PM",
+    "hi"
+   ],
+   [
+    "$305-385K",
+    "hi"
+   ],
+   [
+    "Developer platform, no domain data",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "eedefe884de2",
+  "last_seen": "2026-12-31",
+  "location": "San Francisco, CA | New York City, NY",
+  "posted": "2026-12-07T19:55:16-05:00",
+  "role10": 2,
+  "role_pts": 10,
+  "score": 54,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 10 \u00b7 target company +8",
+  "sector": "ai",
+  "signals": [
+   "platform"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-08T14:46:38Z",
+   "company": "Anthropic is an AI safety and research company that sells Claude through its API and cloud platforms.",
+   "context": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
+   "context_source": "posting",
+   "fit": 6,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
+   "source": "posting",
+   "why": [
+    "SF-based, platform PM",
+    "$305-385K",
+    "Developer platform, no domain data"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Product Manager, Platform Intelligence",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
+  "company_about": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Coinbase is a remote-first, but not remote-only company.",
   "blurb": "Owns FCM platform capabilities: USDC collateral, books and records ledger, risk controls, and international expansion.",
   "bucket": "Remote (US)",
@@ -2893,6 +3026,73 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e9a5b893024b&co=Coinbase&ti=Senior%20Product%20Manager%2C%20Derivatives",
   "company_about": "Coinbase is a crypto exchange earning mostly trading fees, plus stablecoin and custody revenue; CFM adds regulated futures clearing for retail and institutions. It competes with Robinhood, CME-linked brokers and Kalshi-style prediction venues.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Coinbase&network=%5B%22S%22%5D"
+ },
+ {
+  "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
+  "blurb": "Owns internal tools that plan, allocate and track compute for researchers, product teams and capacity planners.",
+  "bucket": "SF / Bay",
+  "comp": "$305\u2013460K",
+  "company": "anthropic",
+  "company_display": "Anthropic",
+  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-11T23:04:33.888467+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Data-platform PM, internal customers",
+    "hi"
+   ],
+   [
+    "$305-460K base, above target",
+    "hi"
+   ],
+   [
+    "SF/NYC onsite, no Remote US",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "1465490a6508",
+  "last_seen": "2026-12-31",
+  "location": "San Francisco, CA | New York City, NY",
+  "posted": "2026-12-11T13:39:10-05:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 53,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 9 \u00b7 target company +8",
+  "sector": "ai",
+  "signals": [
+   "compliance"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-11T23:46:19Z",
+   "company": "Anthropic builds the Claude AI models and sells them via API and apps; the posting gives no size or stage.",
+   "context": "Anthropic sells Claude through a usage-priced API, enterprise plans and consumer subscriptions, to developers, businesses and individuals. It competes with OpenAI and Google DeepMind. Compute is its largest cost, so internal capacity tooling is core.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns internal tools that plan, allocate and track compute for researchers, product teams and capacity planners.",
+   "source": "posting",
+   "why": [
+    "Data-platform PM, internal customers",
+    "$305-460K base, above target",
+    "SF/NYC onsite, no Remote US"
+   ]
+  },
+  "target": "b",
+  "tier": "good",
+  "title": "Product Manager, Compute",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
+  "company_about": "Anthropic sells Claude through a usage-priced API, enterprise plans and consumer subscriptions, to developers, businesses and individuals. It competes with OpenAI and Google DeepMind. Compute is its largest cost, so internal capacity tooling is core.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
  },
  {
   "about": "Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most.",
@@ -3107,73 +3307,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
-  "bucket": "SF / Bay",
-  "comp": "$305\u2013385K",
-  "company": "anthropic",
-  "company_display": "Anthropic",
-  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-08T03:07:35.385346+00:00",
-  "fit_tags": [
-   [
-    "fit 6/10",
-    "amber"
-   ],
-   [
-    "SF-based, platform PM",
-    "hi"
-   ],
-   [
-    "$305-385K",
-    "hi"
-   ],
-   [
-    "Developer platform, no domain data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "eedefe884de2",
-  "last_seen": "2026-12-31",
-  "location": "San Francisco, CA | New York City, NY",
-  "posted": "2026-12-07T19:55:16-05:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 52,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 10 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "platform"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-08T14:46:38Z",
-   "company": "Anthropic is an AI safety and research company that sells Claude through its API and cloud platforms.",
-   "context": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
-   "context_source": "posting",
-   "fit": 6,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the API side of Claude model launches: availability, feature behavior, and customer migration.",
-   "source": "posting",
-   "why": [
-    "SF-based, platform PM",
-    "$305-385K",
-    "Developer platform, no domain data"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Platform Intelligence",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=eedefe884de2&co=Anthropic&ti=Product%20Manager%2C%20Platform%20Intelligence",
-  "company_about": "Anthropic sells Claude model access to developers and enterprises through its API and cloud partners, plus consumer subscriptions. Competes with OpenAI, Google DeepMind, and Meta's open models.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
- },
- {
   "about": "We\u2019re committed to building and delivering more inclusive, transparent, and frictionless financial products.",
   "blurb": "Owns the 1099 filing product end to end: W-9 and TIN checks, direct IRS filing, worker tax forms and the annual tax-season cycle.",
   "bucket": "Remote (US)",
@@ -3307,73 +3440,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=bba770aa9b0f&co=Motive&ti=Sr%20Product%20Manager%20-%20Connected%20Devices",
   "company_about": "Motive sells subscriptions and in-vehicle hardware to fleets in logistics, construction, energy and the public sector. It competes with Samsara and Geotab in telematics and video safety.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Motive&network=%5B%22S%22%5D"
- },
- {
-  "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
-  "blurb": "Owns internal tools that plan, allocate and track compute for researchers, product teams and capacity planners.",
-  "bucket": "SF / Bay",
-  "comp": "$305\u2013460K",
-  "company": "anthropic",
-  "company_display": "Anthropic",
-  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-11T23:04:33.888467+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Data-platform PM, internal customers",
-    "hi"
-   ],
-   [
-    "$305-460K base, above target",
-    "hi"
-   ],
-   [
-    "SF/NYC onsite, no Remote US",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "1465490a6508",
-  "last_seen": "2026-12-31",
-  "location": "San Francisco, CA | New York City, NY",
-  "posted": "2026-12-11T13:39:10-05:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 51,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 9 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "compliance"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-11T23:46:19Z",
-   "company": "Anthropic builds the Claude AI models and sells them via API and apps; the posting gives no size or stage.",
-   "context": "Anthropic sells Claude through a usage-priced API, enterprise plans and consumer subscriptions, to developers, businesses and individuals. It competes with OpenAI and Google DeepMind. Compute is its largest cost, so internal capacity tooling is core.",
-   "context_source": "knowledge",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns internal tools that plan, allocate and track compute for researchers, product teams and capacity planners.",
-   "source": "posting",
-   "why": [
-    "Data-platform PM, internal customers",
-    "$305-460K base, above target",
-    "SF/NYC onsite, no Remote US"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, Compute",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=1465490a6508&co=Anthropic&ti=Product%20Manager%2C%20Compute",
-  "company_about": "Anthropic sells Claude through a usage-priced API, enterprise plans and consumer subscriptions, to developers, businesses and individuals. It competes with OpenAI and Google DeepMind. Compute is its largest cost, so internal capacity tooling is core.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re responsible for ensuring that Microsoft AI\u2019s models, knowledge grounding systems and user applications are useful, trusted and safe across diverse health journeys.",
@@ -4197,74 +4263,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Jobgether&network=%5B%22S%22%5D"
  },
  {
-  "about": "At Anthropic we work as a single cohesive team on just a few large-scale research efforts.",
-  "blurb": "Owns Claude agents that help account executives and BDRs research accounts and follow through.",
-  "bucket": "Seattle",
-  "comp": "$305\u2013385K",
-  "company": "anthropic",
-  "company_display": "Anthropic",
-  "company_line": "Network-tier: 3 warm contacts; PM roles repeatedly match his filters",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-02T11:56:49.032131+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "AI agents, internal sales tooling",
-    "hi"
-   ],
-   [
-    "Seattle or SF, $305-385K",
-    "hi"
-   ],
-   [
-    "No energy or regulated data",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "60a01d0b01b4",
-  "last_seen": "2026-12-31",
-  "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-  "posted": "2026-12-01T18:01:30-05:00",
-  "role10": 1,
-  "role_pts": 6,
-  "score": 48,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 6 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "B2B",
-   "0\u21921"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-02T14:47:52Z",
-   "company": "Anthropic is an AI safety and research company building the Claude models.",
-   "context": "Anthropic sells Claude via API and subscriptions to developers and enterprises. It competes with OpenAI and Google DeepMind. This team builds agents for Anthropic's own sales and account staff.",
-   "context_source": "posting",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Claude agents that help account executives and BDRs research accounts and follow through.",
-   "source": "posting",
-   "why": [
-    "AI agents, internal sales tooling",
-    "Seattle or SF, $305-385K",
-    "No energy or regulated data"
-   ]
-  },
-  "target": "b",
-  "tier": "good",
-  "title": "Product Manager, GTM Agents",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=60a01d0b01b4&co=Anthropic&ti=Product%20Manager%2C%20GTM%20Agents",
-  "company_about": "Anthropic sells Claude via API and subscriptions to developers and enterprises. It competes with OpenAI and Google DeepMind. This team builds agents for Anthropic's own sales and account staff.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Anthropic&network=%5B%22S%22%5D"
- },
- {
   "about": "",
   "blurb": "Owns a new agentic product at Lattice from zero to one, including design, prototyping and go-to-market.",
   "bucket": "Remote (US)",
@@ -5014,6 +5012,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Pebl&network=%5B%22S%22%5D"
  },
  {
+  "about": "We\u2019re scaling fast and defining a new category in real time.",
+  "blurb": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
+  "bucket": "SF / Bay",
+  "comp": "$177.7K \u2013 $244.3K",
+  "company": "harvey",
+  "company_display": "Harvey",
+  "company_line": "Lenny 100; legal AI; big PM hiring wave",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-18T18:18:28.021681+00:00",
+  "fit_tags": [
+   [
+    "fit 7/10",
+    "amber"
+   ],
+   [
+    "Billing/usage data platform, Staff-level",
+    "hi"
+   ],
+   [
+    "SF; $177.7-244.3K, below target",
+    "hi"
+   ],
+   [
+    "Legal AI; target-list company",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "3650b9ce5e49",
+  "last_seen": "2026-12-31",
+  "location": "San Francisco",
+  "posted": "2026-12-18T17:11:06.529000+00:00",
+  "role10": 1,
+  "role_pts": 3,
+  "score": 43,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 target company +4",
+  "sector": "ai",
+  "signals": [
+   "B2B"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2026-12-18T21:33:21Z",
+   "company": "Harvey builds AI agents for law firms and corporate legal teams, and is hiring a PM for usage, credits and billing.",
+   "context": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
+   "context_source": "posting",
+   "fit": 7,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
+   "source": "posting",
+   "why": [
+    "Billing/usage data platform, Staff-level",
+    "SF; $177.7-244.3K, below target",
+    "Legal AI; target-list company"
+   ]
+  },
+  "target": "c",
+  "tier": "good",
+  "title": "Senior/Staff Product Manager, Billing and Insights",
+  "url": "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
+  "company_about": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Harvey&network=%5B%22S%22%5D"
+ },
+ {
   "about": "",
   "blurb": "Owns the technical product for asynchronous, AI-assisted patient outreach programs used by practices, clinical reviewers and internal teams.",
   "bucket": "Remote (US)",
@@ -5350,73 +5415,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Nava+PBC&network=%5B%22S%22%5D"
  },
  {
-  "about": "We\u2019re scaling fast and defining a new category in real time.",
-  "blurb": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
-  "bucket": "SF / Bay",
-  "comp": "$177.7K \u2013 $244.3K",
-  "company": "harvey",
-  "company_display": "Harvey",
-  "company_line": "Lenny 100; legal AI; big PM hiring wave",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-18T18:18:28.021681+00:00",
-  "fit_tags": [
-   [
-    "fit 7/10",
-    "amber"
-   ],
-   [
-    "Billing/usage data platform, Staff-level",
-    "hi"
-   ],
-   [
-    "SF; $177.7-244.3K, below target",
-    "hi"
-   ],
-   [
-    "Legal AI; target-list company",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "3650b9ce5e49",
-  "last_seen": "2026-12-31",
-  "location": "San Francisco",
-  "posted": "2026-12-18T17:11:06.529000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 41,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 3 \u00b7 target company +4",
-  "sector": "ai",
-  "signals": [
-   "B2B"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-18T21:33:21Z",
-   "company": "Harvey builds AI agents for law firms and corporate legal teams, and is hiring a PM for usage, credits and billing.",
-   "context": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
-   "context_source": "posting",
-   "fit": 7,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns credit usage, limits, spend alerts, dashboards, exports and usage APIs, the consumption platform other Harvey teams build on.",
-   "source": "posting",
-   "why": [
-    "Billing/usage data platform, Staff-level",
-    "SF; $177.7-244.3K, below target",
-    "Legal AI; target-list company"
-   ]
-  },
-  "target": "c",
-  "tier": "good",
-  "title": "Senior/Staff Product Manager, Billing and Insights",
-  "url": "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3650b9ce5e49&co=Harvey&ti=Senior%2FStaff%20Product%20Manager%2C%20Billing%20and%20Insights",
-  "company_about": "Harvey sells enterprise legal AI by subscription and credits to large law firms and legal departments. Venture-backed, San Francisco; competes with Thomson Reuters CoCounsel, Legora and LexisNexis.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Harvey&network=%5B%22S%22%5D"
- },
- {
   "about": "We're building the operating system for modern healthcare organizations.",
   "blurb": "Owns a product area for chart-review AI end to end, from customer discovery to launch and roadmap.",
   "bucket": "SF / Bay",
@@ -5550,6 +5548,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Rula&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+  "bucket": "Remote (US)",
+  "comp": "$154\u2013213K",
+  "company": "engine",
+  "company_display": "Engine",
+  "company_line": null,
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2026-12-10T23:05:41.237110+00:00",
+  "fit_tags": [
+   [
+    "fit 5/10",
+    "amber"
+   ],
+   [
+    "Supplier data quality as product",
+    "hi"
+   ],
+   [
+    "AI-driven data platform",
+    "hi"
+   ],
+   [
+    "Remote US, $154-213K",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "471253f5ae28",
+  "last_seen": "2026-12-31",
+  "location": "Remote - US",
+  "posted": "2026-12-10T16:17:15-05:00",
+  "role10": 1,
+  "role_pts": 4,
+  "score": 40,
+  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 4",
+  "sector": "ai",
+  "signals": [
+   "AI/LLM"
+  ],
+  "source": "greenhouse",
+  "summary": {
+   "at": "2026-12-10T23:46:19Z",
+   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
+   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+   "context_source": "knowledge",
+   "fit": 5,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
+   "source": "posting",
+   "why": [
+    "Supplier data quality as product",
+    "AI-driven data platform",
+    "Remote US, $154-213K"
+   ]
+  },
+  "target": null,
+  "tier": "good",
+  "title": "Senior Product Manager, Content",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
+  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
+ },
+ {
   "about": "We\u2019re a team of 300+ employees across 41 states, headquartered in Silicon Valley with satellite offices in Dallas, TX and Holmdel, NJ.",
   "blurb": "Owns data strategy as a reusable platform: governance, shared definitions, customer analytics and analytical AI.",
   "bucket": "Remote (US)",
@@ -5617,73 +5682,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=16a746d43b26&co=Paynearmeinc&ti=Principal%20Product%20Manager%2C%20Data%20%26%20Insights",
   "company_about": "Sells the PayXM payments platform (cards, ACH, wallets, cash at 62,000 retail sites) to non-commerce businesses like lenders and property managers. Earns transaction and platform fees. Competes with Paymentus, Payix and Stripe-style processors.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Paynearmeinc&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
-  "bucket": "Remote (US)",
-  "comp": "$154\u2013213K",
-  "company": "engine",
-  "company_display": "Engine",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-10T23:05:41.237110+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Supplier data quality as product",
-    "hi"
-   ],
-   [
-    "AI-driven data platform",
-    "hi"
-   ],
-   [
-    "Remote US, $154-213K",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "471253f5ae28",
-  "last_seen": "2026-12-31",
-  "location": "Remote - US",
-  "posted": "2026-12-10T16:17:15-05:00",
-  "role10": 1,
-  "role_pts": 4,
-  "score": 38,
-  "score_why": "ai sector 28 \u00b7 sector feedback +6 \u00b7 role match 4",
-  "sector": "ai",
-  "signals": [
-   "AI/LLM"
-  ],
-  "source": "greenhouse",
-  "summary": {
-   "at": "2026-12-10T23:46:19Z",
-   "company": "Engine is an AI-native business travel platform serving 40,000+ customers and ~2M travelers.",
-   "context": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
-   "context_source": "knowledge",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the hotel/car/flight catalog: merging multi-source supplier data into accurate listings and ranking.",
-   "source": "posting",
-   "why": [
-    "Supplier data quality as product",
-    "AI-driven data platform",
-    "Remote US, $154-213K"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager, Content",
-  "url": "https://job-boards.greenhouse.io/engine/jobs/8230027003",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=471253f5ae28&co=Engine&ti=Senior%20Product%20Manager%2C%20Content",
-  "company_about": "Engine sells corporate travel booking and spend software to ~40,000 businesses and offers booking APIs to travel and AI companies. It earns on travel bookings and card/spend products. Competes with Navan, TravelPerk and Amex GBT.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
   "about": "",
