@@ -845,6 +845,7 @@
   "hidden": false,
   "id": "f6b9cc503c1d",
   "last_seen": "2027-01-01",
+  "liked": true,
   "location": "Schaumburg, Illinois",
   "posted": null,
   "role10": 1,
@@ -856,6 +857,8 @@
    "remote"
   ],
   "source": "radancy",
+  "status": "interested",
+  "status_at": "2027-01-01T00:46:45.072Z",
   "summary": {
    "at": "2026-12-31T23:46:01Z",
    "company": "Optum is UnitedHealth Group's health services arm, running care management, pharmacy benefits and data services.",
@@ -875,9 +878,6 @@
   "tier": "good",
   "title": "Oncology RN Case Manager - Remote",
   "url": "https://careers.unitedhealthgroup.com/job/schaumburg/oncology-rn-case-manager-remote/34088/105292272800",
-  "liked": true,
-  "status": "interested",
-  "status_at": "2027-01-01T00:46:45.072Z",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=f6b9cc503c1d&co=Optum%20%28UnitedHealth%20Group%29&ti=Oncology%20RN%20Case%20Manager%20-%20Remote",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=f6b9cc503c1d&co=Optum%20%28UnitedHealth%20Group%29&ti=Oncology%20RN%20Case%20Manager%20-%20Remote",
   "company_about": "Optum, part of UnitedHealth Group, sells care delivery, pharmacy benefit and health data services to health plans, employers and government programs. It is funded by UnitedHealth's insurance and services revenue and competes with CVS Health/Aetna and Cigna's Evernorth.",
