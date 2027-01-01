@@ -172,7 +172,7 @@
   ],
   "hidden": false,
   "id": "a36a6709a12a",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "liked": true,
   "location": "Remote / Cambridge / Atlanta",
   "posted": "2026-12-29T23:12:03.356333+00:00",
@@ -4131,35 +4131,16 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
  },
  {
-  "title": "Staff Product Manager, Connectors",
-  "company": "clickhouse",
-  "location": "United States / Denver / Chicago / Seattle / New York / Los Angeles / Boston / San Francisco / Remote",
-  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
-  "posted": "2027-01-01T20:17:29.112000+00:00",
-  "source": "ashby",
-  "company_name": "",
-  "comp": "$200K \u2013 $290K",
-  "bucket": "Seattle",
-  "sector": "datainfra",
-  "blurb": "We're hiring a Product Manager to own connectors at ClickHouse. This role owns how data moves in and out of ClickHouse through the open source tools data teams already run: Kafka Connect, Spark, Flink, dbt, and the BI tools on top.",
-  "role_pts": 9,
-  "emailed": false,
-  "hidden": false,
-  "first_seen": "2027-01-01T20:59:09.934187+00:00",
-  "last_seen": "2027-01-01",
-  "company_display": "ClickHouse",
   "about": "",
-  "signals": [
-   "data platform"
-  ],
-  "id": "e677da619c4c",
-  "score": 45,
-  "role10": 2,
-  "tier": "good",
-  "target": "b",
+  "blurb": "We're hiring a Product Manager to own connectors at ClickHouse. This role owns how data moves in and out of ClickHouse through the open source tools data teams already run: Kafka Connect, Spark, Flink, dbt, and the BI tools on top.",
+  "bucket": "Seattle",
+  "comp": "$200K \u2013 $290K",
+  "company": "clickhouse",
+  "company_display": "ClickHouse",
   "company_line": "Fastest-growing OLAP engine; technical PM surface",
-  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 9 \u00b7 target company +8",
-  "summary": null,
+  "company_name": "",
+  "emailed": false,
+  "first_seen": "2027-01-01T20:59:09.934187+00:00",
   "fit_tags": [
    [
     "datainfra",
@@ -4174,6 +4155,25 @@
     "amber"
    ]
   ],
+  "hidden": false,
+  "id": "e677da619c4c",
+  "last_seen": "2027-01-01",
+  "location": "United States / Denver / Chicago / Seattle / New York / Los Angeles / Boston / San Francisco / Remote",
+  "posted": "2027-01-01T20:17:29.112000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 45,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 9 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "data platform"
+  ],
+  "source": "ashby",
+  "summary": null,
+  "target": "b",
+  "tier": "good",
+  "title": "Staff Product Manager, Connectors",
+  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
   "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
@@ -7391,71 +7391,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=083056e676eb&co=Reveleer&ti=Senior%20Product%20Manager-%20Clinical%20Intelligence",
   "company_about": "Reveleer sells risk adjustment, quality improvement and member-management software to health plans and providers, on software and services contracts. It competes with Optum, Inovalon and Cotiviti.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Reveleer&network=%5B%22S%22%5D"
- },
- {
-  "about": "Onebrief brings planning, collaboration, simulation, and AI into one connected environment, helping teams test strategies, adapt to changing conditions, and make decisions with \u2026",
-  "blurb": "Defines vision and roadmap for a product area, possibly the Atom Engine AI platform.",
-  "bucket": "Remote (US)",
-  "comp": "$205K \u2013 $230K",
-  "company": "onebrief",
-  "company_display": "Onebrief",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "defense, no energy/public good",
-    "hi"
-   ],
-   [
-    "Senior IC, Remote US, $205-230K",
-    "hi"
-   ],
-   [
-    "AI workflow platform scope",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "cc2ee435a9d5",
-  "last_seen": "2027-01-01",
-  "location": "United States | Remote / Remote",
-  "posted": "2026-12-02T22:32:11.472000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 10,
-  "score_why": "unknown sector 10 \u00b7 role match 0",
-  "sector": "",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Military planning software, founded 2019, valued above $2B.",
-   "context": "Onebrief sells collaboration and AI planning software to military staffs, via defense contracts. It competes with Palantir and legacy staff tooling like Microsoft Office workflows.",
-   "context_source": "posting",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Defines vision and roadmap for a product area, possibly the Atom Engine AI platform.",
-   "source": "posting",
-   "why": [
-    "defense, no energy/public good",
-    "Senior IC, Remote US, $205-230K",
-    "AI workflow platform scope"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Senior Product Manager",
-  "url": "https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=cc2ee435a9d5&co=Onebrief&ti=Senior%20Product%20Manager",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=cc2ee435a9d5&co=Onebrief&ti=Senior%20Product%20Manager",
-  "company_about": "Onebrief sells collaboration and AI planning software to military staffs, via defense contracts. It competes with Palantir and legacy staff tooling like Microsoft Office workflows.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Onebrief&network=%5B%22S%22%5D"
  },
  {
   "about": "Our mission: eliminating every barrier to mental health.",
