@@ -481,74 +481,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
  },
  {
-  "about": "We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .",
-  "blurb": "Owns ad formats in ChatGPT: cards, carousels and generative-UI ad experiences.",
-  "bucket": "SF / Bay",
-  "comp": "$401K \u2013 $510K",
-  "company": "openai",
-  "company_display": "OpenAI",
-  "company_line": "Network-tier: Alexandre Robicquet (research lead), Adam Groth, Lauren Guerdat",
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 4/10",
-    "amber"
-   ],
-   [
-    "ads, no data/compliance axis",
-    "hi"
-   ],
-   [
-    "hybrid SF/MV, 3 days onsite",
-    "hi"
-   ],
-   [
-    "comp $401-510K, big brand",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "788cd32c5e00",
-  "last_seen": "2026-12-16",
-  "location": "San Francisco / Mountain View / Remote",
-  "posted": "2026-12-02T18:33:14.205000+00:00",
-  "role10": 1,
-  "role_pts": 3,
-  "score": 47,
-  "score_why": "ai sector 28 \u00b7 sector feedback +8 \u00b7 role match 3 \u00b7 target company +8",
-  "sector": "ai",
-  "signals": [
-   "compliance",
-   "AI/LLM"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "OpenAI, AI research and products company, public benefit corporation.",
-   "context": "OpenAI builds ChatGPT and AI models, selling consumer and enterprise subscriptions and API access. It is now adding advertising to ChatGPT. It competes with Google, Anthropic and Meta.",
-   "context_source": "posting",
-   "fit": 4,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns ad formats in ChatGPT: cards, carousels and generative-UI ad experiences.",
-   "source": "posting",
-   "why": [
-    "ads, no data/compliance axis",
-    "hybrid SF/MV, 3 days onsite",
-    "comp $401-510K, big brand"
-   ]
-  },
-  "target": "b",
-  "tier": "network",
-  "title": "Product Manager, Ads Format",
-  "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=788cd32c5e00&co=OpenAI&ti=Product%20Manager%2C%20Ads%20Format",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=788cd32c5e00&co=OpenAI&ti=Product%20Manager%2C%20Ads%20Format",
-  "company_about": "OpenAI builds ChatGPT and AI models, selling consumer and enterprise subscriptions and API access. It is now adding advertising to ChatGPT. It competes with Google, Anthropic and Meta.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=OpenAI&network=%5B%22S%22%5D"
- },
- {
   "about": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers.",
   "blurb": "Own the next-gen corporate ordering and reporting platform covering 25%+ of fresh food ordered in the US.",
   "bucket": "Remote (US)",
@@ -1654,74 +1586,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=5a9d31b1a3a2&co=Drata&ti=Senior%20Product%20Manager",
   "company_about": "Drata automates continuous compliance and trust verification for software companies, and is adding agentic AI. It sells subscriptions to security and compliance teams and competes with Vanta and Secureframe. Venture-backed.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Drata&network=%5B%22S%22%5D"
- },
- {
-  "about": "Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access.",
-  "blurb": "First AI Platform PM: owns internal assistant Eddy, agents, evals and data integrations.",
-  "bucket": "Remote (US)",
-  "comp": "$265K \u2013 $331K",
-  "company": "headway",
-  "company_display": "Headway",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 8/10",
-    "amber"
-   ],
-   [
-    "0-to-1 AI platform, LLM pipelines",
-    "hi"
-   ],
-   [
-    "Staff, Remote, $265-331K",
-    "hi"
-   ],
-   [
-    "health access mission",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "8eb3587fb3f9",
-  "last_seen": "2027-01-01",
-  "location": "Remote",
-  "posted": "2026-12-02T19:03:09.686000+00:00",
-  "role10": 4,
-  "role_pts": 20,
-  "score": 52,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 20",
-  "sector": "health",
-  "signals": [
-   "ai",
-   "platform"
-  ],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Series D mental health platform, $325M+ raised, 90,000+ providers, 2.6M patients.",
-   "context": "Headway sells practice-management, credentialing and insurance billing software to therapists and takes a cut of insurance reimbursements. It competes with Alma, SimplePractice and Grow Therapy.",
-   "context_source": "posting",
-   "fit": 8,
-   "model": "claude-sonnet-5-5",
-   "role": "First AI Platform PM: owns internal assistant Eddy, agents, evals and data integrations.",
-   "source": "posting",
-   "why": [
-    "0-to-1 AI platform, LLM pipelines",
-    "Staff, Remote, $265-331K",
-    "health access mission"
-   ]
-  },
-  "target": null,
-  "tier": "strong",
-  "title": "Staff Product Manager, AI Platform",
-  "url": "https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=8eb3587fb3f9&co=Headway&ti=Staff%20Product%20Manager%2C%20AI%20Platform",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=8eb3587fb3f9&co=Headway&ti=Staff%20Product%20Manager%2C%20AI%20Platform",
-  "company_about": "Headway sells practice-management, credentialing and insurance billing software to therapists and takes a cut of insurance reimbursements. It competes with Alma, SimplePractice and Grow Therapy.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Headway&network=%5B%22S%22%5D"
  },
  {
   "about": "We\u2019re on a mission to transform how companies use data.",
@@ -4265,6 +4129,55 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
   "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
+ },
+ {
+  "title": "Staff Product Manager, Connectors",
+  "company": "clickhouse",
+  "location": "United States / Denver / Chicago / Seattle / New York / Los Angeles / Boston / San Francisco / Remote",
+  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+  "posted": "2027-01-01T20:17:29.112000+00:00",
+  "source": "ashby",
+  "company_name": "",
+  "comp": "$200K \u2013 $290K",
+  "bucket": "Seattle",
+  "sector": "datainfra",
+  "blurb": "We're hiring a Product Manager to own connectors at ClickHouse. This role owns how data moves in and out of ClickHouse through the open source tools data teams already run: Kafka Connect, Spark, Flink, dbt, and the BI tools on top.",
+  "role_pts": 9,
+  "emailed": false,
+  "hidden": false,
+  "first_seen": "2027-01-01T20:59:09.934187+00:00",
+  "last_seen": "2027-01-01",
+  "company_display": "ClickHouse",
+  "about": "",
+  "signals": [
+   "data platform"
+  ],
+  "id": "e677da619c4c",
+  "score": 45,
+  "role10": 2,
+  "tier": "good",
+  "target": "b",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 9 \u00b7 target company +8",
+  "summary": null,
+  "fit_tags": [
+   [
+    "datainfra",
+    "hi"
+   ],
+   [
+    "data platform",
+    "hi"
+   ],
+   [
+    "\u25ce target company",
+    "amber"
+   ]
+  ],
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
+  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
  },
  {
   "about": "",
@@ -8413,74 +8326,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Raydar&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
-  "bucket": "Remote (US)",
-  "comp": "$123\u2013187K",
-  "company": "dropbox",
-  "company_display": "Dropbox",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 2/10",
-    "amber"
-   ],
-   [
-    "marketing web PM",
-    "hi"
-   ],
-   [
-    "no data/compliance axis",
-    "hi"
-   ],
-   [
-    "comp $123-187K below target",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "a0dbf76b8359",
-  "last_seen": "2027-01-01",
-  "liked": true,
-  "location": "Remote - US: Select locations",
-  "posted": "2026-12-02T12:10:55-05:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 38,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0 \u00b7 your \ud83d\udc4d +16",
-  "sector": "devtools",
-  "signals": [],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-12-04T00:47:21.854Z",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Public file storage and collaboration company; role sits in Marketing.",
-   "context": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
-   "context_source": "posting",
-   "fit": 2,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns Dropbox.com web experience and customer journeys for marketing campaigns.",
-   "source": "posting",
-   "why": [
-    "marketing web PM",
-    "no data/compliance axis",
-    "comp $123-187K below target"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Senior Product Manager, Web Experience",
-  "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=a0dbf76b8359&co=Dropbox&ti=Senior%20Product%20Manager%2C%20Web%20Experience",
-  "company_about": "Dropbox sells file storage, sync and document workflow products (Dropbox, Sign, Dash) to individuals and teams by subscription. It competes with Google Drive, Microsoft OneDrive and Box.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Dropbox&network=%5B%22S%22%5D"
- },
- {
   "about": "We are committed to ensuring a diverse and inclusive workplace environment, and welcome people of different backgrounds, experiences, abilities and perspectives.",
   "blurb": "Own the billing software roadmap for patients, providers and internal billing teams, mapping revenue-cycle processes.",
   "bucket": "Remote (US)",
@@ -9894,69 +9739,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=818d45c45fff&co=Gen-Digital&ti=Sr%20Principal%20Product%20Manager",
   "company_about": "Gen is a public consumer cyber-safety company; this role sits in its AI Competency Team.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Gen-Digital&network=%5B%22S%22%5D"
- },
- {
-  "about": "Our Mission ButterflyMX is on a mission to empower people to automate property access, operations, and security from a single platform.",
-  "blurb": "Owns the Gated Communities roadmap, working with sales and channel partners.",
-  "bucket": "Remote (US)",
-  "comp": "$180\u2013195K",
-  "company": "butterflymx",
-  "company_display": "Butterflymx",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-12-20T01:20:30.310134+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "Remote US, $180-195K",
-    "hi"
-   ],
-   [
-    "Access-control hardware, no data axis",
-    "hi"
-   ],
-   [
-    "Commercial real estate, no mission",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "092e8447146f",
-  "last_seen": "2027-01-01",
-  "location": "US Remote  / Remote",
-  "posted": "2026-12-02T16:33:20.150000+00:00",
-  "role10": 0,
-  "role_pts": 0,
-  "score": 22,
-  "score_why": "devtools sector 14 \u00b7 sector feedback +8 \u00b7 role match 0",
-  "sector": "devtools",
-  "signals": [],
-  "source": "ashby",
-  "summary": {
-   "at": "2026-10-20T22:47:27Z",
-   "company": "ButterflyMX sells smart building-access hardware and software to 20,000+ properties.",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Owns the Gated Communities roadmap, working with sales and channel partners.",
-   "source": "posting",
-   "why": [
-    "Remote US, $180-195K",
-    "Access-control hardware, no data axis",
-    "Commercial real estate, no mission"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager, Gated Communities",
-  "url": "https://jobs.ashbyhq.com/butterflymx/c8501de8-1729-4e79-ae0c-b2e2e14c57dc",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=092e8447146f&co=Butterflymx&ti=Sr.%20Product%20Manager%2C%20Gated%20Communities",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=092e8447146f&co=Butterflymx&ti=Sr.%20Product%20Manager%2C%20Gated%20Communities",
-  "company_about": "ButterflyMX sells smart building-access hardware and software to 20,000+ properties.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Butterflymx&network=%5B%22S%22%5D"
  },
  {
   "about": "",
