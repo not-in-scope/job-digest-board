@@ -1724,6 +1724,73 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Aledade&network=%5B%22S%22%5D"
  },
  {
+  "about": "",
+  "blurb": "Owns roadmap and strategy for ClickHouse's 10 official connectors (Kafka Connect, Spark, Flink, dbt, BI) and the partner program.",
+  "bucket": "Seattle",
+  "comp": "$200K \u2013 $290K",
+  "company": "clickhouse",
+  "company_display": "ClickHouse",
+  "company_line": "Fastest-growing OLAP engine; technical PM surface",
+  "company_name": "",
+  "emailed": true,
+  "first_seen": "2027-01-01T20:59:09.934187+00:00",
+  "fit_tags": [
+   [
+    "fit 8/10",
+    "amber"
+   ],
+   [
+    "Staff PM, data infrastructure core",
+    "hi"
+   ],
+   [
+    "$200K-$290K in target range",
+    "hi"
+   ],
+   [
+    "Seattle/remote OK; target company",
+    "hi"
+   ]
+  ],
+  "hidden": false,
+  "id": "e677da619c4c",
+  "last_seen": "2027-01-01",
+  "location": "United States / Denver / Chicago / Seattle / New York / Los Angeles / Boston / San Francisco / Remote",
+  "posted": "2027-01-01T20:17:29.112000+00:00",
+  "role10": 2,
+  "role_pts": 9,
+  "score": 45,
+  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 9 \u00b7 target company +8",
+  "sector": "datainfra",
+  "signals": [
+   "data platform"
+  ],
+  "source": "ashby",
+  "summary": {
+   "at": "2027-01-01T23:46:02Z",
+   "company": "ClickHouse builds an open-source columnar OLAP database and a managed cloud service; remote-friendly startup.",
+   "context": "ClickHouse develops the open-source column-oriented database for real-time analytics and sells ClickHouse Cloud and support to data teams. It is venture-funded and competes with Snowflake, Databricks, BigQuery and Druid.",
+   "context_source": "homepage",
+   "fit": 8,
+   "model": "claude-sonnet-5-5",
+   "role": "Owns roadmap and strategy for ClickHouse's 10 official connectors (Kafka Connect, Spark, Flink, dbt, BI) and the partner program.",
+   "source": "posting",
+   "why": [
+    "Staff PM, data infrastructure core",
+    "$200K-$290K in target range",
+    "Seattle/remote OK; target company"
+   ]
+  },
+  "target": "b",
+  "tier": "strong",
+  "title": "Staff Product Manager, Connectors",
+  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
+  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
+  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
+  "company_about": "ClickHouse develops the open-source column-oriented database for real-time analytics and sells ClickHouse Cloud and support to data teams. It is venture-funded and competes with Snowflake, Databricks, BigQuery and Druid.",
+  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
+ },
+ {
   "about": "Via is using technology to transform transportation around the world.",
   "blurb": "Owns the Remix platform roadmap, AI-led insights, and the planning-to-operations data feedback loop.",
   "bucket": "SF / Bay",
@@ -3517,74 +3584,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trm-Labs&network=%5B%22S%22%5D"
  },
  {
-  "about": "Founded in 2013, we are now the world\u2019s largest online therapy service, providing affordable and convenient therapy across the globe.",
-  "blurb": "Principal IC owning therapist compensation and incentive mechanisms that shape network supply.",
-  "bucket": "Remote (US)",
-  "comp": "$210\u2013250K",
-  "company": "betterhelpcom",
-  "company_display": "Betterhelpcom",
-  "company_line": null,
-  "company_name": "",
-  "emailed": true,
-  "first_seen": "2026-11-04T02:36:49.269365+00:00",
-  "fit_tags": [
-   [
-    "fit 5/10",
-    "amber"
-   ],
-   [
-    "Mental-health access mission",
-    "hi"
-   ],
-   [
-    "Principal IC, $210-250K, US remote",
-    "hi"
-   ],
-   [
-    "Economics/pricing, not data platform",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "93046cafedb1",
-  "last_seen": "2027-01-01",
-  "liked": true,
-  "location": "US - Remote",
-  "posted": "2026-12-02T18:07:22-05:00",
-  "role10": 2,
-  "role_pts": 10,
-  "score": 50,
-  "score_why": "health sector 24 \u00b7 sector feedback +8 \u00b7 role match 10 \u00b7 your \ud83d\udc4d +8",
-  "sector": "health",
-  "signals": [
-   "energy"
-  ],
-  "source": "greenhouse",
-  "status": "interested",
-  "status_at": "2026-12-02T23:47:51.848Z",
-  "summary": {
-   "at": "2026-11-04T13:46:40Z",
-   "company": "Online therapy service matching clients with licensed therapists across US states and insurance plans.",
-   "fit": 5,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal IC owning therapist compensation and incentive mechanisms that shape network supply.",
-   "source": "posting",
-   "why": [
-    "Mental-health access mission",
-    "Principal IC, $210-250K, US remote",
-    "Economics/pricing, not data platform"
-   ]
-  },
-  "target": null,
-  "tier": "good",
-  "title": "Principal Product Manager, Network Economics",
-  "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5499844008",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=93046cafedb1&co=Betterhelpcom&ti=Principal%20Product%20Manager%2C%20Network%20Economics",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=93046cafedb1&co=Betterhelpcom&ti=Principal%20Product%20Manager%2C%20Network%20Economics",
-  "company_about": "Online therapy service matching clients with licensed therapists across US states and insurance plans.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Betterhelpcom&network=%5B%22S%22%5D"
- },
- {
   "about": "At Rula, we are a remote-first company that believes mental health is just as important as physical health.",
   "blurb": "Own AI tools that automate therapists' admin work: note writing, scheduling, paperwork and in-session guidance.",
   "bucket": "Remote (US)",
@@ -4129,55 +4128,6 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=28d9d71f06d9&co=Branch%20Energy&ti=Senior%20Product%20Manager%20%28PayAdmin%29",
   "company_about": "Branch sells a worker-payments platform to employers, plus free financial accounts to the workers it pays. It earns on payments, interchange and earned-wage-access fees. It competes with Payactiv, DailyPay and payroll or paycard providers.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Branch+Energy&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "We're hiring a Product Manager to own connectors at ClickHouse. This role owns how data moves in and out of ClickHouse through the open source tools data teams already run: Kafka Connect, Spark, Flink, dbt, and the BI tools on top.",
-  "bucket": "Seattle",
-  "comp": "$200K \u2013 $290K",
-  "company": "clickhouse",
-  "company_display": "ClickHouse",
-  "company_line": "Fastest-growing OLAP engine; technical PM surface",
-  "company_name": "",
-  "emailed": false,
-  "first_seen": "2027-01-01T20:59:09.934187+00:00",
-  "fit_tags": [
-   [
-    "datainfra",
-    "hi"
-   ],
-   [
-    "data platform",
-    "hi"
-   ],
-   [
-    "\u25ce target company",
-    "amber"
-   ]
-  ],
-  "hidden": false,
-  "id": "e677da619c4c",
-  "last_seen": "2027-01-01",
-  "location": "United States / Denver / Chicago / Seattle / New York / Los Angeles / Boston / San Francisco / Remote",
-  "posted": "2027-01-01T20:17:29.112000+00:00",
-  "role10": 2,
-  "role_pts": 9,
-  "score": 45,
-  "score_why": "datainfra sector 26 \u00b7 sector feedback +2 \u00b7 role match 9 \u00b7 target company +8",
-  "sector": "datainfra",
-  "signals": [
-   "data platform"
-  ],
-  "source": "ashby",
-  "summary": null,
-  "target": "b",
-  "tier": "good",
-  "title": "Staff Product Manager, Connectors",
-  "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=e677da619c4c&co=ClickHouse&ti=Staff%20Product%20Manager%2C%20Connectors",
-  "company_about": "ClickHouse is a fast open-source column-oriented database management system that allows generating analytical data reports in real-time using SQL queries",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=ClickHouse&network=%5B%22S%22%5D"
  },
  {
   "about": "",
