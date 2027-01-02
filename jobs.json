@@ -8650,7 +8650,7 @@
   ],
   "hidden": false,
   "id": "fc33f3883806",
-  "last_seen": "2026-12-25",
+  "last_seen": "2027-01-02",
   "liked": true,
   "location": "Remote (Anywhere in the World)",
   "posted": "2026-12-04T18:31:27+00:00",
@@ -8682,7 +8682,7 @@
   "tier": "other",
   "title": "Principal Product Manager",
   "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
-  "verified_at": "2026-12-25T07:42:48.263002+00:00",
+  "verified_at": "2027-01-02T07:47:28.565349+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=fc33f3883806&co=Zscaler&ti=Principal%20Product%20Manager",
   "company_about": "Zscaler sells cloud-delivered zero-trust network security (secure web gateway, private access) to large enterprises on subscription. It competes with Palo Alto Networks, Cloudflare, and Netskope.",
@@ -9232,6 +9232,7 @@
   "tier": "other",
   "title": "Senior Product Manager, Catalyze360",
   "url": "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Senior-Product-Manager--Catalyze360_R-117736",
+  "verified_at": "2027-01-02T07:47:28.565349+00:00",
   "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=9ebaf721fbf6&co=Lilly&ti=Senior%20Product%20Manager%2C%20Catalyze360",
   "company_about": "Lilly is a large pharmaceutical company headquartered in Indianapolis with 50,000+ employees. Catalyze360 is its program for the biotech ecosystem, spanning Lilly Ventures, Gateway Labs and TuneLab. Peers include Pfizer, Novartis and Roche.",
@@ -10418,74 +10419,6 @@
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Engine&network=%5B%22S%22%5D"
  },
  {
-  "about": "",
-  "blurb": "Ads quality delivery PM, inferred from title only; scope not stated.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "pinterest",
-  "company_display": "Pinterest",
-  "company_line": null,
-  "company_name": "Pinterest",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "ads, no data-platform axis",
-    "hi"
-   ],
-   [
-    "remote 'anywhere', US unverified",
-    "hi"
-   ],
-   [
-    "text unavailable; low confidence",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "3661e3de32d5",
-  "last_seen": "2027-01-02",
-  "liked": true,
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-03T06:02:37+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 16,
-  "score_why": "unknown sector 10 \u00b7 role match -10 \u00b7 your \ud83d\udc4d +16",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "status": "interested",
-  "status_at": "2026-12-10T05:28:35.660Z",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Pinterest, a visual discovery social platform; posting text unavailable (unclear).",
-   "context": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
-   "context_source": "knowledge",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Ads quality delivery PM, inferred from title only; scope not stated.",
-   "source": "fallback",
-   "why": [
-    "ads, no data-platform axis",
-    "remote 'anywhere', US unverified",
-    "text unavailable; low confidence"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Sr. Product Manager, Ads Quality Delivery",
-  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3661e3de32d5&co=Pinterest&ti=Sr.%20Product%20Manager%2C%20Ads%20Quality%20Delivery",
-  "company_about": "Pinterest sells advertising against its visual discovery feed to brands and performance advertisers. It competes with Meta, Google and TikTok for ad budgets.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Pinterest&network=%5B%22S%22%5D"
- },
- {
   "about": "We're a rapidly growing company with a team of roughly 140 people distributed across North and South America.",
   "blurb": "Launches and scales new automation products, with heavy focus on UX clarity and flows.",
   "bucket": "Seattle",
@@ -11597,70 +11530,5 @@
   "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=3c4f3b132546&co=Trust-Wallet&ti=Senior%20Product%20Manager%20-%20Social%20Trading",
   "company_about": "Trust Wallet is a self-custody multi-chain crypto wallet monetized through swaps, buy/sell and trading fees. It competes with MetaMask, Phantom and Coinbase Wallet.",
   "li2": "https://www.linkedin.com/search/results/people/?keywords=Trust-Wallet&network=%5B%22S%22%5D"
- },
- {
-  "about": "",
-  "blurb": "Principal PM for Ads Quality, inferred from title only.",
-  "bucket": "Remote (US)",
-  "comp": null,
-  "company": "instacart",
-  "company_display": "Instacart",
-  "company_line": null,
-  "company_name": "Instacart",
-  "emailed": true,
-  "first_seen": "2026-12-03T16:01:40.930066+00:00",
-  "fit_tags": [
-   [
-    "fit 3/10",
-    "amber"
-   ],
-   [
-    "ads, no data-platform axis",
-    "hi"
-   ],
-   [
-    "remote 'anywhere', US unverified",
-    "hi"
-   ],
-   [
-    "text unavailable; low confidence",
-    "hi"
-   ]
-  ],
-  "hidden": false,
-  "id": "6892daf9a7be",
-  "last_seen": "2026-12-14",
-  "location": "Remote (Anywhere in the World)",
-  "posted": "2026-12-03T06:01:35+00:00",
-  "role10": 0,
-  "role_pts": -10,
-  "score": 0,
-  "score_why": "unknown sector 10 \u00b7 role match -10",
-  "sector": "",
-  "signals": [],
-  "source": "wwr",
-  "summary": {
-   "at": "2026-12-03T23:46:43Z",
-   "company": "Instacart, grocery delivery marketplace; posting text unavailable.",
-   "context": "Instacart earns from grocery delivery fees and retailer advertising on its marketplace. It competes with DoorDash, Uber Eats, Amazon Fresh and Walmart.",
-   "context_source": "knowledge",
-   "fit": 3,
-   "model": "claude-sonnet-5-5",
-   "role": "Principal PM for Ads Quality, inferred from title only.",
-   "source": "fallback",
-   "why": [
-    "ads, no data-platform axis",
-    "remote 'anywhere', US unverified",
-    "text unavailable; low confidence"
-   ]
-  },
-  "target": null,
-  "tier": "other",
-  "title": "Principal Product Manager, Ads Quality",
-  "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality",
-  "yes": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=up&id=6892daf9a7be&co=Instacart&ti=Principal%20Product%20Manager%2C%20Ads%20Quality",
-  "no": "https://script.google.com/macros/s/AKfycbzAUwekaKkc3w1rA5D9RTHDKm1zLJGkb4kwFsMhP8nZrYFplhzkpfQlfQ6EGxNrIDOJ/exec?v=down&id=6892daf9a7be&co=Instacart&ti=Principal%20Product%20Manager%2C%20Ads%20Quality",
-  "company_about": "Instacart earns from grocery delivery fees and retailer advertising on its marketplace. It competes with DoorDash, Uber Eats, Amazon Fresh and Walmart.",
-  "li2": "https://www.linkedin.com/search/results/people/?keywords=Instacart&network=%5B%22S%22%5D"
  }
 ]
